@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MCC Panel Testing Before Energization: My Field Checklist — Shipan Barua</title>
+<meta name="description" content="Before energizing an MCC feeder, four tests catch most faults: insulation resistance, control wiring continuity, overload relay settings and phase sequence. Field notes from a resident electrical engineer in Chattogram." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="MCC Panel Testing Before Energization: My Field Checklist" />
+<meta property="og:description" content="Four tests that catch most MCC faults before energization day — from 11+ years of substation and MCC commissioning work." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/mcc-panel-testing.webp" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  video{width:100%;border-radius:12px;margin:12px 0;background:#000}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"MCC Panel Testing Before Energization: My Field Checklist","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-09","image":"https://shipanbarua.github.io/posts/mcc-panel-testing.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div class="wrap">
+<h1>MCC Panel Testing Before Energization: My Field Checklist</h1>
+<p class="meta">By Shipan Barua · 9 December 2026 · Testing &amp; Commissioning</p>
+<img class="hero" src="mcc-panel-testing.webp" alt="Illustration of an MCC panel room with motor control panels under test" />
+<p>An MCC panel can look perfect from the outside and still fail you on energization day. After years of commissioning motor control centers — including the five MCC panels at the Chattogram Steel Silo Project — I have learned that most energization-day problems are small faults that a short, disciplined test routine would have caught days earlier.</p>
+<p>Here is the checklist I run before any MCC feeder goes live.</p>
+
+<h2>1. Insulation resistance</h2>
+<p>Every power and control circuit gets a megger test before energization. Low insulation resistance usually means moisture, damaged insulation, or a cable that was pinched during installation. Finding it with a tester takes minutes. Finding it with a fault on a live busbar can take a whole line down.</p>
+
+<h2>2. Control wiring continuity</h2>
+<p>Start/stop circuits, interlocks, and feedback signals are checked point to point against the drawing. In my experience, the most common fault here is a loose control terminal or a wire landed on the wrong terminal during panel assembly. Continuity testing catches both before they turn into a motor that will not start — or worse, one that starts when it should not.</p>
+
+<h2>3. Overload relay settings against the motor nameplate</h2>
+<p>An overload relay set for the wrong motor is a silent problem. The panel will energize, the motor will run, and the protection will either trip on a healthy load or fail to protect a stalled motor. I always verify the relay setting against the actual motor nameplate current, not against the drawing alone, because motors get swapped during construction more often than anyone admits.</p>
+
+<h2>4. Phase sequence</h2>
+<p>Before a motor is coupled to its load, rotation direction matters. A reversed phase sequence on a conveyor or pump can cause mechanical damage in seconds. A quick phase-sequence check at the MCC, confirmed again at the motor terminals, removes that risk.</p>
+
+<video controls preload="metadata" poster="mcc-panel-testing.webp">
+  <source src="mcc-testing.mp4" type="video/mp4" />
+  Your browser does not support the video tag.
+</video>
+
+<h2>Why this matters</h2>
+<p>Most faults I have found during MCC testing were small — a loose terminal, a relay set for the wrong motor, a swapped phase. Catching them on the test bench takes minutes. Catching them after energization can stop a production line, delay a handover, and burn days of troubleshooting under pressure.</p>
+<div class="note"><p><strong>Testing is not paperwork. It is the cheapest insurance on a project.</strong></p></div>
+<p>If you work with MCC panels, I would like to hear from you: what is the one test you never skip before energizing a panel?</p>
+
+<footer>
+<p><a href="../">← Back to portfolio</a> · <a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">Connect on LinkedIn</a> · <a href="../privacy.html">Privacy Policy</a></p>
+<p>Shipan Barua is a Resident Engineer (Electrical) with 11+ years of experience in 11kV substations, MCC/LVDB panels, PLC/SCADA integration, and testing &amp; commissioning, currently at the World Bank-funded Chattogram Steel Silo Project in Bangladesh.</p>
+</footer>
+</div>
+</body>
+</html>

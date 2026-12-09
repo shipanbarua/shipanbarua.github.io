@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>PLC/SCADA Interlock Testing: Test the Whole Chain, Not One Machine — Shipan Barua</title>
+<meta name="description" content="Interlock testing lessons from a wheat silo and jetty unloading system: why every motor, sensor and interlock must be tested as one chain from ship side to silo top." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="PLC/SCADA Interlock Testing: Test the Whole Chain, Not One Machine" />
+<meta property="og:description" content="Field lessons from commissioning PLC/SCADA interlocks on a 114,300 MT wheat silo and jetty unloading system in Chattogram." />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"PLC/SCADA Interlock Testing: Test the Whole Chain, Not One Machine","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-09"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div class="wrap">
+<h1>PLC/SCADA Interlock Testing: Test the Whole Chain, Not One Machine</h1>
+<p class="meta">By Shipan Barua · 9 December 2026 · PLC/SCADA &amp; Commissioning</p>
+
+<p>Most people see a grain silo as storage. The electrical and automation work behind it is where it gets interesting. At the Chattogram Steel Silo Project, a Vigan ship unloader at the jetty moves wheat from ship to silo through a chain of conveyors. Every motor, sensor, and interlock on that line has to agree with the silo filling system. If the unloader runs faster than the silo side can receive, you get spillage and trips.</p>
+
+<h2>Where interlock testing usually goes wrong</h2>
+<p>During commissioning, it is tempting to test each machine on its own: run the conveyor, check the sensor, simulate the alarm, tick the box. Each test passes. Then the full line runs together for the first time and something trips — because an interlock that looked fine in isolation behaves differently when the upstream and downstream equipment are both live.</p>
+<p>I have seen this pattern on bulk-handling lines more than once. A level sensor that works perfectly on the bench can chatter when real material flows past it. A stop sequence that works for one conveyor can pile material onto the next one if the timing between drives is wrong.</p>
+
+<h2>My rule: test the full chain together</h2>
+<div class="note"><p><strong>Always test the full chain together — ship side to silo top — never each machine alone.</strong></p></div>
+<p>In practice, that means:</p>
+<ul>
+<li><strong>Run the real sequence:</strong> start from the receiving end, then bring each upstream drive in, exactly as operations will.</li>
+<li><strong>Force the bad cases:</strong> simulate a high-level alarm, a blocked chute, a tripped drive — and watch whether the interlocks stop the line in the right order.</li>
+<li><strong>Check local and remote control:</strong> our silo system has local and remote control stations tied into PLC/SCADA. An interlock that works from the SCADA screen must also work from the local station, and vice versa.</li>
+<li><strong>Watch the SCADA picture while the plant moves:</strong> if the operator's screen does not match what the line is actually doing, the interlock logic may be right but the feedback signals are not.</li>
+</ul>
+
+<h2>What this saves</h2>
+<p>Full-chain testing feels slower on day one. It is much faster by handover. Interlock faults found during commissioning cost an afternoon. The same faults found during the first loaded ship unloading cost spillage, downtime, and a difficult conversation with the client.</p>
+<p>If you have worked on bulk material handling or process interlocks, I would like to hear your experience: what was the hardest interlock you ever had to get right?</p>
+
+<footer>
+<p><a href="../">← Back to portfolio</a> · <a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">Connect on LinkedIn</a> · <a href="../privacy.html">Privacy Policy</a></p>
+<p>Shipan Barua is a Resident Engineer (Electrical) with 11+ years of experience in 11kV substations, MCC/LVDB panels, PLC/SCADA integration, and testing &amp; commissioning, currently at the World Bank-funded Chattogram Steel Silo Project in Bangladesh.</p>
+</footer>
+</div>
+</body>
+</html>

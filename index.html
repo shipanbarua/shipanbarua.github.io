@@ -318,6 +318,18 @@
   .skill-card a{font-weight:700; text-decoration:none}
   .skill-card a:hover{text-decoration:underline}
 
+  /* Project Gallery */
+  .gallery-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:14px}
+  @media (max-width:960px){ .gallery-grid{grid-template-columns:repeat(2,1fr)} }
+  @media (max-width:600px){ .gallery-grid{grid-template-columns:1fr} }
+  .g-item{background:linear-gradient(165deg, var(--surface-2), var(--surface)); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; margin:0; transition:transform .2s ease, border-color .2s ease, box-shadow .2s ease}
+  .g-item:hover{transform:translateY(-4px); border-color:var(--line-strong); box-shadow:0 18px 40px rgba(2,8,16,.3)}
+  .g-item img{width:100%; height:230px; object-fit:cover; display:block}
+  .g-item figcaption{padding:16px 18px 18px}
+  .g-item h3{font-family:"Archivo",sans-serif; margin:0 0 6px; font-size:1rem; line-height:1.35}
+  .g-item p{margin:0; color:var(--muted); font-size:.9rem}
+  .g-tag{display:inline-block; font-family:"IBM Plex Mono",monospace; font-size:.72rem; font-weight:600; color:var(--amber-2); border:1px solid var(--line-strong); border-radius:999px; padding:3px 9px; margin-bottom:9px}
+
   /* FAQ */
   .faq{display:grid; gap:12px}
   .faq details{background:linear-gradient(165deg, var(--surface-2), var(--surface)); border:1px solid var(--line); border-radius:var(--radius); padding:0; overflow:hidden; transition:border-color .2s ease}
@@ -381,6 +393,7 @@
       <a href="#skills">Skills</a>
       <a href="#credentials">Credentials</a>
       <a href="#insights">Insights</a>
+      <a href="#gallery">Gallery</a>
       <a href="#faq">FAQ</a>
       <a href="#contact" class="nav-cta">Contact</a>
     </nav>
@@ -765,6 +778,59 @@
           <p>Lessons from commissioning interlocks on a 114,300 MT wheat silo and jetty unloading system — why the full chain must be tested together, ship side to silo top.</p>
           <p><a href="posts/plc-scada-interlock-testing.html">Read the article →</a></p>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECT GALLERY -->
+  <section id="gallery" aria-labelledby="gallery-h">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="sec-kicker">Project Gallery</p>
+        <h2 id="gallery-h">On Site: Chattogram Steel Silo Project</h2>
+        <p>Real photographs from Shipan's work as Resident Engineer (Electrical) on the World Bank-funded Chattogram Steel Silo Project — substation, switchgear, PFI, jetty and control systems during installation and commissioning.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="g-item reveal">
+          <img src="gallery/switchgear-room.webp" alt="Shipan Barua standing with a colleague in the switchgear room between rows of LV panels at the Chattogram Steel Silo Project" loading="lazy">
+          <figcaption><span class="g-tag">Switchgear Room</span><h3>In the Switchgear Room</h3><p>Shipan with a colleague between the LV panel rows — months of supervision in one frame.</p></figcaption>
+        </figure>
+        <figure class="g-item reveal">
+          <img src="gallery/rmu-lineup.webp" alt="Full Westinghouse Alpha Series RMU 12kV lineup with incoming, metering and outgoing panels" loading="lazy">
+          <figcaption><span class="g-tag">11kV Substation</span><h3>11kV RMU Lineup</h3><p>Westinghouse RMU-12kV lineup — two incomings, metering panel and three outgoing feeders.</p></figcaption>
+        </figure>
+        <figure class="g-item reveal">
+          <img src="gallery/lv-switchgear-lineup.webp" alt="Low-voltage switchgear lineup with air circuit breakers during installation" loading="lazy">
+          <figcaption><span class="g-tag">MCC / LVDB</span><h3>LV Switchgear Lineup</h3><p>LVDB/MCC panels during installation — every ACB is tested before it ever sees load.</p></figcaption>
+        </figure>
+        <figure class="g-item reveal">
+          <img src="gallery/pfi-capacitor-bank.webp" alt="Close-up of PFI capacitor cans with discharge resistors and a detuned reactor inside a power factor correction panel" loading="lazy">
+          <figcaption><span class="g-tag">PFI · Power Factor</span><h3>PFI Capacitor Bank</h3><p>Capacitor cans and detuned reactor inside the PFI panel — power factor is a hardware story.</p></figcaption>
+        </figure>
+        <figure class="g-item reveal">
+          <img src="gallery/pfi-panel-interior.webp" alt="PFI panel interior showing four capacitor step trays with contactors and NH fuses" loading="lazy">
+          <figcaption><span class="g-tag">PFI · Power Factor</span><h3>PFI Steps &amp; Contactors</h3><p>Four capacitor steps with contactors and fuses, switched by the power factor controller.</p></figcaption>
+        </figure>
+        <figure class="g-item reveal">
+          <img src="gallery/jetty-unloader-visit.webp" alt="Engineers in helmets and hi-vis vests inspecting the yellow jetty wheat unloader structure beside the river" loading="lazy">
+          <figcaption><span class="g-tag">Jetty Systems</span><h3>Jetty Unloader Inspection</h3><p>Site visit at the jetty wheat unloader — the ship-to-silo chain starts here.</p></figcaption>
+        </figure>
+        <figure class="g-item reveal">
+          <img src="gallery/outdoor-panel-testing.webp" alt="Shipan checking an outdoor electrical panel device while a technician watches, conveyor gallery behind" loading="lazy">
+          <figcaption><span class="g-tag">Testing &amp; Commissioning</span><h3>Outdoor Panel Checks</h3><p>Checking an outdoor panel before energization — small checks here prevent big trips later.</p></figcaption>
+        </figure>
+        <figure class="g-item reveal">
+          <img src="gallery/local-control-box.webp" alt="Open local control box showing labelled control wires on a terminal rail and door-mounted pushbuttons" loading="lazy">
+          <figcaption><span class="g-tag">Control Wiring</span><h3>Local Control Box Wiring</h3><p>Labelled ferrules and terminal discipline inside a local control box make loop checks painless.</p></figcaption>
+        </figure>
+        <figure class="g-item reveal">
+          <img src="gallery/motor-local-control.webp" alt="Conveyor drive motor with fluid coupling beside its wall-mounted local control box" loading="lazy">
+          <figcaption><span class="g-tag">Motors &amp; Drives</span><h3>Drive Motor &amp; Local Control</h3><p>A conveyor drive and its local control box — local/remote selection starts at the motor.</p></figcaption>
+        </figure>
+        <figure class="g-item reveal">
+          <img src="gallery/containerized-gensets.webp" alt="Stacked containerized diesel generator sets on concrete plinths at the project site" loading="lazy">
+          <figcaption><span class="g-tag">Backup Power</span><h3>Containerized Generator Sets</h3><p>Containerized gensets on their plinths — backup power for a 4,500 kW facility.</p></figcaption>
+        </figure>
       </div>
     </div>
   </section>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light dark" />
+<meta name="color-scheme" content="light" />
 
 <title>Shipan Barua — Electrical Power Engineer | 11kV Substation, MCC, PLC/SCADA | Chattogram, Bangladesh</title>
 <meta name="description" content="Shipan Barua is an Electrical Engineer in Chattogram, Bangladesh with 11+ years of experience. Resident Engineer (Electrical) at the World Bank-funded Chattogram Steel Silo Project — 11kV substations, HT/LT switchgear, MCC, PLC/SCADA, testing & commissioning. MIEB M-40142, ABC Licence holder." />
@@ -56,754 +56,478 @@
 }
 </script>
 
+<link rel="icon" href="favicon.png" type="image/png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
 <style>
   :root{
-    --bg:#070f17; --bg-2:#0b1826; --surface:#0e1f30; --surface-2:#12283d; --surface-3:#16314a;
-    --ink:#eaf2f8; --muted:#9db4c6; --faint:#6f8a9e; --line:rgba(148,184,214,.16); --line-strong:rgba(148,184,214,.3);
-    --navy:#0a1e30; --amber:#f5a623; --amber-2:#ffc95c; --amber-ink:#1c1204; --teal:#2dd4bf; --green:#34d399;
-    --grad:linear-gradient(92deg,#f5a623 0%,#ffc95c 48%,#2dd4bf 115%);
-    --radius:18px; --radius-lg:26px; --max:1180px;
-    --shadow:0 24px 60px rgba(2,8,16,.5);
-    --bottom-padding:0px;
-  }
-  @media (prefers-color-scheme: light){
-    :root{
-      --bg:#eef3f7; --bg-2:#e3ecf2; --surface:#ffffff; --surface-2:#f2f7fa; --surface-3:#e7eff5;
-      --ink:#0e2434; --muted:#4c6474; --faint:#71899a; --line:#d5e1e9; --line-strong:#b9cdd9;
-      --amber:#d97a06; --amber-2:#b86404; --teal:#0f766e; --green:#15803d;
-      --grad:linear-gradient(92deg,#d97a06 0%,#f5a623 55%,#0f766e 120%);
-      --shadow:0 24px 50px rgba(10,32,48,.14);
-    }
+    --navy:#0a2540; --navy-2:#0e3157; --teal:#0e7c86; --teal-dark:#0a5f67; --teal-soft:#e6f4f5;
+    --ink:#1c2b3a; --muted:#4d6172; --line:#d9e4ec; --bg:#ffffff; --bg-alt:#f3f7fa;
+    --radius:12px; --max:1140px;
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
-  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important; animation:none!important} .reveal{opacity:1!important; transform:none!important} }
-  body{
-    margin:0; color:var(--ink); line-height:1.68; font-size:16.5px;
-    font-family:"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
-    background:
-      radial-gradient(1100px 520px at 85% -120px, rgba(245,166,35,.14), transparent 60%),
-      radial-gradient(900px 500px at -10% 240px, rgba(45,212,191,.09), transparent 60%),
-      linear-gradient(180deg, var(--bg-2), var(--bg) 420px);
-    background-color:var(--bg);
-    padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
-  }
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+  body{margin:0; color:var(--ink); background:var(--bg); line-height:1.65; font-size:16.5px;
+    font-family:"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;}
   img{max-width:100%; display:block}
-  a{color:var(--amber-2)}
-  :focus-visible{outline:3px solid var(--amber); outline-offset:2px; border-radius:8px}
+  a{color:var(--teal-dark)}
+  a:hover{color:var(--teal)}
+  :focus-visible{outline:3px solid var(--teal); outline-offset:2px; border-radius:4px}
   .wrap{max-width:var(--max); margin:0 auto; padding:0 22px}
-  .mono{font-family:"IBM Plex Mono", ui-monospace, monospace}
-  section{scroll-margin-top:88px}
-  ::selection{background:var(--amber); color:var(--amber-ink)}
+  section{scroll-margin-top:84px; padding:64px 0}
+  section.alt{background:var(--bg-alt)}
+  h1,h2,h3{font-family:"Archivo",sans-serif; color:var(--navy); line-height:1.2}
+  h2{font-size:clamp(1.6rem,3.4vw,2.1rem); margin:6px 0 10px; font-weight:800}
+  h3{font-size:1.12rem; margin:0 0 6px; font-weight:700}
+  .sec-kicker{font-size:.8rem; letter-spacing:.14em; text-transform:uppercase; color:var(--teal-dark); font-weight:700; margin:0}
+  .sec-head{max-width:760px; margin-bottom:30px}
+  .sec-head p{color:var(--muted); margin:0}
+  .btn{display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:50px; padding:12px 24px; border-radius:10px; font-weight:700; text-decoration:none; font-size:.98rem; border:2px solid transparent; cursor:pointer; font-family:inherit; transition:background .15s, color .15s, border-color .15s}
+  .btn-teal{background:var(--teal); color:#fff}
+  .btn-teal:hover{background:var(--teal-dark); color:#fff}
+  .btn-outline{background:transparent; color:#fff; border-color:#fff}
+  .btn-outline:hover{background:rgba(255,255,255,.12); color:#fff}
+  .btn-navy{background:var(--navy); color:#fff}
+  .btn-navy:hover{background:var(--navy-2); color:#fff}
 
-  /* ---------- Reveal animation ---------- */
-  .reveal{opacity:0; transform:translateY(22px); transition:opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1)}
-  .reveal.in{opacity:1; transform:none}
-  .reveal.d1{transition-delay:.08s} .reveal.d2{transition-delay:.16s} .reveal.d3{transition-delay:.24s}
-
-  /* ---------- Nav ---------- */
-  .nav{position:sticky; top:0; z-index:60; background:color-mix(in srgb, var(--bg) 82%, transparent); backdrop-filter:blur(14px) saturate(1.3); -webkit-backdrop-filter:blur(14px) saturate(1.3); border-bottom:1px solid var(--line); transition:box-shadow .3s ease}
-  .nav.scrolled{box-shadow:0 10px 34px rgba(2,8,16,.35)}
-  .nav-in{display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:64px}
-  .nav-brand{font-family:"Archivo",sans-serif; font-weight:900; letter-spacing:.01em; color:var(--ink); text-decoration:none; font-size:1.05rem; display:flex; align-items:center; gap:11px; min-height:44px}
-  .brand-mark{width:34px; height:34px; border-radius:10px; background:var(--grad); display:flex; align-items:center; justify-content:center; color:var(--amber-ink); font-family:"Archivo",sans-serif; font-weight:900; font-size:.95rem; flex:none; box-shadow:0 8px 20px rgba(245,166,35,.35)}
-  .nav-links{display:flex; gap:2px; align-items:center}
-  .nav-links a{color:var(--muted); text-decoration:none; font-weight:600; font-size:.94rem; padding:10px 12px; border-radius:10px; min-height:44px; display:inline-flex; align-items:center; transition:color .2s, background .2s}
-  .nav-links a:hover{color:var(--ink); background:var(--surface-2)}
-  .nav-links a.active{color:var(--amber-2)}
-  .nav-cta{background:var(--grad); color:var(--amber-ink)!important; font-weight:800!important; margin-left:8px; box-shadow:0 8px 22px rgba(245,166,35,.3)}
-  .nav-cta:hover{filter:brightness(1.07)}
-  .menu-btn{display:none; background:var(--surface); border:1px solid var(--line); border-radius:10px; min-width:44px; min-height:44px; align-items:center; justify-content:center; cursor:pointer; color:var(--ink); font-size:1.15rem}
-  @media (max-width:860px){
+  /* Header */
+  .nav{position:sticky; top:0; z-index:60; background:var(--navy); box-shadow:0 2px 10px rgba(10,37,64,.25)}
+  .nav-in{display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:66px}
+  .nav-brand{font-family:"Archivo",sans-serif; font-weight:800; color:#fff; text-decoration:none; font-size:1.08rem; display:flex; align-items:center; gap:11px; min-height:44px}
+  .brand-mark{width:34px; height:34px; border-radius:8px; background:var(--teal); display:flex; align-items:center; justify-content:center; color:#fff; font-family:"Archivo",sans-serif; font-weight:800; font-size:.92rem; flex:none}
+  .nav-links{display:flex; gap:2px; align-items:center; flex-wrap:wrap}
+  .nav-links a{color:#cfe0ee; text-decoration:none; font-weight:600; font-size:.94rem; padding:10px 11px; border-radius:8px; min-height:44px; display:inline-flex; align-items:center}
+  .nav-links a:hover{color:#fff; background:rgba(255,255,255,.1)}
+  .nav-links a:focus-visible{outline-color:#fff}
+  .menu-btn{display:none; background:transparent; border:1px solid rgba(255,255,255,.4); border-radius:8px; min-width:44px; min-height:44px; align-items:center; justify-content:center; cursor:pointer; color:#fff; font-size:1.15rem}
+  @media (max-width:900px){
     .menu-btn{display:inline-flex}
-    .nav-links{display:none; position:absolute; top:64px; left:0; right:0; background:var(--surface); border-bottom:1px solid var(--line); flex-direction:column; align-items:stretch; padding:12px 18px 18px; gap:2px; box-shadow:var(--shadow)}
+    .nav-links{display:none; position:absolute; top:66px; left:0; right:0; background:var(--navy); flex-direction:column; align-items:stretch; padding:10px 18px 16px; gap:2px; box-shadow:0 14px 30px rgba(10,37,64,.3)}
     .nav-links.open{display:flex}
     .nav-links a{padding:12px}
-    .nav-cta{margin-left:0; justify-content:center; margin-top:8px}
   }
 
-  /* ---------- Hero ---------- */
-  .hero{padding:64px 0 10px; position:relative}
-  .hero-grid{display:grid; grid-template-columns:1.08fr .92fr; gap:44px; align-items:center}
-  @media (max-width:920px){ .hero-grid{grid-template-columns:1fr; gap:30px} .hero{padding-top:38px} }
-  .avail{display:inline-flex; align-items:center; gap:9px; background:var(--surface); border:1px solid var(--line-strong); border-radius:999px; padding:8px 16px; font-size:.85rem; font-weight:600; color:var(--ink); box-shadow:0 6px 18px rgba(2,8,16,.25)}
-  .avail i{width:9px;height:9px;border-radius:50%;background:var(--green); flex:none; box-shadow:0 0 0 0 rgba(52,211,153,.5); animation:pulse 2.2s infinite}
-  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(52,211,153,.45)}70%{box-shadow:0 0 0 8px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
-  .eyebrow{font-family:"IBM Plex Mono",monospace; font-size:.78rem; letter-spacing:.16em; text-transform:uppercase; color:var(--amber-2); font-weight:600; margin:26px 0 0}
-  h1{font-family:"Archivo",sans-serif; font-size:clamp(2.5rem,5.6vw,4rem); line-height:1.03; letter-spacing:-.015em; margin:10px 0 0; font-weight:900}
-  h1 .grad-text{background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent}
-  h1 .role{display:block; font-size:clamp(1.12rem,2.5vw,1.5rem); font-weight:700; color:var(--muted); letter-spacing:0; margin-top:14px; line-height:1.35}
-  .hero-lead{font-size:1.09rem; color:var(--muted); margin:16px 0 0; max-width:57ch}
-  .hero-lead strong{color:var(--ink)}
-  .hero-actions{display:flex; flex-wrap:wrap; gap:12px; margin-top:28px}
-  .btn{display:inline-flex; align-items:center; justify-content:center; gap:9px; min-height:50px; padding:13px 24px; border-radius:13px; font-weight:700; text-decoration:none; font-size:.98rem; border:1px solid transparent; cursor:pointer; transition:transform .18s ease, box-shadow .18s ease, filter .18s ease, border-color .18s ease; font-family:inherit}
-  .btn:hover{transform:translateY(-2px)}
-  .btn-primary{background:var(--grad); color:var(--amber-ink); box-shadow:0 12px 28px rgba(245,166,35,.32)}
-  .btn-primary:hover{filter:brightness(1.07)}
-  .btn-ghost{background:var(--surface); color:var(--ink); border-color:var(--line-strong)}
-  .btn-ghost:hover{border-color:var(--amber)}
-  .hero-meta{margin-top:22px; font-size:.92rem; color:var(--muted); display:flex; flex-wrap:wrap; gap:8px 22px}
-  .hero-meta span{display:inline-flex; gap:7px; align-items:center}
-  .hero-fig{margin:0; position:relative}
-  .hero-fig .frame{border-radius:var(--radius-lg); overflow:hidden; border:1px solid var(--line-strong); box-shadow:var(--shadow); position:relative}
-  .hero-fig img{aspect-ratio:21/11; object-fit:cover; width:100%}
-  @media (max-width:920px){ .hero-fig img{aspect-ratio:16/10} }
-  .hero-fig .frame::after{content:""; position:absolute; inset:0; background:linear-gradient(180deg, transparent 55%, rgba(4,12,20,.55)); pointer-events:none}
-  .hero-chip{position:absolute; left:16px; bottom:16px; z-index:2; background:rgba(7,17,27,.78); backdrop-filter:blur(8px); border:1px solid rgba(255,255,255,.18); color:#eaf2f8; border-radius:13px; padding:10px 14px; font-size:.82rem; line-height:1.45; max-width:78%}
-  .hero-chip b{color:#ffc95c; font-family:"Archivo",sans-serif}
-  .hero-fig figcaption{font-size:.8rem; color:var(--faint); margin-top:10px}
+  /* Hero */
+  .hero{background:var(--navy); color:#eaf2f8; padding:64px 0 56px}
+  .hero-grid{display:grid; grid-template-columns:1.15fr .85fr; gap:44px; align-items:center}
+  @media (max-width:900px){ .hero-grid{grid-template-columns:1fr; gap:30px} .hero{padding-top:42px} }
+  .hero h1{color:#fff; font-size:clamp(2.3rem,5vw,3.4rem); margin:0 0 8px; font-weight:800}
+  .hero-title{font-family:"Archivo",sans-serif; font-size:clamp(1.15rem,2.4vw,1.45rem); font-weight:700; color:#7fd1d9; margin:0 0 6px}
+  .hero-value{font-size:1.02rem; color:#cfe0ee; margin:0 0 16px; font-weight:600}
+  .hero-lead{color:#dbe7f1; margin:0; max-width:58ch}
+  .hero-actions{display:flex; flex-wrap:wrap; gap:12px; margin-top:26px}
+  .hero-meta{margin-top:20px; font-size:.93rem; color:#b9cede; display:flex; flex-wrap:wrap; gap:6px 22px}
+  .hero-fig{margin:0; justify-self:center; max-width:340px; width:100%}
+  .hero-fig img{border-radius:var(--radius); border:3px solid rgba(255,255,255,.25); aspect-ratio:4/5; object-fit:cover; object-position:top center; width:100%}
+  .hero-fig figcaption{font-size:.82rem; color:#a9c2d6; margin-top:10px; text-align:center}
 
-  /* Stats band */
-  .stats{display:grid; grid-template-columns:repeat(5,1fr); gap:12px; margin:44px 0 4px}
-  @media (max-width:980px){ .stats{grid-template-columns:repeat(3,1fr)} }
-  @media (max-width:620px){ .stats{grid-template-columns:repeat(2,1fr)} }
-  .stat{background:linear-gradient(160deg, var(--surface-2), var(--surface)); border:1px solid var(--line); border-radius:var(--radius); padding:20px 17px; position:relative; overflow:hidden; transition:transform .2s ease, border-color .2s ease}
-  .stat:hover{transform:translateY(-3px); border-color:var(--line-strong)}
-  .stat::before{content:""; position:absolute; top:0; left:0; right:0; height:3px; background:var(--grad); opacity:.85}
-  .stat b{font-family:"Archivo",sans-serif; font-size:1.5rem; display:block; line-height:1.12; font-weight:800}
-  .stat b em{font-style:normal; color:var(--amber-2)}
-  .stat span{font-size:.84rem; color:var(--muted); display:block; margin-top:6px; line-height:1.45}
+  /* Stats */
+  .stats{background:var(--teal-soft); padding:26px 0}
+  .stats-grid{display:grid; grid-template-columns:repeat(5,1fr); gap:18px; text-align:center}
+  @media (max-width:820px){ .stats-grid{grid-template-columns:repeat(2,1fr)} .stats-grid .stat:last-child{grid-column:span 2} }
+  .stat b{display:block; font-family:"Archivo",sans-serif; font-size:1.55rem; color:var(--navy); font-weight:800}
+  .stat span{font-size:.85rem; color:var(--muted); font-weight:600}
 
-  /* ---------- Sections ---------- */
-  section{padding:64px 0 8px}
-  .sec-head{margin-bottom:26px; max-width:760px}
-  .sec-kicker{font-family:"IBM Plex Mono",monospace; font-size:.76rem; letter-spacing:.16em; text-transform:uppercase; color:var(--amber-2); font-weight:600; display:flex; align-items:center; gap:10px; margin:0 0 10px}
-  .sec-kicker::before{content:""; width:26px; height:2px; background:var(--grad); border-radius:2px}
-  .sec-head h2{font-family:"Archivo",sans-serif; font-size:clamp(1.65rem,3.6vw,2.35rem); margin:0 0 10px; line-height:1.14; font-weight:800; letter-spacing:-.01em}
-  .sec-head p{color:var(--muted); margin:0; font-size:1.02rem}
-  .card{background:linear-gradient(165deg, var(--surface-2), var(--surface)); border:1px solid var(--line); border-radius:var(--radius); padding:26px; transition:transform .2s ease, border-color .2s ease, box-shadow .2s ease}
-  .card:hover{border-color:var(--line-strong); box-shadow:0 16px 38px rgba(2,8,16,.28)}
-  .cols-2{display:grid; grid-template-columns:1fr 1fr; gap:16px}
-  @media (max-width:860px){ .cols-2{grid-template-columns:1fr} }
-  .about p{margin:0 0 14px; color:var(--muted)}
-  .about p strong{color:var(--ink)}
-  .about p:last-child{margin-bottom:0}
-  .fact-list{list-style:none; margin:0; padding:0; display:grid; gap:0}
-  .fact-list li{display:flex; justify-content:space-between; gap:16px; padding:11px 0; border-bottom:1px dashed var(--line); font-size:.96rem}
-  .fact-list li:last-child{border-bottom:none}
-  .fact-list dt{color:var(--muted)}
-  .fact-list dd{margin:0; font-weight:600; text-align:right}
-
-  /* Services */
-  .svc-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:16px}
-  @media (max-width:960px){ .svc-grid{grid-template-columns:repeat(2,1fr)} }
-  @media (max-width:620px){ .svc-grid{grid-template-columns:1fr} }
-  .svc{position:relative; overflow:hidden}
-  .svc .icon{width:52px; height:52px; border-radius:15px; background:var(--surface-3); border:1px solid var(--line-strong); display:flex; align-items:center; justify-content:center; margin-bottom:16px; color:var(--amber-2)}
-  .svc .icon svg{width:26px; height:26px}
-  .svc h3{font-family:"Archivo",sans-serif; margin:0 0 8px; font-size:1.08rem; line-height:1.3}
-  .svc p{margin:0 0 14px; color:var(--muted); font-size:.95rem}
-  .svc ul{margin:0; padding:0; list-style:none; display:grid; gap:7px}
-  .svc li{font-size:.9rem; color:var(--muted); padding-left:20px; position:relative}
-  .svc li::before{content:"▸"; position:absolute; left:2px; color:var(--amber-2); font-weight:700}
-  .svc li strong{color:var(--ink)}
-  .svc-fig{border-radius:var(--radius-lg); overflow:hidden; border:1px solid var(--line-strong); margin-top:16px; position:relative; box-shadow:var(--shadow)}
-  .svc-fig img{width:100%; aspect-ratio:21/8; object-fit:cover}
-  @media (max-width:700px){ .svc-fig img{aspect-ratio:16/10} }
-  .svc-fig figcaption{position:absolute; left:0; right:0; bottom:0; padding:34px 22px 16px; background:linear-gradient(180deg, transparent, rgba(4,12,20,.82)); color:#dbe7f1; font-size:.86rem}
-  .svc-fig figcaption b{color:#ffc95c}
+  /* About */
+  .about-grid{display:grid; grid-template-columns:1.2fr .8fr; gap:36px}
+  @media (max-width:900px){ .about-grid{grid-template-columns:1fr} }
+  .focus-card{background:var(--teal-soft); border:1px solid var(--line); border-radius:var(--radius); padding:22px}
+  .focus-card h3{margin-bottom:8px}
+  .focus-card p{margin:0 0 8px; color:var(--ink)}
+  .focus-card p:last-child{margin-bottom:0}
 
   /* Timeline */
-  .timeline{display:grid; gap:16px; position:relative}
-  .job{background:linear-gradient(165deg, var(--surface-2), var(--surface)); border:1px solid var(--line); border-radius:var(--radius); padding:26px; display:grid; grid-template-columns:200px 1fr; gap:8px 28px; transition:border-color .2s ease, box-shadow .2s ease}
-  .job:hover{border-color:var(--line-strong); box-shadow:0 16px 38px rgba(2,8,16,.28)}
-  @media (max-width:720px){ .job{grid-template-columns:1fr} }
-  .job .when{font-family:"IBM Plex Mono",monospace; font-size:.85rem; color:var(--amber-2); font-weight:600; padding-top:5px}
-  .job .when small{display:block; color:var(--faint); font-size:.78rem; margin-top:4px}
-  .job h3{font-family:"Archivo",sans-serif; margin:0 0 3px; font-size:1.2rem; line-height:1.3}
-  .job .org{font-weight:600; color:var(--muted); margin:0 0 12px; font-size:.96rem}
-  .job ul{margin:0; padding-left:20px; color:var(--muted)}
-  .job li{margin:5px 0}
-  .job li strong{color:var(--ink)}
-  .job p{margin:0; color:var(--muted)}
+  .timeline{border-left:3px solid var(--line); margin-left:8px; padding-left:28px; display:grid; gap:34px}
+  .job{position:relative}
+  .job::before{content:""; position:absolute; left:-37px; top:6px; width:15px; height:15px; border-radius:50%; background:var(--teal); border:3px solid #fff; box-shadow:0 0 0 2px var(--teal)}
+  .job-dates{font-size:.85rem; font-weight:700; color:var(--teal-dark); text-transform:uppercase; letter-spacing:.06em; margin:0 0 2px}
+  .job h3{font-size:1.2rem}
+  .job-org{color:var(--muted); font-weight:600; margin:0 0 10px}
+  .job ul{margin:0; padding-left:20px; color:var(--ink)}
+  .job li{margin-bottom:5px}
 
   /* Projects */
-  .flagship{background:linear-gradient(170deg,#0d2438,#081726); color:#eaf2f7; border-radius:var(--radius-lg); overflow:hidden; border:1px solid var(--line-strong); box-shadow:var(--shadow)}
-  .flagship img{width:100%; aspect-ratio:16/7.6; object-fit:cover}
-  @media (max-width:720px){ .flagship img{aspect-ratio:16/10} }
-  .flagship-body{padding:30px}
-  @media (max-width:720px){ .flagship-body{padding:22px 19px} }
-  .flagship .tag{font-family:"IBM Plex Mono",monospace; font-size:.76rem; letter-spacing:.14em; text-transform:uppercase; color:#ffc95c; font-weight:600}
-  .flagship h3{font-family:"Archivo",sans-serif; font-size:1.55rem; margin:8px 0 6px; line-height:1.25; color:#fff; font-weight:800}
-  .flagship .sub{color:#b9cfdd; margin:0 0 20px}
-  .spec-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-bottom:20px}
-  @media (max-width:860px){ .spec-grid{grid-template-columns:repeat(2,1fr)} }
-  .spec{background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.13); border-radius:13px; padding:15px}
-  .spec b{display:block; font-family:"Archivo",sans-serif; font-size:1.1rem; color:#fff; line-height:1.28}
-  .spec b em{font-style:normal; color:#ffc95c}
-  .spec span{font-size:.82rem; color:#a9c2d2}
-  .flagship ul{margin:0; padding-left:20px; columns:2; column-gap:36px; color:#d5e4ee}
-  @media (max-width:720px){ .flagship ul{columns:1} }
-  .flagship li{margin:6px 0; break-inside:avoid}
-  .proj-row{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:16px}
-  @media (max-width:860px){ .proj-row{grid-template-columns:1fr} }
-  .proj h3{font-family:"Archivo",sans-serif; margin:6px 0 4px; font-size:1.14rem}
-  .proj .tag{font-family:"IBM Plex Mono",monospace; font-size:.76rem; letter-spacing:.1em; color:var(--teal); font-weight:600}
-  .proj p{margin:8px 0 0; color:var(--muted); font-size:.96rem}
-  .proj p strong{color:var(--ink)}
-  .proj .mini-specs{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:16px}
-  .mini-spec{background:var(--surface-3); border:1px solid var(--line); border-radius:11px; padding:11px 13px}
-  .mini-spec b{display:block; font-family:"Archivo",sans-serif; font-size:.98rem; line-height:1.3}
-  .mini-spec b em{font-style:normal; color:var(--amber-2)}
-  .mini-spec span{font-size:.79rem; color:var(--muted)}
+  .project-card{background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:28px; margin-bottom:28px; box-shadow:0 4px 16px rgba(10,37,64,.06)}
+  .project-card .p-meta{font-size:.9rem; color:var(--muted); margin:0 0 12px; font-weight:600}
+  .project-card .p-role{background:var(--teal-soft); border-radius:8px; padding:12px 16px; margin:0 0 14px}
+  .project-card ul{margin:0 0 16px; padding-left:20px}
+  .project-card li{margin-bottom:5px}
+  .p-photos{display:grid; grid-template-columns:repeat(3,1fr); gap:14px}
+  @media (max-width:820px){ .p-photos{grid-template-columns:1fr} }
+  .p-photos figure{margin:0}
+  .p-photos img{border-radius:8px; aspect-ratio:4/3; object-fit:cover; width:100%}
+  .p-photos figcaption{font-size:.83rem; color:var(--muted); margin-top:7px}
 
-  /* Why */
-  .why-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:16px}
-  @media (max-width:1020px){ .why-grid{grid-template-columns:repeat(2,1fr)} }
-  @media (max-width:580px){ .why-grid{grid-template-columns:1fr} }
-  .why .num{font-family:"Archivo",sans-serif; font-weight:900; font-size:1.9rem; background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent; line-height:1; display:block; margin-bottom:12px}
-  .why h3{font-family:"Archivo",sans-serif; margin:0 0 8px; font-size:1.04rem; line-height:1.32}
-  .why p{margin:0; color:var(--muted); font-size:.93rem}
+  /* Expertise */
+  .exp-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
+  @media (max-width:900px){ .exp-grid{grid-template-columns:repeat(2,1fr)} }
+  @media (max-width:600px){ .exp-grid{grid-template-columns:1fr} }
+  .exp-card{background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:20px}
+  .exp-card h3{color:var(--teal-dark); font-size:1.05rem}
+  .exp-card p{margin:0; color:var(--muted); font-size:.95rem}
 
-  /* Process strip */
-  .process{display:grid; grid-template-columns:repeat(4,1fr); gap:0; margin-top:16px; background:linear-gradient(165deg, var(--surface-2), var(--surface)); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden}
-  @media (max-width:860px){ .process{grid-template-columns:repeat(2,1fr)} }
-  @media (max-width:520px){ .process{grid-template-columns:1fr} }
-  .step{padding:22px 20px; border-right:1px dashed var(--line); position:relative}
-  .step:last-child{border-right:none}
-  @media (max-width:860px){ .step{border-bottom:1px dashed var(--line)} }
-  .step .n{font-family:"IBM Plex Mono",monospace; font-size:.78rem; color:var(--amber-2); font-weight:600; letter-spacing:.1em}
-  .step h3{font-family:"Archivo",sans-serif; margin:7px 0 6px; font-size:1rem}
-  .step p{margin:0; color:var(--muted); font-size:.89rem}
-
-  /* Skills */
-  .filters{display:flex; flex-wrap:wrap; gap:8px; margin-bottom:18px}
-  .filters button{min-height:44px; padding:10px 18px; border-radius:999px; border:1px solid var(--line-strong); background:var(--surface); color:var(--muted); font-weight:600; font-size:.92rem; cursor:pointer; font-family:inherit; transition:all .2s ease}
-  .filters button:hover{color:var(--ink); border-color:var(--amber)}
-  .filters button[aria-pressed="true"]{background:var(--grad); color:var(--amber-ink); border-color:transparent; font-weight:800}
-  .skill-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:14px}
-  @media (max-width:960px){ .skill-grid{grid-template-columns:repeat(2,1fr)} }
-  @media (max-width:600px){ .skill-grid{grid-template-columns:1fr} }
-  .skill{background:linear-gradient(165deg, var(--surface-2), var(--surface)); border:1px solid var(--line); border-radius:var(--radius); padding:21px; transition:transform .2s ease, border-color .2s ease}
-  .skill:hover{transform:translateY(-3px); border-color:var(--line-strong)}
-  .skill.hide{display:none}
-  .skill h3{margin:0 0 8px; font-size:1.02rem; font-family:"Archivo",sans-serif}
-  .skill p{margin:0; color:var(--muted); font-size:.93rem}
-  .skill .cat{font-family:"IBM Plex Mono",monospace; font-size:.72rem; letter-spacing:.08em; text-transform:uppercase; color:var(--amber-2); font-weight:600; display:block; margin-bottom:9px}
-  .tools{margin-top:18px}
-  .tools h3{margin:0 0 12px; font-family:"Archivo",sans-serif; font-size:1rem}
-  .chips{display:flex; flex-wrap:wrap; gap:8px; list-style:none; margin:0; padding:0}
-  .chips li{border:1px solid var(--line-strong); background:var(--surface-3); border-radius:999px; padding:7px 14px; font-size:.88rem; font-weight:500; color:var(--ink)}
-
-  /* Certifications */
-  .cert-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:16px}
-  @media (max-width:960px){ .cert-grid{grid-template-columns:repeat(2,1fr)} }
-  @media (max-width:600px){ .cert-grid{grid-template-columns:1fr} }
-  .cert{position:relative; overflow:hidden}
-  .cert::before{content:""; position:absolute; top:0; left:0; right:0; height:3px; background:var(--grad)}
-  .cert .badge{width:54px; height:54px; border-radius:15px; background:var(--grad); color:var(--amber-ink); display:flex; align-items:center; justify-content:center; font-family:"Archivo",sans-serif; font-weight:900; font-size:.92rem; margin-bottom:15px; box-shadow:0 10px 22px rgba(245,166,35,.3)}
-  .cert h3{font-family:"Archivo",sans-serif; margin:0 0 6px; font-size:1.05rem; line-height:1.32}
-  .cert p{margin:0; color:var(--muted); font-size:.92rem}
-  .cert .ref{font-family:"IBM Plex Mono",monospace; font-size:.82rem; color:var(--amber-2); font-weight:600; display:block; margin-top:10px}
-  .edu-list{margin-top:16px}
-  .edu-item{padding:15px 0; border-bottom:1px dashed var(--line); display:flex; justify-content:space-between; gap:18px; flex-wrap:wrap}
-  .edu-item:first-child{padding-top:2px}
-  .edu-item:last-child{border-bottom:none; padding-bottom:2px}
-  .edu-item h3{margin:0 0 2px; font-size:1.01rem; font-family:"Archivo",sans-serif}
-  .edu-item p{margin:0; color:var(--muted); font-size:.93rem}
-  .edu-item .yr{font-family:"IBM Plex Mono",monospace; color:var(--amber-2); font-weight:600; font-size:.88rem; padding-top:3px}
-
-  /* Insights */
-  .skill-card{background:linear-gradient(165deg, var(--surface-2), var(--surface)); border:1px solid var(--line); border-radius:var(--radius); padding:24px; display:flex; flex-direction:column; transition:transform .2s ease, border-color .2s ease, box-shadow .2s ease}
-  .skill-card:hover{transform:translateY(-4px); border-color:var(--line-strong); box-shadow:0 18px 40px rgba(2,8,16,.3)}
-  .skill-card h3{font-family:"Archivo",sans-serif; margin:0 0 10px; font-size:1.06rem; line-height:1.38}
-  .skill-card h3 a{color:var(--ink); text-decoration:none}
-  .skill-card h3 a:hover{color:var(--amber-2)}
-  .skill-card p{margin:0 0 14px; color:var(--muted); font-size:.93rem}
-  .skill-card p:last-child{margin-top:auto; margin-bottom:0}
-  .skill-card a{font-weight:700; text-decoration:none}
-  .skill-card a:hover{text-decoration:underline}
-
-  /* Project Gallery */
-  .gallery-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:14px}
-  @media (max-width:960px){ .gallery-grid{grid-template-columns:repeat(2,1fr)} }
-  @media (max-width:600px){ .gallery-grid{grid-template-columns:1fr} }
-  .g-item{background:linear-gradient(165deg, var(--surface-2), var(--surface)); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; margin:0; transition:transform .2s ease, border-color .2s ease, box-shadow .2s ease}
-  .g-item:hover{transform:translateY(-4px); border-color:var(--line-strong); box-shadow:0 18px 40px rgba(2,8,16,.3)}
-  .g-item img{width:100%; height:230px; object-fit:cover; display:block}
-  .g-item figcaption{padding:16px 18px 18px}
-  .g-item h3{font-family:"Archivo",sans-serif; margin:0 0 6px; font-size:1rem; line-height:1.35}
-  .g-item p{margin:0; color:var(--muted); font-size:.9rem}
-  .g-tag{display:inline-block; font-family:"IBM Plex Mono",monospace; font-size:.72rem; font-weight:600; color:var(--amber-2); border:1px solid var(--line-strong); border-radius:999px; padding:3px 9px; margin-bottom:9px}
-
-  /* Engineering in Action */
-  .action-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:18px}
-  @media (max-width:860px){ .action-grid{grid-template-columns:1fr} }
-  .a-item{background:linear-gradient(165deg, var(--surface-2), var(--surface)); border:1px solid var(--line); border-radius:var(--radius-lg); overflow:hidden; margin:0; transition:transform .2s ease, border-color .2s ease, box-shadow .2s ease}
-  .a-item:hover{transform:translateY(-4px); border-color:var(--line-strong); box-shadow:0 22px 46px rgba(2,8,16,.34)}
-  .a-item img{width:100%; height:340px; object-fit:cover; display:block}
-  @media (max-width:860px){ .a-item img{height:280px} }
-  .a-item figcaption{padding:20px 22px 22px}
-  .a-item h3{font-family:"Archivo",sans-serif; margin:0 0 7px; font-size:1.12rem; line-height:1.35}
+  /* Engineering in action */
+  .action-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:22px}
+  @media (max-width:820px){ .action-grid{grid-template-columns:1fr} }
+  .a-item{margin:0; background:#fff; border:1px solid var(--line); border-radius:var(--radius); overflow:hidden}
+  .a-item img{aspect-ratio:16/10; object-fit:cover; width:100%}
+  .a-item figcaption{padding:16px 18px}
   .a-item p{margin:0; color:var(--muted); font-size:.94rem}
-  .action-note{margin-top:18px; color:var(--muted); font-size:.93rem}
+  .g-tag{display:inline-block; font-size:.72rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--teal-dark); background:var(--teal-soft); border-radius:999px; padding:3px 10px; margin-bottom:8px}
+  .action-note{margin-top:20px; color:var(--muted)}
 
-  /* FAQ */
-  .faq{display:grid; gap:12px}
-  .faq details{background:linear-gradient(165deg, var(--surface-2), var(--surface)); border:1px solid var(--line); border-radius:var(--radius); padding:0; overflow:hidden; transition:border-color .2s ease}
-  .faq details[open]{border-color:var(--line-strong)}
-  .faq summary{cursor:pointer; padding:19px 22px; font-family:"Archivo",sans-serif; font-weight:700; font-size:1rem; list-style:none; display:flex; justify-content:space-between; align-items:center; gap:16px; min-height:56px}
-  .faq summary::-webkit-details-marker{display:none}
-  .faq summary::after{content:"+"; font-size:1.35rem; color:var(--amber-2); font-weight:800; flex:none; transition:transform .25s ease}
-  .faq details[open] summary::after{transform:rotate(45deg)}
-  .faq .a{padding:0 22px 20px; color:var(--muted); font-size:.96rem}
-  .faq .a p{margin:0 0 10px}
-  .faq .a p:last-child{margin-bottom:0}
-  .faq .a strong{color:var(--ink)}
+  /* Education */
+  .edu-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:18px}
+  @media (max-width:820px){ .edu-grid{grid-template-columns:1fr} }
+  .edu-card{background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:20px}
+  .edu-card .e-year{font-weight:700; color:var(--teal-dark); font-size:.9rem}
+  .edu-card p{margin:4px 0 0; color:var(--muted)}
+
+  /* Insights (structure preserved for automation) */
+  .skill-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:18px}
+  @media (max-width:820px){ .skill-grid{grid-template-columns:1fr} }
+  .skill-card{background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:22px}
+  .skill-card h3 a{color:var(--navy); text-decoration:none}
+  .skill-card h3 a:hover{color:var(--teal-dark); text-decoration:underline}
+  .skill-card p{color:var(--muted); margin:0 0 10px}
+  .skill-card p:last-child{margin-bottom:0}
+  .skill-card p a{font-weight:700}
+
+  /* Gallery */
+  .gallery-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
+  @media (max-width:900px){ .gallery-grid{grid-template-columns:repeat(2,1fr)} }
+  @media (max-width:600px){ .gallery-grid{grid-template-columns:1fr} }
+  .g-item{margin:0; background:#fff; border:1px solid var(--line); border-radius:var(--radius); overflow:hidden}
+  .g-item img{aspect-ratio:4/3; object-fit:cover; width:100%}
+  .g-item figcaption{padding:14px 16px}
+  .g-item p{margin:0; color:var(--muted); font-size:.9rem}
 
   /* Contact */
-  .contact-band{background:linear-gradient(150deg,#0d2a42,#081a2b 70%); color:#eaf2f7; border-radius:var(--radius-lg); padding:40px 34px; display:grid; grid-template-columns:1.2fr .8fr; gap:32px; align-items:center; border:1px solid var(--line-strong); box-shadow:var(--shadow); position:relative; overflow:hidden}
-  .contact-band::before{content:""; position:absolute; top:-90px; right:-60px; width:320px; height:320px; border-radius:50%; background:radial-gradient(circle, rgba(245,166,35,.28), transparent 65%); pointer-events:none}
-  @media (max-width:860px){ .contact-band{grid-template-columns:1fr; padding:30px 22px} }
-  .contact-band h2{font-family:"Archivo",sans-serif; color:#fff; margin:0 0 12px; font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.18; font-weight:800}
-  .contact-band h2 .grad-text{background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent}
-  .contact-band p{margin:0 0 18px; color:#b9cfdd; max-width:54ch; position:relative}
-  .contact-points{display:grid; gap:9px; margin:0; padding:0; list-style:none; position:relative}
-  .contact-points li{color:#d5e4ee; font-size:.95rem; padding-left:24px; position:relative}
-  .contact-points li::before{content:"✓"; position:absolute; left:2px; color:#ffc95c; font-weight:800}
-  .contact-actions{display:grid; gap:12px; position:relative}
-  .contact-actions .btn{width:100%}
-  .btn-light{background:#fff; color:#10222f}
-  .btn-light:hover{filter:brightness(.96)}
-  .btn-outline{background:rgba(255,255,255,.04); color:#fff; border-color:rgba(255,255,255,.4)}
-  .btn-outline:hover{border-color:#ffc95c; color:#ffc95c}
-  .email-line{font-family:"IBM Plex Mono",monospace; font-size:.93rem; color:#dbe7ee; text-align:center; word-break:break-all}
+  .contact-card{background:var(--navy); color:#eaf2f8; border-radius:var(--radius); padding:32px}
+  .contact-card h2{color:#fff}
+  .contact-card p{color:#cfe0ee; max-width:62ch}
+  .contact-actions{display:flex; flex-wrap:wrap; gap:12px; margin-top:20px}
+  .contact-list{list-style:none; margin:18px 0 0; padding:0; display:grid; gap:8px}
+  .contact-list a{color:#7fd1d9; font-weight:600}
 
-  /* Footer */
-  footer{padding:44px 0 30px; color:var(--muted); font-size:.9rem; margin-top:20px; border-top:1px solid var(--line)}
-  .footer-grid{display:grid; grid-template-columns:1.3fr .7fr .7fr; gap:30px}
-  @media (max-width:820px){ .footer-grid{grid-template-columns:1fr; gap:22px} }
-  footer h3{font-family:"Archivo",sans-serif; color:var(--ink); font-size:.98rem; margin:0 0 12px}
-  footer ul{list-style:none; margin:0; padding:0; display:grid; gap:8px}
-  footer a{color:var(--muted); text-decoration:none}
-  footer a:hover{color:var(--amber-2)}
-  .footer-brand p{margin:10px 0 0; max-width:44ch}
-  .footer-bottom{display:flex; flex-wrap:wrap; gap:8px 22px; justify-content:space-between; margin-top:30px; padding-top:20px; border-top:1px dashed var(--line); font-size:.86rem}
-
-  .toast{position:fixed; left:50%; transform:translateX(-50%) translateY(20px); bottom:calc(max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)) + 18px); background:#0d2438; color:#fff; border:1px solid rgba(255,201,92,.45); padding:13px 20px; border-radius:12px; font-weight:600; font-size:.94rem; opacity:0; pointer-events:none; transition:opacity .25s ease, transform .25s ease; z-index:90; box-shadow:0 12px 30px rgba(0,0,0,.4)}
-  .toast.show{opacity:1; transform:translateX(-50%) translateY(0)}
-  .to-top{position:fixed; right:18px; bottom:calc(max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)) + 18px); width:48px; height:48px; border-radius:14px; background:var(--grad); color:var(--amber-ink); border:none; font-size:1.15rem; font-weight:900; cursor:pointer; opacity:0; pointer-events:none; transform:translateY(10px); transition:all .25s ease; z-index:85; box-shadow:0 12px 26px rgba(245,166,35,.35)}
-  .to-top.show{opacity:1; pointer-events:auto; transform:none}
+  footer{background:var(--navy); color:#a9c2d6; padding:26px 0; font-size:.9rem}
+  footer .wrap{display:flex; flex-wrap:wrap; gap:8px 26px; justify-content:space-between}
+  footer a{color:#7fd1d9}
 </style>
-<link rel="icon" type="image/png" href="favicon.png" />
 </head>
 <body>
 
-<header class="nav" id="siteNav">
+<header class="nav">
   <div class="wrap nav-in">
-    <a class="nav-brand" href="#top" aria-label="Shipan Barua — back to top"><span class="brand-mark" aria-hidden="true">SB</span>Shipan Barua</a>
-    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <a class="nav-brand" href="#home"><span class="brand-mark" aria-hidden="true">SB</span> Shipan Barua</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">☰</button>
     <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#home">Home</a>
       <a href="#about">About</a>
-      <a href="#action">In Action</a>
-      <a href="#expertise">Expertise</a>
-      <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
-      <a href="#credentials">Credentials</a>
+      <a href="#projects">Projects</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#education">Education</a>
       <a href="#insights">Insights</a>
-      <a href="#gallery">Gallery</a>
-      <a href="#faq">FAQ</a>
-      <a href="#contact" class="nav-cta">Contact</a>
+      <a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
 
-<main id="top">
-
-  <!-- HERO -->
-  <div class="wrap hero">
-    <div class="hero-grid">
-      <div>
-        <span class="avail"><i aria-hidden="true"></i> Open to Sr. Engineer / Asst. Manager / Project Manager roles — Chattogram &amp; Dhaka</span>
-        <p class="eyebrow">Electrical Power Engineering · Bangladesh</p>
-        <h1>Shipan <span class="grad-text">Barua</span> <span class="role">Electrical Engineer — Resident Engineer (Electrical)</span></h1>
-        <p class="hero-lead">Electrical engineer in <strong>Chattogram, Bangladesh</strong> with <strong>11+ years</strong> across substations, switchgear and industrial automation. Since April 2023, Resident Engineer (Electrical) on the consultant side of the <strong>World Bank-funded Chattogram Steel Silo Project</strong> — a 114,300&nbsp;MT facility with a 4,500&nbsp;kW HT connection.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="mailto:shipan.barua123@gmail.com?subject=Opportunity%20for%20Shipan%20Barua%20—%20Electrical%20Engineer">✉ Email me</a>
-          <a class="btn btn-ghost" href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">LinkedIn profile ↗</a>
-          <a class="btn btn-ghost" href="#projects">View key projects</a>
-        </div>
-        <div class="hero-meta">
-          <span>📍 Chattogram, Bangladesh</span>
-          <span>🏛 MIEB — M-40142</span>
-          <span>⚡ ABC Licence (Electrical Supervisor)</span>
-        </div>
+<section class="hero" id="home" aria-labelledby="hero-h" style="padding-top:64px">
+  <div class="wrap hero-grid">
+    <div>
+      <h1 id="hero-h">Shipan Barua</h1>
+      <p class="hero-title">Senior Electrical Engineer | Resident Engineer</p>
+      <p class="hero-value">Electrical Infrastructure • MEP Systems • Power Distribution • Project Management</p>
+      <p class="hero-lead">Electrical engineer with <strong>11+ years of experience</strong> in 11kV substations, HT/LT switchgear, MCC/LVDB/PFI systems, generators, PLC/SCADA and testing &amp; commissioning. Currently Resident Engineer (Electrical) on the World Bank-funded Chattogram Steel Silo Project, supervising a 4,500 kW electrical installation from design review to energization.</p>
+      <div class="hero-actions">
+        <a class="btn btn-teal" href="Shipan_Barua_CV.pdf" download>Download CV</a>
+        <a class="btn btn-outline" href="#projects">View Projects</a>
+        <a class="btn btn-outline" href="#contact">Contact</a>
       </div>
-      <figure class="hero-fig">
-        <div class="frame">
-          <img src="gallery/shipan-site-profile.webp" alt="Shipan Barua in a white safety helmet during a jetty inspection at the Chattogram Steel Silo Project, engineering team behind him" width="900" height="1200" fetchpriority="high" style="object-position:50% 18%" />
-          <div class="hero-chip"><b>Now:</b> Resident Engineer (Electrical), Chattogram Steel Silo Project — 114,300 MT · 4,500 kW HT connection</div>
-        </div>
-        <figcaption>Shipan Barua on site during a jetty inspection at the Chattogram Steel Silo Project — real project photo.</figcaption>
-      </figure>
+      <div class="hero-meta">
+        <span>📍 Chattogram, Bangladesh</span>
+        <span>MIEB M-40142</span>
+        <span>ABC Licence holder</span>
+      </div>
     </div>
+    <figure class="hero-fig">
+      <img src="gallery/shipan-site-profile.webp" alt="Shipan Barua on site during a jetty inspection at the Chattogram Steel Silo Project" />
+      <figcaption>Shipan Barua on site — Chattogram Steel Silo Project.</figcaption>
+    </figure>
+  </div>
+</section>
 
-    <div class="stats" aria-label="Career highlights in numbers">
-      <div class="stat reveal"><b><span data-count="11">11</span><em>+</em> years</b><span>Electrical engineering — projects, utilities &amp; automation</span></div>
-      <div class="stat reveal d1"><b><span data-count="114300">114,300</span> <em>MT</em></b><span>Wheat storage capacity, Chattogram Steel Silo Project</span></div>
-      <div class="stat reveal d2"><b><span data-count="4500">4,500</span> <em>kW</em></b><span>Connected load / HT connection at the silo project</span></div>
-      <div class="stat reveal d3"><b><span data-count="7000">7,000</span> <em>kVA</em></b><span>Transformer capacity: 2 × 2,500 + 1 × 2,000 kVA, with AVRs</span></div>
-      <div class="stat reveal d3"><b><span data-count="700">700</span><em>+</em> I/O</b><span>PLC/SCADA signals integrated — 560 DI, 145 DO, 8 AI</span></div>
+<div class="stats" aria-label="Career highlights">
+  <div class="wrap stats-grid">
+    <div class="stat"><b>11+</b><span>Years of experience</span></div>
+    <div class="stat"><b>114,300 MT</b><span>Silo capacity supervised</span></div>
+    <div class="stat"><b>4,500 kW</b><span>Connected HT load</span></div>
+    <div class="stat"><b>7,000 kVA</b><span>Transformer capacity</span></div>
+    <div class="stat"><b>700+</b><span>PLC/SCADA I/O signals</span></div>
+  </div>
+</div>
+
+<section id="about" aria-labelledby="about-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-kicker">About</p>
+      <h2 id="about-h">Professional Summary</h2>
+    </div>
+    <div class="about-grid">
+      <div>
+        <p>I am an electrical engineer with 11+ years of experience across power distribution, industrial electrical systems and large infrastructure projects in Bangladesh. My work covers 11kV/0.415kV substations, HT/LT switchgear, transformers, MCC/LVDB/PFI panels, diesel generators, earthing and lightning protection, and PLC/SCADA integration — from design and estimation through installation supervision, testing and commissioning.</p>
+        <p>Since April 2023 I have been Resident Engineer (Electrical) on the consultant side of the Chattogram Steel Silo Project, where I review drawings and BOQs, supervise contractors, witness factory and site tests (PSI/PLI), and close out RFIs and commissioning documentation. Earlier, I worked on the MRT Line-6 CP-05 station MEP package and the Hazrat Shahjalal International Airport Terminal-3 generator package in Dhaka.</p>
+        <p>I hold an EMBA in Operation Management and a PG Diploma in Project Management, and I am a Member of the Institution of Engineers, Bangladesh (MIEB M-40142) with an Electrical Supervisor Competency Certificate (ABC Licence).</p>
+      </div>
+      <aside class="focus-card" aria-label="Career focus">
+        <h3>Career Focus</h3>
+        <p><strong>Target roles:</strong> Senior Electrical Engineer, Assistant Manager (Electrical/Utilities), Electrical Project Manager.</p>
+        <p><strong>Focus areas:</strong> electrical infrastructure, power distribution, MEP systems, industrial utilities and automation projects.</p>
+        <p><strong>Location:</strong> Chattogram or Dhaka, Bangladesh.</p>
+      </aside>
     </div>
   </div>
+</section>
 
-  <!-- ABOUT -->
-  <section id="about" aria-labelledby="about-h">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <p class="sec-kicker">Profile</p>
-        <h2 id="about-h">About</h2>
-        <p>A project-side electrical engineer who has spent his career where drawings meet the site — substations, panels, motors and control systems that have to work on energization day, not just on paper.</p>
+<section id="experience" class="alt" aria-labelledby="experience-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-kicker">Experience</p>
+      <h2 id="experience-h">Work Experience</h2>
+    </div>
+    <div class="timeline">
+      <article class="job">
+        <p class="job-dates">Apr 2023 – Present</p>
+        <h3>Resident Engineer (Electrical)</h3>
+        <p class="job-org">JV of Modern Engineers Planners &amp; Consultants Ltd. (MEPC) and NOFEAR — Chattogram Steel Silo Project, Modern Food Storage Facilities Project (World Bank funded), Chattogram</p>
+        <ul>
+          <li>Supervise the electrical installation of a 114,300 MT wheat silo facility with a 4,500 kW HT connection, from the consultant side.</li>
+          <li>Review and approve drawings, BOQs and submittals for the 11kV substation (2×2,500 kVA + 1×2,000 kVA dry-type transformers with AVRs, SF6 switchgear), PFI panels (3×1,000 kVAr), 3 LVDBs and 5 MCC panels.</li>
+          <li>Supervise contractors on 9 Remote I/O panels, 235 Local Control Boxes, 114 disconnect switches, 50 street lighting posts and the Vigan jetty wheat loading/unloading system.</li>
+          <li>Lead testing and commissioning of the PLC/SCADA system (700+ I/O signals), mesh earthing with exothermic (Cadweld) welding, lightning protection with 2 ESE arresters, and a 5 kW on-grid solar lighting system.</li>
+          <li>Conduct PSI/PLI inspections, witness tests, and manage RFIs and commissioning documentation.</li>
+        </ul>
+      </article>
+      <article class="job">
+        <p class="job-dates">Jul 2017 – Mar 2023</p>
+        <h3>Electrical Engineer — Projects</h3>
+        <p class="job-org">Cross World Power Ltd., Dhaka</p>
+        <ul>
+          <li>Delivered the MEP subcontract (electrical, plumbing, HVAC) for three MRT Line-6 CP-05 elevated stations — Bijoy Sarani, Farmgate and Karwan Bazar — under the Tekken-AML-Abenikko JV (LoA value BDT 376,312,536.70).</li>
+          <li>Executed the HSIA Terminal-3 generator set package under the Aviation Dhaka Consortium / Samsung C&amp;T: 6 × 4,000 kVA prime 11kV generators for the Generator House, plus 300 kVA (Aeronautical Ground Lighting Station) and 500 kVA (Fire Fighting Station) emergency generators with ATS panels.</li>
+          <li>Handled MV switchgear, generator synchronization panel, fuel system and SCADA workstation scope (EUR 1,114,389 + BDT 79,044,853.67).</li>
+          <li>Carried out load-bank tests and factory witness tests for the generator packages.</li>
+        </ul>
+      </article>
+      <article class="job">
+        <p class="job-dates">May 2015 – Jun 2017</p>
+        <h3>Senior Engineer / Assistant Engineer (Design &amp; Estimation)</h3>
+        <p class="job-org">Automation Engineering &amp; Controls Ltd., Agrabad, Chattogram</p>
+        <ul>
+          <li>Senior Engineer (Design &amp; Estimation), May–Jun 2017; Assistant Engineer (Design &amp; Estimation), Jun 2015–May 2017.</li>
+          <li>Prepared electrical designs, load calculations, single-line diagrams and BOQs for industrial and commercial projects.</li>
+          <li>Estimated switchgear, panel and automation packages for tender submissions.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="projects" aria-labelledby="projects-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-kicker">Projects</p>
+      <h2 id="projects-h">Key Projects</h2>
+      <p>Three major infrastructure projects that define my experience — with my exact role on each.</p>
+    </div>
+
+    <article class="project-card">
+      <h3>Chattogram Steel Silo Project</h3>
+      <p class="p-meta">Food storage infrastructure · Chattogram, Bangladesh · Apr 2023 – Present · Modern Food Storage Facilities Project (World Bank funded, Ministry of Food)</p>
+      <p class="p-role"><strong>My role:</strong> Resident Engineer (Electrical) on the consultant side (JV of MEPC &amp; NOFEAR) — design review, contractor supervision, inspection and commissioning oversight. I supervise and verify the contractor's work; I do not execute the installation.</p>
+      <ul>
+        <li>114,300 MT wheat silo capacity with a 4,500 kW HT connection.</li>
+        <li>11kV substation: 2×2,500 kVA + 1×2,000 kVA dry-type transformers with matching AVRs, SF6 switchgear.</li>
+        <li>Power distribution: PFI panels 3×1,000 kVAr, LVDB ×3, MCC panels ×5, 9 Remote I/O panels, 235 Local Control Boxes, 114 disconnect switches, 50 street lighting posts.</li>
+        <li>Automation: PLC/SCADA with 700+ I/O signals and local/remote control stations; Vigan wheat loading/unloading system at the jetty.</li>
+        <li>Earthing &amp; lightning protection: mesh earthing with Cadweld exothermic welding and 15 copper grounding rods; 2 ESE arresters; 5 kW on-grid solar lighting system.</li>
+      </ul>
+      <div class="p-photos">
+        <figure>
+          <img src="gallery/mcc-70-energized.webp" alt="Energized MCC-70 motor control centre lineup with indicator lamps lit in the MCC room" loading="lazy">
+          <figcaption>MCC-70 lineup energized after commissioning checks.</figcaption>
+        </figure>
+        <figure>
+          <img src="gallery/rmu-lineup.webp" alt="Full Westinghouse Alpha Series RMU 12kV lineup with incoming, metering and outgoing panels" loading="lazy">
+          <figcaption>11kV RMU lineup — incomings, metering and outgoing feeders.</figcaption>
+        </figure>
+        <figure>
+          <img src="gallery/jetty-unloader-arm.webp" alt="Yellow Vigan ship unloader arm and cable reel extending over the river at the jetty" loading="lazy">
+          <figcaption>Vigan ship unloader at the jetty — ship-to-silo wheat handling.</figcaption>
+        </figure>
       </div>
-      <div class="cols-2">
-        <div class="card about reveal">
-          <p>Shipan Barua is an electrical engineer based in Chattogram with more than eleven years of experience in power distribution, industrial electrical systems and automation. His work covers <strong>11kV/0.415kV substations, HT/LT switchgear, transformers, MCC, LVDB and PFI panels, busbar trunking, diesel generators, earthing and lightning protection, and PLC/SCADA systems</strong>.</p>
-          <p>As Resident Engineer (Electrical) at the Chattogram Steel Silo Project since April 2023, he supervises electrical installation, testing and commissioning on the consultant side of a World Bank-funded food storage facility — including the jetty wheat loading and unloading systems and PLC/SCADA integration with local and remote control stations.</p>
-          <p>Earlier, he worked on major infrastructure with Cross World Power Ltd. — <strong>Dhaka MRT Line-6 (CP-05)</strong> and <strong>Dhaka Airport Terminal-3</strong> — and in design and estimation at Automation Engineering &amp; Controls Ltd. He is now looking for Senior Engineer / Assistant Manager / Project Manager roles in electrical, utilities, projects or automation, in Chattogram first, then Dhaka and elsewhere in Bangladesh.</p>
-        </div>
-        <div class="card reveal d1">
-          <dl class="fact-list">
-            <li><dt>Current role</dt><dd>Resident Engineer (Electrical)</dd></li>
-            <li><dt>Current project</dt><dd>Chattogram Steel Silo Project</dd></li>
-            <li><dt>Experience</dt><dd>11+ years</dd></li>
-            <li><dt>Base</dt><dd>Chattogram, Bangladesh</dd></li>
-            <li><dt>Professional membership</dt><dd>IEB Member — M-40142</dd></li>
-            <li><dt>Licence</dt><dd>Electrical Supervisor (ABC)</dd></li>
-            <li><dt>Core areas</dt><dd>Substations · Switchgear · MCC · PLC/SCADA</dd></li>
-            <li><dt>Target roles</dt><dd>Sr. Engineer / Asst. Manager / Project Manager</dd></li>
-            <li><dt>Location priority</dt><dd>Chattogram → Dhaka → Bangladesh</dd></li>
-          </dl>
-        </div>
+    </article>
+
+    <article class="project-card">
+      <h3>MRT Line-6 CP-05 — Elevated Stations MEP</h3>
+      <p class="p-meta">Urban rail infrastructure · Dhaka, Bangladesh · 2017–2023 · Tekken-AML-Abenikko JV for Dhaka Mass Transit Company Ltd.</p>
+      <p class="p-role"><strong>My role:</strong> Electrical engineer with the MEP subcontractor (Cross World Power Ltd.) — execution side: installation, testing and handover of station electrical systems.</p>
+      <ul>
+        <li>MEP subcontract (electrical, plumbing, ventilation &amp; air conditioning) for three elevated stations: Bijoy Sarani, Farmgate and Karwan Bazar.</li>
+        <li>Subcontract value BDT 376,312,536.70.</li>
+        <li>Station power distribution, lighting, small power and associated MEP electrical works delivered under the main contractor's programme.</li>
+      </ul>
+      <div class="p-photos">
+        <figure>
+          <img src="gallery/lv-switchgear-lineup.webp" alt="Low-voltage switchgear lineup with air circuit breakers during installation" loading="lazy">
+          <figcaption>LV switchgear installation — representative of the station distribution work.</figcaption>
+        </figure>
+        <figure>
+          <img src="gallery/local-control-box.webp" alt="Open local control box showing labelled control wires on a terminal rail and door-mounted pushbuttons" loading="lazy">
+          <figcaption>Local control wiring discipline — labelled ferrules and terminal checks. (Site photo from my current project.)</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <h3>Hazrat Shahjalal International Airport — Terminal-3 Generator Package</h3>
+      <p class="p-meta">Airport infrastructure · Dhaka, Bangladesh · Aviation Dhaka Consortium / Samsung C&amp;T for CAAB</p>
+      <p class="p-role"><strong>My role:</strong> Electrical engineer with the generator package supplier/installer (Cross World Power Ltd.) — execution side: supply, installation support, testing and commissioning of the generator systems.</p>
+      <ul>
+        <li>6 × 4,000 kVA prime-rated 11kV diesel generators for the Generator House (24 MVA total).</li>
+        <li>Emergency generators: 300 kVA for the Aeronautical Ground Lighting Station and 500 kVA for the Fire Fighting Station, each with ATS/AMF panels.</li>
+        <li>MV switchgear, generator synchronization panel, fuel system (2 × 200,000 L bulk tanks; 6 × 6,500 L daily tanks) and SCADA workstation.</li>
+        <li>Package value EUR 1,114,389 + BDT 79,044,853.67; load-bank and factory witness tests completed.</li>
+      </ul>
+      <div class="p-photos">
+        <figure>
+          <img src="gallery/containerized-gensets.webp" alt="Stacked containerized diesel generator sets on concrete plinths at a project site" loading="lazy">
+          <figcaption>Generator sets on plinths — backup power installation work. (Site photo from my current project.)</figcaption>
+        </figure>
+        <figure>
+          <img src="gallery/panel-fuses-ct.webp" alt="Close-up of 160A NH fuse links with bolted cable lugs and a current transformer inside an LV panel" loading="lazy">
+          <figcaption>Protection devices and CTs verified during panel testing. (Site photo from my current project.)</figcaption>
+        </figure>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="expertise" class="alt" aria-labelledby="expertise-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-kicker">Expertise</p>
+      <h2 id="expertise-h">Areas of Expertise</h2>
+    </div>
+    <div class="exp-grid">
+      <div class="exp-card">
+        <h3>Power Distribution &amp; Switchgear</h3>
+        <p>11kV/0.415kV distribution design and supervision, SF6 RMU and HT/LT switchgear, LVDB and MCC lineups, busbar trunking, PFI (power factor correction) panels.</p>
+      </div>
+      <div class="exp-card">
+        <h3>HT/LT Systems</h3>
+        <p>HT connections up to 4,500 kW, 11kV cable systems and terminations, load calculation, single-line diagrams, protection coordination checks.</p>
+      </div>
+      <div class="exp-card">
+        <h3>Transformers &amp; Generators</h3>
+        <p>Dry-type transformers with AVRs (up to 2,500 kVA), diesel generator packages including 11kV prime sets, synchronization panels, ATS/AMF, fuel systems, load-bank testing.</p>
+      </div>
+      <div class="exp-card">
+        <h3>MEP Systems</h3>
+        <p>Station and building MEP electrical works — distribution, lighting, small power, earthing and lightning protection (mesh earthing, Cadweld joints, ESE arresters).</p>
+      </div>
+      <div class="exp-card">
+        <h3>PLC / SCADA</h3>
+        <p>PLC/SCADA system supervision and commissioning — 700+ I/O signals, Remote I/O panels, local/remote control stations, interlock testing and site acceptance tests.</p>
+      </div>
+      <div class="exp-card">
+        <h3>Testing &amp; Commissioning</h3>
+        <p>Pre-energization testing, relay and panel testing, PSI/PLI inspections, factory witness tests, energization sequencing and commissioning documentation.</p>
+      </div>
+      <div class="exp-card">
+        <h3>Project Coordination</h3>
+        <p>Drawing and BOQ review, contractor and vendor supervision, RFI management, progress coordination with consultants and clients, BOQ-based estimation.</p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- EXPERTISE / SERVICES -->
-  <!-- Engineering in Action -->
-  <section id="action" aria-labelledby="action-h">
+<section id="action" aria-labelledby="action-h">
     <div class="wrap">
-      <div class="sec-head reveal">
+      <div class="sec-head">
         <p class="sec-kicker">Engineering in Action</p>
         <h2 id="action-h">Hands-On Engineering, On Site</h2>
         <p class="sec-sub">Real moments from the Chattogram Steel Silo Project — supervising installation, testing panels before energization, and walking the PLC/SCADA system signal by signal. This is the day-to-day work behind the project numbers.</p>
       </div>
       <div class="action-grid">
-        <figure class="a-item reveal">
+        <figure class="a-item">
           <img src="gallery/scada-review.webp" alt="Shipan Barua pointing at a PLC/SCADA process mimic screen during a commissioning review with a colleague" loading="lazy">
           <figcaption><span class="g-tag">PLC / SCADA · Commissioning</span><h3>Reviewing the SCADA Mimic Before Interlock Testing</h3><p>Walking the process mimic with the team — every conveyor, gate and motor checked against the screen before interlock tests begin. The plant runs on 700+ PLC/SCADA I/O signals across 9 Remote I/O panels.</p></figcaption>
         </figure>
-        <figure class="a-item reveal">
+        <figure class="a-item">
           <img src="gallery/outdoor-panel-testing.webp" alt="Shipan Barua crouching at an outdoor electrical panel checking its door-mounted device while a technician watches" loading="lazy">
           <figcaption><span class="g-tag">Testing &amp; Commissioning</span><h3>Pre-Energization Checks on an Outdoor Panel</h3><p>Checking a panel device at the equipment before energization — the small field checks that prevent big trips later. Testing and commissioning is where drawings meet reality.</p></figcaption>
         </figure>
-        <figure class="a-item reveal">
+        <figure class="a-item">
           <img src="gallery/shipan-cable-pulling-lv-panel.webp" alt="Shipan Barua supervising the team pulling a large power cable into the bottom entry of an LV switchgear panel" loading="lazy">
           <figcaption><span class="g-tag">LV Switchgear · Installation</span><h3>Supervising Main Cable Pulling into the LV Panel</h3><p>Guiding the main cable entry into the LV switchgear lineup — bend radius, gland discipline and phase order verified at the panel, not after it.</p></figcaption>
         </figure>
-        <figure class="a-item reveal">
+        <figure class="a-item">
           <img src="gallery/shipan-transformer-positioning.webp" alt="Shipan Barua and the site team positioning a dry-type transformer inside the substation building" loading="lazy">
           <figcaption><span class="g-tag">11kV Substation · Transformers</span><h3>Positioning a Dry-Type Transformer</h3><p>Setting a dry-type transformer in the substation building — alignment and safety clearances checked before the cables land. The substation runs 2×2,500 kVA + 1×2,000 kVA units with AVRs.</p></figcaption>
         </figure>
-        <figure class="a-item reveal">
+        <figure class="a-item">
           <img src="gallery/shipan-remote-io-supervision.webp" alt="Shipan Barua supervising Remote I/O panel wiring on an elevated platform at the silo structure" loading="lazy">
           <figcaption><span class="g-tag">PLC / SCADA · Field Wiring</span><h3>Supervising Remote I/O Panel Wiring</h3><p>Remote I/O wiring at height on the silo structure — supervision means being where the work is, checking terminations before the loop tests start.</p></figcaption>
         </figure>
-        <figure class="a-item reveal">
+        <figure class="a-item">
           <img src="gallery/shipan-cable-tray-measurement.webp" alt="Shipan Barua supervising a cable tray measurement with a tape measure inside the conveyor gallery" loading="lazy">
           <figcaption><span class="g-tag">Installation Verification</span><h3>Verifying Cable Tray Runs Against the Drawing</h3><p>Measuring the installed tray run against the drawing — as-builts are verified in the field, not assumed from the office.</p></figcaption>
         </figure>
       </div>
-      <p class="action-note reveal">More site photos — switchgear, earthing, jetty systems and energized MCC lineups — are in the <a href="#gallery">project gallery</a> below.</p>
+      <p class="action-note">More site photos — switchgear, earthing, jetty systems and energized MCC lineups — are in the <a href="#gallery">project gallery</a> below.</p>
     </div>
   </section>
 
-  <section id="expertise" aria-labelledby="expertise-h">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <p class="sec-kicker">Expertise &amp; Services</p>
-        <h2 id="expertise-h">What I Bring to a Project</h2>
-        <p>Six areas of hands-on electrical capability, proven on live infrastructure — from the 11kV incomer down to the last control station.</p>
-      </div>
-      <div class="svc-grid">
-        <article class="card svc reveal">
-          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg></div>
-          <h3>Substation &amp; Power Systems</h3>
-          <p>11kV/0.415kV substations for industrial loads — installation supervision, transformer testing and staged energization.</p>
-          <ul>
-            <li><strong>7,000 kVA</strong> installed: 2 × 2,500 + 1 × 2,000 kVA with AVRs</li>
-            <li>SF6 HT switchgear, protection checks, load studies</li>
-            <li>Mesh earthing (Cadweld) &amp; ESE lightning protection</li>
-          </ul>
-        </article>
-        <article class="card svc reveal d1">
-          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 9v11M16 9v11"/></svg></div>
-          <h3>Switchgear &amp; Distribution</h3>
-          <p>HT/LT switchgear, MCC, LVDB and PFI systems — checked, tested and energized panel by panel.</p>
-          <ul>
-            <li><strong>5 MCC · 3 LVDB</strong> panels commissioned</li>
-            <li>PFI plant: <strong>3 × 1,000 kVAr</strong> capacitor panels</li>
-            <li>Busbar trunking &amp; distribution up to 4,500 kW</li>
-          </ul>
-        </article>
-        <article class="card svc reveal d2">
-          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div>
-          <h3>Automation — PLC / SCADA</h3>
-          <p>Plant-wide control integration: PLC/SCADA with local and remote stations, proven through full-chain interlock testing.</p>
-          <ul>
-            <li><strong>700+ I/O signals</strong> — 560 DI, 145 DO, 8 AI</li>
-            <li><strong>9 Remote I/O panels</strong>, 235 local control boxes</li>
-            <li>Jetty material-handling control integration</li>
-          </ul>
-        </article>
-        <article class="card svc reveal">
-          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-5"/><circle cx="12" cy="12" r="9"/></svg></div>
-          <h3>Testing &amp; Commissioning</h3>
-          <p>The discipline that makes energization day boring: systematic pre-energization testing and documented sign-off.</p>
-          <ul>
-            <li>Insulation resistance, relay &amp; phase-sequence checks</li>
-            <li>PSI/PLI and factory witness test coordination</li>
-            <li>Panel functional testing before first energization</li>
-          </ul>
-        </article>
-        <article class="card svc reveal d1">
-          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.2"/></svg></div>
-          <h3>Generator &amp; Backup Power</h3>
-          <p>Prime and emergency generation packages — MV switchgear, synchronization, ATS and fuel systems.</p>
-          <ul>
-            <li><strong>6 × 4,000 kVA</strong> 11kV prime sets (Airport T-3)</li>
-            <li>300 / 500 kVA emergency sets with ATS panels</li>
-            <li>Synchronization panel &amp; SCADA workstation scope</li>
-          </ul>
-        </article>
-        <article class="card svc reveal d2">
-          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg></div>
-          <h3>Project Supervision &amp; Delivery</h3>
-          <p>Consultant-side supervision of contractors and vendors — drawings, BOQ and specifications enforced on site.</p>
-          <ul>
-            <li>Design &amp; estimation background: SLD, load calc, BOQ</li>
-            <li>World Bank-funded project reporting discipline</li>
-            <li>Maintenance &amp; utilities planning for operations</li>
-          </ul>
-        </article>
-      </div>
-
-      <figure class="svc-fig reveal">
-        <img src="site-img-5.webp" alt="Illustration of a modern 11kV switchgear room with metal-clad panels, glowing indicator lights and a dry-type transformer" width="2048" height="1152" loading="lazy" />
-        <figcaption><b>11kV switchgear &amp; substation systems</b> — illustration of the class of installation Shipan supervises, tests and commissions.</figcaption>
-      </figure>
+<section id="education" class="alt" aria-labelledby="education-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-kicker">Education &amp; Certifications</p>
+      <h2 id="education-h">Education &amp; Professional Credentials</h2>
     </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section id="projects" aria-labelledby="proj-h">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <p class="sec-kicker">Portfolio</p>
-        <h2 id="proj-h">Key Projects</h2>
-        <p>Large, live infrastructure where the electrical scope has to be right the first time — food storage, metro rail and aviation.</p>
+    <div class="edu-grid">
+      <div class="edu-card">
+        <h3>B.Sc. in Electrical &amp; Electronic Engineering</h3>
+        <p class="e-year">2014</p>
+        <p>International Islamic University Chittagong (IIUC)</p>
       </div>
-
-      <article class="flagship reveal">
-        <img src="site-img-4.webp" alt="Illustration of an MCC and PLC/SCADA control room, with an engineer in a hard hat inspecting an open motor control centre panel and SCADA monitoring screens on the wall" width="1792" height="1344" loading="lazy" />
-        <div class="flagship-body">
-          <span class="tag">Flagship · Food Storage Infrastructure</span>
-          <h3>Chattogram Steel Silo Project</h3>
-          <p class="sub">Modern Food Storage Facilities Project · World Bank funded · Ministry of Food · Resident Engineer (Electrical), consultant side (MEPC &amp; NOFEAR JV), since April 2023</p>
-          <div class="spec-grid">
-            <div class="spec"><b>114,300 <em>MT</em></b><span>Wheat silo storage capacity</span></div>
-            <div class="spec"><b>1 × 11kV <em>substation</em></b><span>2 × 2,500 + 1 × 2,000 kVA transformers with AVRs, SF6 switchgear</span></div>
-            <div class="spec"><b>5 MCC · 3 LVDB</b><span>PFI 3 × 1,000 kVAr · 9 Remote I/O panels · 235 control boxes</span></div>
-            <div class="spec"><b>Jetty + PLC/SCADA</b><span>Vigan wheat loading/unloading, 700+ I/O, local &amp; remote control</span></div>
-          </div>
-          <ul>
-            <li>Electrical supervision: installation through testing &amp; commissioning (PSI/PLI)</li>
-            <li>HT/LT switchgear, transformers, MCC, LVDB and PFI systems</li>
-            <li>Mesh earthing with Cadweld exothermic welding; 2 ESE lightning arresters</li>
-            <li>PLC/SCADA integration for silo and jetty operations</li>
-            <li>Contractor and vendor coordination and supervision</li>
-            <li>Drawing, specification and BOQ compliance checks</li>
-          </ul>
-        </div>
-      </article>
-
-      <div class="proj-row">
-        <article class="card proj reveal">
-          <span class="tag">RAIL INFRASTRUCTURE · DHAKA</span>
-          <h3>Dhaka MRT Line-6 — CP-05</h3>
-          <p>MEP subcontract electrical works with <strong>Cross World Power Ltd.</strong> on Contract Package CP-05 of Dhaka's first metro rail line — three elevated stations delivered with multiple contractors under tight coordination.</p>
-          <div class="mini-specs">
-            <div class="mini-spec"><b>3 <em>stations</em></b><span>Bijoy Sarani · Farmgate · Karwan Bazar</span></div>
-            <div class="mini-spec"><b>MEP <em>scope</em></b><span>Electrical, plumbing &amp; HVAC subcontract works</span></div>
-            <div class="mini-spec"><b>Multi-party</b><span>Tekken–AML–Abenikko JV project environment</span></div>
-            <div class="mini-spec"><b>2017–2023</b><span>Cross World Power Ltd., Dhaka</span></div>
-          </div>
-        </article>
-        <article class="card proj reveal d1">
-          <span class="tag">AVIATION INFRASTRUCTURE · DHAKA</span>
-          <h3>Dhaka Airport Terminal-3 — Generator Package</h3>
-          <p>Generator set package works with <strong>Cross World Power Ltd.</strong> for the Third Terminal of Hazrat Shahjalal International Airport — prime and emergency generation with MV switchgear and SCADA.</p>
-          <div class="mini-specs">
-            <div class="mini-spec"><b>6 × 4,000 <em>kVA</em></b><span>Prime generators, 11kV, Generator House</span></div>
-            <div class="mini-spec"><b>300 + 500 <em>kVA</em></b><span>Emergency sets with ATS (AGL &amp; Fire stations)</span></div>
-            <div class="mini-spec"><b>Sync + SCADA</b><span>Synchronization panel &amp; SCADA workstation</span></div>
-            <div class="mini-spec"><b>Fuel system</b><span>Bulk &amp; daily tank systems, MV switchgear</span></div>
-          </div>
-        </article>
+      <div class="edu-card">
+        <h3>Executive MBA — Operation Management</h3>
+        <p class="e-year">2021</p>
+        <p>East West University, Dhaka</p>
+      </div>
+      <div class="edu-card">
+        <h3>PG Diploma in Project Management</h3>
+        <p class="e-year">2024</p>
+        <p>Academy of Business Professionals (ABP)</p>
+      </div>
+      <div class="edu-card">
+        <h3>Professional Memberships &amp; Licence</h3>
+        <p>Member, Institution of Engineers, Bangladesh — MIEB M-40142</p>
+        <p>Electrical Supervisor Competency Certificate (ABC Licence)</p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- WHY -->
-  <section id="why" aria-labelledby="why-h">
+<section id="insights" aria-labelledby="insights-h">
     <div class="wrap">
-      <div class="sec-head reveal">
-        <p class="sec-kicker">Value</p>
-        <h2 id="why-h">Why Work With Me</h2>
-        <p>What an employer or project team gets when Shipan is on the electrical scope.</p>
-      </div>
-      <div class="why-grid">
-        <article class="card why reveal"><span class="num">01</span><h3>Consultant-side rigour</h3><p>Currently supervising on the consultant side of a World Bank-funded project — drawings, BOQ and specifications checked against what is actually installed, every day.</p></article>
-        <article class="card why reveal d1"><span class="num">02</span><h3>Energization-day mindset</h3><p>Testing before energization is where faults are cheap. Insulation, relay, continuity and interlock tests are run systematically, so commissioning day holds no surprises.</p></article>
-        <article class="card why reveal d2"><span class="num">03</span><h3>Design-to-handover range</h3><p>Started in design and estimation, delivered on rail and airport infrastructure, now resident engineering — the full path from SLD and BOQ to a running plant.</p></article>
-        <article class="card why reveal d3"><span class="num">04</span><h3>Power + automation together</h3><p>Substations and switchgear on one side, PLC/SCADA and interlocks on the other — one engineer who sees how the power system and the control system meet.</p></article>
-      </div>
-
-      <div class="process reveal" aria-label="How Shipan works on an electrical scope">
-        <div class="step"><span class="n">STEP 01</span><h3>Review</h3><p>Drawings, BOQ and specifications studied before work starts — gaps raised early, not at commissioning.</p></div>
-        <div class="step"><span class="n">STEP 02</span><h3>Supervise</h3><p>Installation supervised against the approved design, with contractor and vendor coordination on site.</p></div>
-        <div class="step"><span class="n">STEP 03</span><h3>Test</h3><p>Panel, cable, protection and interlock testing completed and documented before any energization.</p></div>
-        <div class="step"><span class="n">STEP 04</span><h3>Commission</h3><p>Staged energization, functional proving and handover — systems left running, not just installed.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- EXPERIENCE -->
-  <section id="experience" aria-labelledby="exp-h">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <p class="sec-kicker">Career</p>
-        <h2 id="exp-h">Experience</h2>
-        <p>From design and estimation, through infrastructure project delivery, to resident engineering on one of Bangladesh's largest food storage facilities.</p>
-      </div>
-      <div class="timeline">
-        <article class="job reveal">
-          <div class="when">Apr 2023 — Present<small>Chattogram</small></div>
-          <div>
-            <h3>Resident Engineer (Electrical)</h3>
-            <p class="org">Chattogram Steel Silo Project — Modern Food Storage Facilities Project (World Bank funded, Ministry of Food) · Consultant side: MEPC &amp; NOFEAR JV</p>
-            <ul>
-              <li>Supervise electrical installation, testing and commissioning for a <strong>114,300 MT</strong> wheat silo facility with a <strong>4,500 kW</strong> connected load and HT connection.</li>
-              <li>11kV substation with transformers <strong>2 × 2,500 kVA + 1 × 2,000 kVA</strong> with AVRs, PFI plant (3 × 1,000 kVAr) and 3 LVDBs.</li>
-              <li><strong>5 MCC panels</strong> and 9 Remote I/O panels; PLC/SCADA integration (700+ I/O) with local and remote control stations.</li>
-              <li>Vigan wheat loading/unloading system at the jetty; mesh earthing with exothermic welding and lightning protection.</li>
-              <li>Contractor and vendor supervision, PSI/PLI, and quality checks against drawings and specifications.</li>
-            </ul>
-          </div>
-        </article>
-        <article class="job reveal">
-          <div class="when">Jul 2017 — Mar 2023<small>Dhaka</small></div>
-          <div>
-            <h3>Electrical Engineer — Infrastructure Projects</h3>
-            <p class="org">Cross World Power Ltd. · Dhaka</p>
-            <ul>
-              <li><strong>Dhaka MRT Line-6, CP-05:</strong> MEP subcontract electrical works for 3 elevated stations — Bijoy Sarani, Farmgate and Karwan Bazar.</li>
-              <li><strong>Dhaka Airport Terminal-3:</strong> generator set package — 6 × 4,000 kVA prime 11kV generators, emergency sets with ATS, MV switchgear, synchronization panel and SCADA workstation.</li>
-              <li>Site execution, coordination and supervision on large, multi-contractor infrastructure projects.</li>
-            </ul>
-          </div>
-        </article>
-        <article class="job reveal">
-          <div class="when">May 2015 — Jun 2017<small>Chattogram</small></div>
-          <div>
-            <h3>Engineer — Design &amp; Estimation</h3>
-            <p class="org">Automation Engineering &amp; Controls Ltd. · Agrabad, Chattogram</p>
-            <ul>
-              <li>Electrical design and cost estimation for industrial and project work.</li>
-              <li>Load calculation, equipment selection and BOQ preparation.</li>
-              <li>Panel and automation-related design support — the foundation for his later PLC/SCADA and MCC work.</li>
-            </ul>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- SKILLS -->
-  <section id="skills" aria-labelledby="skills-h">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <p class="sec-kicker">Capability</p>
-        <h2 id="skills-h">Skills &amp; Expertise</h2>
-        <p>Filter by area — or scan the full set. Everything below is work Shipan has actually done on live projects.</p>
-      </div>
-      <div class="filters" role="group" aria-label="Filter skills by area">
-        <button type="button" data-filter="all" aria-pressed="true">All</button>
-        <button type="button" data-filter="power" aria-pressed="false">Power Systems</button>
-        <button type="button" data-filter="distribution" aria-pressed="false">Switchgear &amp; Distribution</button>
-        <button type="button" data-filter="automation" aria-pressed="false">Automation</button>
-        <button type="button" data-filter="delivery" aria-pressed="false">Project Delivery</button>
-      </div>
-      <div class="skill-grid" id="skillGrid">
-        <article class="skill" data-cat="power"><span class="cat">Power Systems</span><h3>11kV / 0.415kV Substations</h3><p>Substation installation supervision, transformer testing and commissioning — including 2 × 2,500 kVA + 1 × 2,000 kVA units with AVRs at the silo project.</p></article>
-        <article class="skill" data-cat="power"><span class="cat">Power Systems</span><h3>Earthing &amp; Lightning Protection</h3><p>Mesh earthing systems with exothermic (Cadweld) welding, earth resistance verification, and lightning protection with 2 ESE arresters for large industrial structures.</p></article>
-        <article class="skill" data-cat="power"><span class="cat">Power Systems</span><h3>Diesel Generators &amp; Power Backup</h3><p>Generator integration with plant distribution, changeover and load management — including 6 × 4,000 kVA prime sets and ATS-backed emergency generation.</p></article>
-        <article class="skill" data-cat="distribution"><span class="cat">Switchgear &amp; Distribution</span><h3>HT / LT Switchgear</h3><p>HT and LT switchgear installation, testing and commissioning on infrastructure and industrial projects.</p></article>
-        <article class="skill" data-cat="distribution"><span class="cat">Switchgear &amp; Distribution</span><h3>MCC, LVDB &amp; PFI Panels</h3><p>Motor control centres, low-voltage distribution boards and power factor improvement plants (3 × 1,000 kVAr capacitor panels at the silo) — from installation checks to energization testing.</p></article>
-        <article class="skill" data-cat="distribution"><span class="cat">Switchgear &amp; Distribution</span><h3>Busbar Trunking &amp; Load Calculation</h3><p>Busbar trunking systems, load calculation and distribution planning for large connected loads up to 4,500 kW.</p></article>
-        <article class="skill" data-cat="automation"><span class="cat">Automation</span><h3>PLC / SCADA Systems</h3><p>PLC/SCADA integration (700+ I/O signals) with local and remote control stations, 9 Remote I/O panels, and interlock testing on process and material-handling systems.</p></article>
-        <article class="skill" data-cat="automation"><span class="cat">Automation</span><h3>Jetty Material Handling Systems</h3><p>Electrical supervision of the Vigan wheat loading/unloading system at the silo jetty, integrated with plant control systems.</p></article>
-        <article class="skill" data-cat="delivery"><span class="cat">Project Delivery</span><h3>Testing &amp; Commissioning</h3><p>PSI/PLI, insulation resistance, relay and panel testing, phase sequence and functional checks before energization.</p></article>
-        <article class="skill" data-cat="delivery"><span class="cat">Project Delivery</span><h3>Design, Estimation &amp; BOQ</h3><p>Electrical design and estimation background: single-line diagrams (SLD), load calculation, equipment selection, BOQ preparation and drawing/specification review.</p></article>
-        <article class="skill" data-cat="delivery"><span class="cat">Project Delivery</span><h3>Maintenance &amp; Utilities</h3><p>Preventive and breakdown maintenance planning for plant electrical systems and utility infrastructure, keeping substations, panels and drives reliable in operation.</p></article>
-        <article class="skill" data-cat="delivery"><span class="cat">Project Delivery</span><h3>Contractor &amp; Vendor Supervision</h3><p>Consultant-side supervision of contractors and vendors — progress, quality and compliance on multi-party project sites.</p></article>
-        <article class="skill" data-cat="power"><span class="cat">Power Systems</span><h3>Transformers</h3><p>Power transformer installation support, testing and commissioning in 11kV substations for industrial loads.</p></article>
-      </div>
-      <div class="card tools reveal">
-        <h3>Working knowledge</h3>
-        <ul class="chips">
-          <li>Load calculation</li><li>BOQ preparation</li><li>Single-line diagrams</li><li>Panel testing</li>
-          <li>Insulation resistance testing</li><li>Protection relay checks</li><li>Remote I/O</li><li>Control wiring</li>
-          <li>Exothermic welding</li><li>AVRs</li><li>PFI correction</li><li>SCADA monitoring</li>
-          <li>AutoCAD</li><li>Synchronization panels</li><li>ATS / AMF</li><li>Earth resistance testing</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- CREDENTIALS -->
-  <section id="credentials" aria-labelledby="cred-h">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <p class="sec-kicker">Credentials</p>
-        <h2 id="cred-h">Certifications &amp; Memberships</h2>
-        <p>Professional standing backed by Bangladesh's engineering institutions — plus management education to run the project side, not just the panels.</p>
-      </div>
-      <div class="cert-grid">
-        <article class="card cert reveal"><div class="badge" aria-hidden="true">IEB</div><h3>Member, Institution of Engineers, Bangladesh</h3><p>Full professional membership of Bangladesh's national engineering institution.</p><span class="ref">MIEB — M-40142</span></article>
-        <article class="card cert reveal d1"><div class="badge" aria-hidden="true">ABC</div><h3>Electrical Supervisor Competency Certificate</h3><p>ABC Licence — authorised for electrical supervision work in Bangladesh.</p><span class="ref">ABC Licence holder</span></article>
-        <article class="card cert reveal d2"><div class="badge" aria-hidden="true">11+</div><h3>11+ Years of Practice</h3><p>Substations, switchgear, MCC and automation across food storage, rail and airport infrastructure.</p><span class="ref">Since 2015</span></article>
-        <article class="card cert reveal"><div class="badge" aria-hidden="true">EEE</div><h3>B.Sc. in Electrical &amp; Electronic Engineering</h3><p>International Islamic University Chittagong (IIUC) — the engineering foundation.</p><span class="ref">IIUC · 2014</span></article>
-        <article class="card cert reveal d1"><div class="badge" aria-hidden="true">EMBA</div><h3>EMBA — Operation Management</h3><p>East West University — operations and management depth for senior roles.</p><span class="ref">East West University · 2021</span></article>
-        <article class="card cert reveal d2"><div class="badge" aria-hidden="true">PGD</div><h3>PG Diploma in Project Management</h3><p>Postgraduate diploma focused on delivering projects on scope, schedule and quality.</p><span class="ref">ABP · 2024</span></article>
-      </div>
-
-      <div class="card edu-list reveal">
-        <div class="edu-item"><div><h3>B.Sc. in Electrical &amp; Electronic Engineering (EEE)</h3><p>International Islamic University Chittagong (IIUC)</p></div><span class="yr">2014</span></div>
-        <div class="edu-item"><div><h3>EMBA — Operation Management</h3><p>East West University</p></div><span class="yr">2021</span></div>
-        <div class="edu-item"><div><h3>PG Diploma in Project Management</h3><p>Postgraduate diploma (ABP)</p></div><span class="yr">2024</span></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- INSIGHTS -->
-  <section id="insights" aria-labelledby="insights-h">
-    <div class="wrap">
-      <div class="sec-head reveal">
+      <div class="sec-head">
         <p class="sec-kicker">Insights</p>
         <h2 id="insights-h">Insights &amp; Field Notes</h2>
         <p>Practical notes from substation, MCC and PLC/SCADA commissioning work — written from the field, updated regularly.</p>
@@ -833,132 +557,131 @@
     </div>
   </section>
 
-  <!-- PROJECT GALLERY -->
-  <section id="gallery" aria-labelledby="gallery-h">
+<section id="gallery" class="alt" aria-labelledby="gallery-h">
     <div class="wrap">
-      <div class="sec-head reveal">
+      <div class="sec-head">
         <p class="sec-kicker">Project Gallery</p>
         <h2 id="gallery-h">On Site: Chattogram Steel Silo Project</h2>
         <p>Real photographs from Shipan's work as Resident Engineer (Electrical) on the World Bank-funded Chattogram Steel Silo Project — substation, switchgear, PFI, jetty and control systems during installation and commissioning.</p>
       </div>
       <div class="gallery-grid">
-        <figure class="g-item reveal">
+        <figure class="g-item">
           <img src="gallery/switchgear-room.webp" alt="Shipan Barua standing with a colleague in the switchgear room between rows of LV panels at the Chattogram Steel Silo Project" loading="lazy">
           <figcaption><span class="g-tag">Switchgear Room</span><h3>In the Switchgear Room</h3><p>Shipan between the LV panel rows he supervised through installation and testing — LVDB and MCC lineups for a 4,500 kW facility.</p></figcaption>
         </figure>
-        <figure class="g-item reveal">
+        <figure class="g-item">
           <img src="gallery/rmu-lineup.webp" alt="Full Westinghouse Alpha Series RMU 12kV lineup with incoming, metering and outgoing panels" loading="lazy">
           <figcaption><span class="g-tag">11kV Substation</span><h3>11kV RMU Lineup</h3><p>Westinghouse RMU-12kV lineup — two incomings, metering panel and three outgoing feeders, relay-tested before energization.</p></figcaption>
         </figure>
-        <figure class="g-item reveal">
+        <figure class="g-item">
           <img src="gallery/lv-switchgear-lineup.webp" alt="Low-voltage switchgear lineup with air circuit breakers during installation" loading="lazy">
           <figcaption><span class="g-tag">MCC / LVDB</span><h3>LV Switchgear Lineup</h3><p>LVDB/MCC panels during installation — every ACB is tested before it ever sees load.</p></figcaption>
         </figure>
-        <figure class="g-item reveal">
+        <figure class="g-item">
           <img src="gallery/pfi-capacitor-bank.webp" alt="Close-up of PFI capacitor cans with discharge resistors and a detuned reactor inside a power factor correction panel" loading="lazy">
           <figcaption><span class="g-tag">PFI · Power Factor</span><h3>PFI Capacitor Bank</h3><p>Capacitor cans and detuned reactor inside the PFI panel — power factor is a hardware story.</p></figcaption>
         </figure>
-        <figure class="g-item reveal">
+        <figure class="g-item">
           <img src="gallery/pfi-panel-interior.webp" alt="PFI panel interior showing four capacitor step trays with contactors and NH fuses" loading="lazy">
           <figcaption><span class="g-tag">PFI · Power Factor</span><h3>PFI Steps &amp; Contactors</h3><p>Four capacitor steps with contactors and fuses, switched by the power factor controller.</p></figcaption>
         </figure>
-        <figure class="g-item reveal">
+        <figure class="g-item">
           <img src="gallery/jetty-unloader-visit.webp" alt="Engineers in helmets and hi-vis vests inspecting the yellow jetty wheat unloader structure beside the river" loading="lazy">
           <figcaption><span class="g-tag">Jetty Systems</span><h3>Jetty Unloader Inspection</h3><p>Site visit at the jetty wheat unloader — the ship-to-silo chain starts here.</p></figcaption>
         </figure>
-        <figure class="g-item reveal">
+        <figure class="g-item">
           <img src="gallery/outdoor-panel-testing.webp" alt="Shipan checking an outdoor electrical panel device while a technician watches, conveyor gallery behind" loading="lazy">
           <figcaption><span class="g-tag">Testing &amp; Commissioning</span><h3>Outdoor Panel Checks</h3><p>Checking an outdoor panel before energization — small checks here prevent big trips later.</p></figcaption>
         </figure>
-        <figure class="g-item reveal">
+        <figure class="g-item">
           <img src="gallery/local-control-box.webp" alt="Open local control box showing labelled control wires on a terminal rail and door-mounted pushbuttons" loading="lazy">
           <figcaption><span class="g-tag">Control Wiring</span><h3>Local Control Box Wiring</h3><p>Labelled ferrules and terminal discipline inside a local control box make loop checks painless.</p></figcaption>
         </figure>
-        <figure class="g-item reveal">
+        <figure class="g-item">
           <img src="gallery/motor-local-control.webp" alt="Conveyor drive motor with fluid coupling beside its wall-mounted local control box" loading="lazy">
           <figcaption><span class="g-tag">Motors &amp; Drives</span><h3>Drive Motor &amp; Local Control</h3><p>A conveyor drive and its local control box — local/remote selection starts at the motor.</p></figcaption>
         </figure>
-        <figure class="g-item reveal">
+        <figure class="g-item">
           <img src="gallery/containerized-gensets.webp" alt="Stacked containerized diesel generator sets on concrete plinths at the project site" loading="lazy">
           <figcaption><span class="g-tag">Backup Power</span><h3>Containerized Generator Sets</h3><p>Containerized gensets on their plinths — backup power for a 4,500 kW facility.</p></figcaption>
         </figure>
-        <figure class="g-item reveal">
+        <figure class="g-item">
           <img src="gallery/earthing-exothermic-weld.webp" alt="Close-up of an exothermic Cadweld joint fusing a copper earth rod to a stranded copper conductor" loading="lazy">
           <figcaption><span class="g-tag">Earthing &amp; LPS</span><h3>Exothermic Earthing Weld</h3><p>A Cadweld joint fusing rod and conductor into one piece of copper — a welded joint never loosens.</p></figcaption>
         </figure>
-        <figure class="g-item reveal">
+        <figure class="g-item">
           <img src="gallery/transformer-cable-terminations.webp" alt="Colour-coded single-core LV cables with bolted lugs terminated inside a transformer termination box" loading="lazy">
           <figcaption><span class="g-tag">Transformers</span><h3>Transformer LV Terminations</h3><p>Colour-coded single-core cables landed on the transformer — phase identification done right.</p></figcaption>
         </figure>
-        <figure class="g-item reveal">
+        <figure class="g-item">
           <img src="gallery/silo-hopper-weighing.webp" alt="Silo discharge hoppers with blue load-cell weighing units along the gallery walkway" loading="lazy">
           <figcaption><span class="g-tag">Process Systems</span><h3>Silo Hoppers &amp; Weighing</h3><p>Discharge hoppers with load-cell weighing units — where stored wheat becomes a measured flow.</p></figcaption>
         </figure>
-        <figure class="g-item reveal">
+        <figure class="g-item">
           <img src="gallery/jetty-unloader-cranes.webp" alt="Yellow jetty ship-unloader cranes and conveyor gallery along the river jetty" loading="lazy">
           <figcaption><span class="g-tag">Jetty Systems</span><h3>Jetty Ship-Unloaders</h3><p>The ship-unloader cranes on the river jetty — where the whole silo operation begins.</p></figcaption>
         </figure>
-        <figure class="g-item reveal">
+        <figure class="g-item">
           <img src="gallery/cable-tray-installation.webp" alt="Workers installing wire-mesh cable tray sections vertically against a concrete column" loading="lazy">
           <figcaption><span class="g-tag">Cable Systems</span><h3>Wire-Mesh Cable Tray</h3><p>Mesh tray going up under supervision — neat routing today means easy fault-finding tomorrow.</p></figcaption>
         </figure>
-        <figure class="g-item reveal">
+        <figure class="g-item">
           <img src="gallery/site-team-substation.webp" alt="Shipan Barua in a white helmet with three colleagues in front of the substation building and conveyor gallery" loading="lazy">
           <figcaption><span class="g-tag">Site Team</span><h3>With the Site Team</h3><p>Shipan with colleagues at the substation building — projects are built by people first.</p></figcaption>
         </figure>
-        <figure class="g-item reveal">
+        <figure class="g-item">
           <img src="gallery/mcc-70-energized.webp" alt="Energized MCC-70 motor control centre lineup with indicator lamps lit in the MCC room" loading="lazy">
           <figcaption><span class="g-tag">MCC · Commissioning</span><h3>MCC-70 Energized</h3><p>The MCC-70 lineup live after commissioning — indicator lamps on, feeders proven under load.</p></figcaption>
         </figure>
-        <figure class="g-item reveal">
+        <figure class="g-item">
           <img src="gallery/scada-review.webp" alt="Shipan pointing at a SCADA process mimic screen during a commissioning review with a colleague" loading="lazy">
           <figcaption><span class="g-tag">PLC / SCADA</span><h3>SCADA Mimic Review</h3><p>Walking the SCADA mimic with the team — every interlock checked against the screen before SAT.</p></figcaption>
         </figure>
-        <figure class="g-item reveal">
+        <figure class="g-item">
           <img src="gallery/silo-panorama.webp" alt="SYMAGA steel wheat silos with the roof conveyor gallery against a clear blue sky" loading="lazy">
           <figcaption><span class="g-tag">Project Overview</span><h3>Steel Silos &amp; Roof Gallery</h3><p>114,300 MT of steel silo capacity — the roof gallery ties the whole plant together.</p></figcaption>
         </figure>
-        <figure class="g-item reveal">
+        <figure class="g-item">
           <img src="gallery/jetty-unloader-arm.webp" alt="Yellow Vigan ship unloader arm and cable reel extending over the river at the jetty" loading="lazy">
           <figcaption><span class="g-tag">Jetty Systems</span><h3>Vigan Ship Unloader</h3><p>The Vigan ship unloader over the river — wheat's first step from ship to silo.</p></figcaption>
         </figure>
-        <figure class="g-item reveal">
+        <figure class="g-item">
           <img src="gallery/weighing-hmi-panel.webp" alt="Weighing panel with three digital weighing controllers and an HMI screen showing silo weights" loading="lazy">
           <figcaption><span class="g-tag">Instrumentation</span><h3>Weighing Controllers &amp; HMI</h3><p>Three weighing controllers and one HMI — every kilogram of wheat accounted for.</p></figcaption>
         </figure>
-        <figure class="g-item reveal">
+        <figure class="g-item">
           <img src="gallery/11kv-pole-termination.webp" alt="11kV pole-top cable termination with drop-out fuses, surge arresters and heat-shrink trifurcation" loading="lazy">
           <figcaption><span class="g-tag">11kV Distribution</span><h3>11kV Pole Cable Termination</h3><p>Where the 11kV overhead line becomes a cable — fuses, arresters and a heat-shrink termination.</p></figcaption>
         </figure>
-        <figure class="g-item reveal">
+        <figure class="g-item">
           <img src="gallery/conveyor-gallery-work.webp" alt="Workers on the elevated conveyor gallery walkway with the steel silos and port in the background" loading="lazy">
           <figcaption><span class="g-tag">Conveyor Systems</span><h3>Conveyor Gallery Work</h3><p>Gallery walkway work high above the yard — conveyors are the plant's arteries.</p></figcaption>
         </figure>
-        <figure class="g-item reveal">
+        <figure class="g-item">
           <img src="gallery/local-control-box-ss709.webp" alt="Local Control Box SS-709 mounted on a concrete column beneath the silo structure" loading="lazy">
           <figcaption><span class="g-tag">Field Devices</span><h3>Local Control Box SS-709</h3><p>One of 235 local control boxes tying field motors to the PLC — local/remote control at the equipment.</p></figcaption>
         </figure>
-        <figure class="g-item reveal">
+        <figure class="g-item">
           <img src="gallery/mcc-71a-live-meters.webp" alt="Energized MCC-71A lineup with digital meters showing live voltage and current readings and R/Y/B indicator lamps lit" loading="lazy">
           <figcaption><span class="g-tag">MCC · Energized</span><h3>MCC-71A Live Meter Readings</h3><p>Voltage, current and frequency proven on the meters before load transfer — energization is verified, not assumed.</p></figcaption>
         </figure>
-        <figure class="g-item reveal">
+        <figure class="g-item">
           <img src="gallery/plc-marshalling-panel.webp" alt="PLC and Remote I/O marshalling panel interior with dense terminal rows and cable ducts during wiring" loading="lazy">
           <figcaption><span class="g-tag">PLC / SCADA</span><h3>PLC Marshalling Panel</h3><p>700+ I/O signals land here — marshalling discipline decides how smoothly site acceptance testing goes.</p></figcaption>
         </figure>
-        <figure class="g-item reveal">
+        <figure class="g-item">
           <img src="gallery/rmu-outgoing-feeders.webp" alt="Westinghouse Alpha Series RMU outgoing feeder panels AH4 to AH6 with protection relays and mimic diagrams" loading="lazy">
           <figcaption><span class="g-tag">11kV Switchgear</span><h3>RMU Outgoing Feeders AH4–AH6</h3><p>Protection relays and mimic diagrams that must match the single-line diagram before the 11kV system is energized.</p></figcaption>
         </figure>
-        <figure class="g-item reveal">
+        <figure class="g-item">
           <img src="gallery/earthing-cadweld-joints.webp" alt="Four exothermic Cadweld joints joining copper earth rods to stranded copper conductors after welding" loading="lazy">
           <figcaption><span class="g-tag">Earthing &amp; LPS</span><h3>Exothermic Earthing Joints</h3><p>Four welded joints in a row — a Cadweld joint never loosens, unlike a clamp. Part of the mesh earthing system with 15 copper rods.</p></figcaption>
         </figure>
-        <figure class="g-item reveal">
+        <figure class="g-item">
           <img src="gallery/panel-fuses-ct.webp" alt="Close-up of 160A NH fuse links with bolted cable lugs and a current transformer inside an LV panel" loading="lazy">
           <figcaption><span class="g-tag">Protection</span><h3>NH Fuses &amp; CTs Inside the Panel</h3><p>160A NH fuses and current transformers — protection coordination you can touch, checked during panel testing.</p></figcaption>
         </figure>
-        <figure class="g-item reveal">
+        <figure class="g-item">
           <video controls preload="none" poster="gallery/chain-conveyor-inspection-poster.webp" style="width:100%;height:auto;display:block">
             <source src="gallery/chain-conveyor-inspection.mp4" type="video/mp4">
           </video>
@@ -968,228 +691,47 @@
     </div>
   </section>
 
-  <!-- FAQ -->
-  <section id="faq" aria-labelledby="faq-h">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <p class="sec-kicker">Questions</p>
-        <h2 id="faq-h">Frequently Asked Questions</h2>
-        <p>Quick answers for employers and project teams considering Shipan for a senior electrical role.</p>
+<section id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <div class="contact-card">
+      <p class="sec-kicker" style="color:#7fd1d9">Contact</p>
+      <h2 id="contact-h">Get in Touch</h2>
+      <p>I am open to Senior Electrical Engineer, Assistant Manager and Electrical Project Manager roles in electrical infrastructure, utilities and automation — in Chattogram, Dhaka or elsewhere in Bangladesh. The fastest way to reach me is by email or LinkedIn.</p>
+      <div class="contact-actions">
+        <a class="btn btn-teal" href="mailto:shipan.barua123@gmail.com">Email Me</a>
+        <a class="btn btn-outline" href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">LinkedIn Profile</a>
+        <a class="btn btn-outline" href="Shipan_Barua_CV.pdf" download>Download CV</a>
       </div>
-      <div class="faq">
-        <details class="reveal">
-          <summary>What roles is Shipan open to?</summary>
-          <div class="a"><p><strong>Senior Engineer / Assistant Manager / Project Manager</strong> roles in electrical, utilities, projects or automation. His background fits substations, switchgear, MCC/LVDB/PFI, PLC/SCADA, testing &amp; commissioning and project supervision on industrial and infrastructure sites.</p></div>
-        </details>
-        <details class="reveal">
-          <summary>Where is he based, and where can he work?</summary>
-          <div class="a"><p>Based in <strong>Chattogram, Bangladesh</strong>. Location priority: Chattogram first, then Dhaka, then elsewhere in Bangladesh — including site-based project roles.</p></div>
-        </details>
-        <details class="reveal">
-          <summary>What is his current role?</summary>
-          <div class="a"><p>Resident Engineer (Electrical) at the <strong>Chattogram Steel Silo Project</strong> since April 2023, on the consultant side of the World Bank-funded Modern Food Storage Facilities Project — a 114,300 MT facility with a 4,500 kW HT connection, 11kV substation, MCC/LVDB/PFI systems, jetty wheat handling and PLC/SCADA integration.</p></div>
-        </details>
-        <details class="reveal">
-          <summary>What certifications does he hold?</summary>
-          <div class="a"><p>Member of the Institution of Engineers, Bangladesh (<strong>MIEB M-40142</strong>) and holder of the <strong>Electrical Supervisor Competency Certificate (ABC Licence)</strong>. Education: B.Sc. in EEE (IIUC), EMBA in Operation Management (East West University), and a PG Diploma in Project Management.</p></div>
-        </details>
-        <details class="reveal">
-          <summary>What size of systems has he worked on?</summary>
-          <div class="a"><p>Substations up to <strong>7,000 kVA</strong> transformer capacity, connected loads up to <strong>4,500 kW</strong>, PFI plants of 3 × 1,000 kVAr, PLC/SCADA systems with <strong>700+ I/O signals</strong>, and generator packages including <strong>6 × 4,000 kVA</strong> prime 11kV sets at Dhaka Airport Terminal-3.</p></div>
-        </details>
-        <details class="reveal">
-          <summary>How can I get his CV or discuss a role?</summary>
-          <div class="a"><p>Email <strong><a href="mailto:shipan.barua123@gmail.com?subject=CV%20request%20—%20Shipan%20Barua">shipan.barua123@gmail.com</a></strong> or connect on <strong><a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">LinkedIn</a></strong>. Mention the role and location, and he will respond with his CV and availability.</p></div>
-        </details>
-      </div>
+      <ul class="contact-list">
+        <li>Email: <a href="mailto:shipan.barua123@gmail.com">shipan.barua123@gmail.com</a></li>
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">linkedin.com/in/shipan-barua</a></li>
+        <li>Location: Chattogram, Bangladesh</li>
+      </ul>
     </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact" aria-labelledby="contact-h">
-    <div class="wrap">
-      <div class="contact-band reveal">
-        <div>
-          <h2 id="contact-h">Looking for a <span class="grad-text">senior electrical engineer?</span></h2>
-          <p>Shipan is open to Senior Engineer / Assistant Manager / Project Manager roles in electrical, utilities, projects and automation — Chattogram first, then Dhaka and elsewhere in Bangladesh.</p>
-          <ul class="contact-points">
-            <li>11+ years — substations, switchgear, MCC, PLC/SCADA</li>
-            <li>Resident Engineer on a World Bank-funded project</li>
-            <li>IEB Member M-40142 · ABC Licence holder</li>
-          </ul>
-        </div>
-        <div class="contact-actions">
-          <a class="btn btn-primary" href="mailto:shipan.barua123@gmail.com?subject=Opportunity%20for%20Shipan%20Barua%20—%20Electrical%20Engineer">✉ Email Shipan</a>
-          <a class="btn btn-outline" href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
-          <button class="btn btn-outline" type="button" id="copyEmail">Copy email address</button>
-          <div class="email-line">shipan.barua123@gmail.com</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-</main>
+  </div>
+</section>
 
 <footer>
   <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a class="nav-brand" href="#top" aria-label="Shipan Barua — back to top"><span class="brand-mark" aria-hidden="true">SB</span>Shipan Barua</a>
-        <p>Electrical Engineer in Chattogram, Bangladesh — 11kV substations, HT/LT switchgear, MCC/LVDB/PFI, PLC/SCADA, testing &amp; commissioning. Resident Engineer (Electrical), Chattogram Steel Silo Project.</p>
-      </div>
-      <nav aria-label="Footer navigation">
-        <h3>Explore</h3>
-        <ul>
-          <li><a href="#about">About</a></li>
-          <li><a href="#expertise">Expertise</a></li>
-          <li><a href="#projects">Key Projects</a></li>
-          <li><a href="#credentials">Credentials</a></li>
-          <li><a href="#insights">Insights</a></li>
-          <li><a href="#faq">FAQ</a></li>
-        </ul>
-      </nav>
-      <div>
-        <h3>Connect</h3>
-        <ul>
-          <li><a href="mailto:shipan.barua123@gmail.com">shipan.barua123@gmail.com</a></li>
-          <li><a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">LinkedIn profile ↗</a></li>
-          <li><a href="#contact">Contact</a></li>
-          <li><a href="privacy.html">Privacy Policy</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© Shipan Barua · Electrical Engineer · Chattogram, Bangladesh</span>
-      <span>11kV Substation · MCC · PLC/SCADA · Testing &amp; Commissioning</span>
-    </div>
+    <span>© 2026 Shipan Barua — Electrical Engineer, Chattogram, Bangladesh</span>
+    <span><a href="privacy.html">Privacy Policy</a> · <a href="mailto:shipan.barua123@gmail.com">shipan.barua123@gmail.com</a></span>
   </div>
 </footer>
 
-<div class="toast" id="toast" role="status" aria-live="polite">Email address copied</div>
-<button class="to-top" id="toTop" type="button" aria-label="Back to top">↑</button>
-
 <script>
-(function(){
-  // Mobile menu
-  var btn = document.getElementById('menuBtn');
-  var links = document.getElementById('navLinks');
-  btn.addEventListener('click', function(){
-    var open = links.classList.toggle('open');
-    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    btn.textContent = open ? '✕' : '☰';
-  });
-  links.addEventListener('click', function(e){
-    if(e.target.tagName === 'A'){ links.classList.remove('open'); btn.setAttribute('aria-expanded','false'); btn.textContent='☰'; }
-  });
-
-  // Header shadow + back-to-top
-  var nav = document.getElementById('siteNav');
-  var toTop = document.getElementById('toTop');
-  function onScroll(){
-    var y = window.scrollY || 0;
-    nav.classList.toggle('scrolled', y > 8);
-    toTop.classList.toggle('show', y > 600);
-  }
-  window.addEventListener('scroll', onScroll, { passive:true });
-  onScroll();
-  toTop.addEventListener('click', function(){ window.scrollTo({ top:0, behavior:'smooth' }); });
-
-  // Scroll reveal
-  var revealEls = document.querySelectorAll('.reveal');
-  if('IntersectionObserver' in window){
-    var robs = new IntersectionObserver(function(entries){
-      entries.forEach(function(en){
-        if(en.isIntersecting){ en.target.classList.add('in'); robs.unobserve(en.target); }
-      });
-    }, { threshold: .12, rootMargin: '0px 0px -40px 0px' });
-    revealEls.forEach(function(el){ robs.observe(el); });
-  } else {
-    revealEls.forEach(function(el){ el.classList.add('in'); });
-  }
-
-  // Animated counters
-  function animateCount(el){
-    var target = parseInt(el.getAttribute('data-count'), 10);
-    if(isNaN(target)) return;
-    var dur = 1300, start = null;
-    function fmt(n){ return n.toLocaleString('en-US'); }
-    function tick(ts){
-      if(!start) start = ts;
-      var p = Math.min((ts - start) / dur, 1);
-      var eased = 1 - Math.pow(1 - p, 3);
-      el.textContent = fmt(Math.round(target * eased));
-      if(p < 1) requestAnimationFrame(tick);
-    }
-    requestAnimationFrame(tick);
-  }
-  var counters = document.querySelectorAll('[data-count]');
-  if('IntersectionObserver' in window){
-    var cobs = new IntersectionObserver(function(entries){
-      entries.forEach(function(en){
-        if(en.isIntersecting){ animateCount(en.target); cobs.unobserve(en.target); }
-      });
-    }, { threshold: .4 });
-    counters.forEach(function(el){ cobs.observe(el); });
-  }
-
-  // Skill filter
-  var filterBtns = document.querySelectorAll('.filters button');
-  var skills = document.querySelectorAll('#skillGrid .skill');
-  filterBtns.forEach(function(b){
-    b.addEventListener('click', function(){
-      filterBtns.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
-      b.setAttribute('aria-pressed','true');
-      var f = b.getAttribute('data-filter');
-      skills.forEach(function(s){
-        s.classList.toggle('hide', f !== 'all' && s.getAttribute('data-cat') !== f);
-      });
+  (function(){
+    var btn = document.getElementById('menuBtn');
+    var links = document.getElementById('navLinks');
+    if (!btn || !links) return;
+    btn.addEventListener('click', function(){
+      var open = links.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
     });
-  });
-
-  // Copy email
-  var toast = document.getElementById('toast');
-  var timer = null;
-  function showToast(msg){
-    toast.textContent = msg;
-    toast.classList.add('show');
-    clearTimeout(timer);
-    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2600);
-  }
-  document.getElementById('copyEmail').addEventListener('click', function(){
-    var email = 'shipan.barua123@gmail.com';
-    if(navigator.clipboard && navigator.clipboard.writeText){
-      navigator.clipboard.writeText(email).then(function(){ showToast('Email copied: ' + email); }, function(){ showToast(email); });
-    } else {
-      var ta = document.createElement('textarea');
-      ta.value = email; document.body.appendChild(ta); ta.select();
-      try{ document.execCommand('copy'); showToast('Email copied: ' + email); }catch(e){ showToast(email); }
-      document.body.removeChild(ta);
-    }
-  });
-
-  // Active nav link on scroll
-  var sections = ['about','expertise','projects','experience','skills','credentials','insights','faq','contact'];
-  var navMap = {};
-  document.querySelectorAll('.nav-links a').forEach(function(a){
-    var href = a.getAttribute('href');
-    if(href && href.charAt(0) === '#'){ navMap[href.slice(1)] = a; }
-  });
-  if('IntersectionObserver' in window){
-    var obs = new IntersectionObserver(function(entries){
-      entries.forEach(function(en){
-        if(en.isIntersecting){
-          document.querySelectorAll('.nav-links a').forEach(function(a){ a.classList.remove('active'); });
-          var link = navMap[en.target.id];
-          if(link) link.classList.add('active');
-        }
-      });
-    }, { rootMargin: '-40% 0px -55% 0px' });
-    sections.forEach(function(id){
-      var el = document.getElementById(id);
-      if(el) obs.observe(el);
+    links.addEventListener('click', function(e){
+      if (e.target.tagName === 'A') { links.classList.remove('open'); btn.setAttribute('aria-expanded','false'); }
     });
-  }
-})();
+  })();
 </script>
 </body>
 </html>

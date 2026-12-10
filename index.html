@@ -330,6 +330,18 @@
   .g-item p{margin:0; color:var(--muted); font-size:.9rem}
   .g-tag{display:inline-block; font-family:"IBM Plex Mono",monospace; font-size:.72rem; font-weight:600; color:var(--amber-2); border:1px solid var(--line-strong); border-radius:999px; padding:3px 9px; margin-bottom:9px}
 
+  /* Engineering in Action */
+  .action-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:18px}
+  @media (max-width:860px){ .action-grid{grid-template-columns:1fr} }
+  .a-item{background:linear-gradient(165deg, var(--surface-2), var(--surface)); border:1px solid var(--line); border-radius:var(--radius-lg); overflow:hidden; margin:0; transition:transform .2s ease, border-color .2s ease, box-shadow .2s ease}
+  .a-item:hover{transform:translateY(-4px); border-color:var(--line-strong); box-shadow:0 22px 46px rgba(2,8,16,.34)}
+  .a-item img{width:100%; height:340px; object-fit:cover; display:block}
+  @media (max-width:860px){ .a-item img{height:280px} }
+  .a-item figcaption{padding:20px 22px 22px}
+  .a-item h3{font-family:"Archivo",sans-serif; margin:0 0 7px; font-size:1.12rem; line-height:1.35}
+  .a-item p{margin:0; color:var(--muted); font-size:.94rem}
+  .action-note{margin-top:18px; color:var(--muted); font-size:.93rem}
+
   /* FAQ */
   .faq{display:grid; gap:12px}
   .faq details{background:linear-gradient(165deg, var(--surface-2), var(--surface)); border:1px solid var(--line); border-radius:var(--radius); padding:0; overflow:hidden; transition:border-color .2s ease}
@@ -387,6 +399,7 @@
     <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">☰</button>
     <nav class="nav-links" id="navLinks" aria-label="Main navigation">
       <a href="#about">About</a>
+      <a href="#action">In Action</a>
       <a href="#expertise">Expertise</a>
       <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
@@ -423,10 +436,10 @@
       </div>
       <figure class="hero-fig">
         <div class="frame">
-          <img src="site-img-1.webp" alt="Illustration of the Chattogram steel silo complex at sunset, showing the grain silos, the 11kV substation with transformers in the foreground, and the jetty wheat loading system on the river" width="2288" height="1088" fetchpriority="high" />
+          <img src="gallery/shipan-site-profile.webp" alt="Shipan Barua in a white safety helmet during a jetty inspection at the Chattogram Steel Silo Project, engineering team behind him" width="900" height="1200" fetchpriority="high" style="object-position:50% 18%" />
           <div class="hero-chip"><b>Now:</b> Resident Engineer (Electrical), Chattogram Steel Silo Project — 114,300 MT · 4,500 kW HT connection</div>
         </div>
-        <figcaption>Illustration of a steel silo plant, its substation and jetty — the kind of facility Shipan works on at the Chattogram Steel Silo Project.</figcaption>
+        <figcaption>Shipan Barua on site during a jetty inspection at the Chattogram Steel Silo Project — real project photo.</figcaption>
       </figure>
     </div>
 
@@ -471,6 +484,44 @@
   </section>
 
   <!-- EXPERTISE / SERVICES -->
+  <!-- Engineering in Action -->
+  <section id="action" aria-labelledby="action-h">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="sec-kicker">Engineering in Action</p>
+        <h2 id="action-h">Hands-On Engineering, On Site</h2>
+        <p class="sec-sub">Real moments from the Chattogram Steel Silo Project — supervising installation, testing panels before energization, and walking the PLC/SCADA system signal by signal. This is the day-to-day work behind the project numbers.</p>
+      </div>
+      <div class="action-grid">
+        <figure class="a-item reveal">
+          <img src="gallery/scada-review.webp" alt="Shipan Barua pointing at a PLC/SCADA process mimic screen during a commissioning review with a colleague" loading="lazy">
+          <figcaption><span class="g-tag">PLC / SCADA · Commissioning</span><h3>Reviewing the SCADA Mimic Before Interlock Testing</h3><p>Walking the process mimic with the team — every conveyor, gate and motor checked against the screen before interlock tests begin. The plant runs on 700+ PLC/SCADA I/O signals across 9 Remote I/O panels.</p></figcaption>
+        </figure>
+        <figure class="a-item reveal">
+          <img src="gallery/outdoor-panel-testing.webp" alt="Shipan Barua crouching at an outdoor electrical panel checking its door-mounted device while a technician watches" loading="lazy">
+          <figcaption><span class="g-tag">Testing &amp; Commissioning</span><h3>Pre-Energization Checks on an Outdoor Panel</h3><p>Checking a panel device at the equipment before energization — the small field checks that prevent big trips later. Testing and commissioning is where drawings meet reality.</p></figcaption>
+        </figure>
+        <figure class="a-item reveal">
+          <img src="gallery/shipan-cable-pulling-lv-panel.webp" alt="Shipan Barua supervising the team pulling a large power cable into the bottom entry of an LV switchgear panel" loading="lazy">
+          <figcaption><span class="g-tag">LV Switchgear · Installation</span><h3>Supervising Main Cable Pulling into the LV Panel</h3><p>Guiding the main cable entry into the LV switchgear lineup — bend radius, gland discipline and phase order verified at the panel, not after it.</p></figcaption>
+        </figure>
+        <figure class="a-item reveal">
+          <img src="gallery/shipan-transformer-positioning.webp" alt="Shipan Barua and the site team positioning a dry-type transformer inside the substation building" loading="lazy">
+          <figcaption><span class="g-tag">11kV Substation · Transformers</span><h3>Positioning a Dry-Type Transformer</h3><p>Setting a dry-type transformer in the substation building — alignment and safety clearances checked before the cables land. The substation runs 2×2,500 kVA + 1×2,000 kVA units with AVRs.</p></figcaption>
+        </figure>
+        <figure class="a-item reveal">
+          <img src="gallery/shipan-remote-io-supervision.webp" alt="Shipan Barua supervising Remote I/O panel wiring on an elevated platform at the silo structure" loading="lazy">
+          <figcaption><span class="g-tag">PLC / SCADA · Field Wiring</span><h3>Supervising Remote I/O Panel Wiring</h3><p>Remote I/O wiring at height on the silo structure — supervision means being where the work is, checking terminations before the loop tests start.</p></figcaption>
+        </figure>
+        <figure class="a-item reveal">
+          <img src="gallery/shipan-cable-tray-measurement.webp" alt="Shipan Barua supervising a cable tray measurement with a tape measure inside the conveyor gallery" loading="lazy">
+          <figcaption><span class="g-tag">Installation Verification</span><h3>Verifying Cable Tray Runs Against the Drawing</h3><p>Measuring the installed tray run against the drawing — as-builts are verified in the field, not assumed from the office.</p></figcaption>
+        </figure>
+      </div>
+      <p class="action-note reveal">More site photos — switchgear, earthing, jetty systems and energized MCC lineups — are in the <a href="#gallery">project gallery</a> below.</p>
+    </div>
+  </section>
+
   <section id="expertise" aria-labelledby="expertise-h">
     <div class="wrap">
       <div class="sec-head reveal">
@@ -793,11 +844,11 @@
       <div class="gallery-grid">
         <figure class="g-item reveal">
           <img src="gallery/switchgear-room.webp" alt="Shipan Barua standing with a colleague in the switchgear room between rows of LV panels at the Chattogram Steel Silo Project" loading="lazy">
-          <figcaption><span class="g-tag">Switchgear Room</span><h3>In the Switchgear Room</h3><p>Shipan with a colleague between the LV panel rows — months of supervision in one frame.</p></figcaption>
+          <figcaption><span class="g-tag">Switchgear Room</span><h3>In the Switchgear Room</h3><p>Shipan between the LV panel rows he supervised through installation and testing — LVDB and MCC lineups for a 4,500 kW facility.</p></figcaption>
         </figure>
         <figure class="g-item reveal">
           <img src="gallery/rmu-lineup.webp" alt="Full Westinghouse Alpha Series RMU 12kV lineup with incoming, metering and outgoing panels" loading="lazy">
-          <figcaption><span class="g-tag">11kV Substation</span><h3>11kV RMU Lineup</h3><p>Westinghouse RMU-12kV lineup — two incomings, metering panel and three outgoing feeders.</p></figcaption>
+          <figcaption><span class="g-tag">11kV Substation</span><h3>11kV RMU Lineup</h3><p>Westinghouse RMU-12kV lineup — two incomings, metering panel and three outgoing feeders, relay-tested before energization.</p></figcaption>
         </figure>
         <figure class="g-item reveal">
           <img src="gallery/lv-switchgear-lineup.webp" alt="Low-voltage switchgear lineup with air circuit breakers during installation" loading="lazy">
@@ -886,6 +937,26 @@
         <figure class="g-item reveal">
           <img src="gallery/local-control-box-ss709.webp" alt="Local Control Box SS-709 mounted on a concrete column beneath the silo structure" loading="lazy">
           <figcaption><span class="g-tag">Field Devices</span><h3>Local Control Box SS-709</h3><p>One of 235 local control boxes tying field motors to the PLC — local/remote control at the equipment.</p></figcaption>
+        </figure>
+        <figure class="g-item reveal">
+          <img src="gallery/mcc-71a-live-meters.webp" alt="Energized MCC-71A lineup with digital meters showing live voltage and current readings and R/Y/B indicator lamps lit" loading="lazy">
+          <figcaption><span class="g-tag">MCC · Energized</span><h3>MCC-71A Live Meter Readings</h3><p>Voltage, current and frequency proven on the meters before load transfer — energization is verified, not assumed.</p></figcaption>
+        </figure>
+        <figure class="g-item reveal">
+          <img src="gallery/plc-marshalling-panel.webp" alt="PLC and Remote I/O marshalling panel interior with dense terminal rows and cable ducts during wiring" loading="lazy">
+          <figcaption><span class="g-tag">PLC / SCADA</span><h3>PLC Marshalling Panel</h3><p>700+ I/O signals land here — marshalling discipline decides how smoothly site acceptance testing goes.</p></figcaption>
+        </figure>
+        <figure class="g-item reveal">
+          <img src="gallery/rmu-outgoing-feeders.webp" alt="Westinghouse Alpha Series RMU outgoing feeder panels AH4 to AH6 with protection relays and mimic diagrams" loading="lazy">
+          <figcaption><span class="g-tag">11kV Switchgear</span><h3>RMU Outgoing Feeders AH4–AH6</h3><p>Protection relays and mimic diagrams that must match the single-line diagram before the 11kV system is energized.</p></figcaption>
+        </figure>
+        <figure class="g-item reveal">
+          <img src="gallery/earthing-cadweld-joints.webp" alt="Four exothermic Cadweld joints joining copper earth rods to stranded copper conductors after welding" loading="lazy">
+          <figcaption><span class="g-tag">Earthing &amp; LPS</span><h3>Exothermic Earthing Joints</h3><p>Four welded joints in a row — a Cadweld joint never loosens, unlike a clamp. Part of the mesh earthing system with 15 copper rods.</p></figcaption>
+        </figure>
+        <figure class="g-item reveal">
+          <img src="gallery/panel-fuses-ct.webp" alt="Close-up of 160A NH fuse links with bolted cable lugs and a current transformer inside an LV panel" loading="lazy">
+          <figcaption><span class="g-tag">Protection</span><h3>NH Fuses &amp; CTs Inside the Panel</h3><p>160A NH fuses and current transformers — protection coordination you can touch, checked during panel testing.</p></figcaption>
         </figure>
         <figure class="g-item reveal">
           <video controls preload="none" poster="gallery/chain-conveyor-inspection-poster.webp" style="width:100%;height:auto;display:block">

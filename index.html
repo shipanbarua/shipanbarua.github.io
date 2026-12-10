@@ -3,15 +3,14 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light" />
+<meta name="color-scheme" content="light dark" />
 
-<title>Shipan Barua — Electrical Power Engineer | 11kV Substation, MCC, PLC/SCADA | Chattogram, Bangladesh</title>
-<meta name="description" content="Shipan Barua is an Electrical Engineer in Chattogram, Bangladesh with 11+ years of experience. Resident Engineer (Electrical) at the World Bank-funded Chattogram Steel Silo Project — 11kV substations, HT/LT switchgear, MCC, PLC/SCADA, testing & commissioning. MIEB M-40142, ABC Licence holder." />
+<title>Shipan Barua — Electrical Engineer, Chattogram | 11kV, MCC, PLC/SCADA</title>
+<meta name="description" content="Shipan Barua, Resident Engineer (Electrical) in Chattogram. 11+ years in 11kV substations, MCC/LVDB and PLC/SCADA commissioning." />
 <meta name="author" content="Shipan Barua" />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="https://shipanbarua.github.io/" />
 <meta name="google-site-verification" content="esA3DKshoxHKp01TgiTspLDcGOVpALM6KtBTNGk0SCk" />
-<meta name="keywords" content="Shipan Barua, Electrical Engineer Chattogram, Resident Engineer Electrical Bangladesh, 11kV substation, MCC, PLC SCADA, switchgear, testing and commissioning" />
 <meta name="geo.region" content="BD-C" />
 <meta name="geo.placename" content="Chattogram" />
 
@@ -116,7 +115,8 @@
   @media (max-width:900px){ .hero-grid{grid-template-columns:1fr; gap:30px} .hero{padding-top:42px} }
   .hero h1{color:#fff; font-size:clamp(2.3rem,5vw,3.4rem); margin:0 0 8px; font-weight:800}
   .hero-title{font-family:"Archivo",sans-serif; font-size:clamp(1.15rem,2.4vw,1.45rem); font-weight:700; color:#7fd1d9; margin:0 0 6px}
-  .hero-value{font-size:1.02rem; color:#cfe0ee; margin:0 0 16px; font-weight:600}
+  .hero-value{font-size:1.02rem; color:#cfe0ee; margin:0 0 8px; font-weight:600}
+  .hero-target{font-size:.98rem; color:#9fd8de; margin:0 0 16px; font-weight:600}
   .hero-lead{color:#dbe7f1; margin:0; max-width:58ch}
   .hero-actions{display:flex; flex-wrap:wrap; gap:12px; margin-top:26px}
   .hero-meta{margin-top:20px; font-size:.93rem; color:#b9cede; display:flex; flex-wrap:wrap; gap:6px 22px}
@@ -126,7 +126,8 @@
 
   /* Stats */
   .stats{background:var(--teal-soft); padding:26px 0}
-  .stats-grid{display:grid; grid-template-columns:repeat(5,1fr); gap:18px; text-align:center}
+  .stats-grid{display:grid; grid-template-columns:repeat(6,1fr); gap:18px; text-align:center}
+  @media (max-width:1000px){ .stats-grid{grid-template-columns:repeat(3,1fr)} }
   @media (max-width:820px){ .stats-grid{grid-template-columns:repeat(2,1fr)} .stats-grid .stat:last-child{grid-column:span 2} }
   .stat b{display:block; font-family:"Archivo",sans-serif; font-size:1.55rem; color:var(--navy); font-weight:800}
   .stat span{font-size:.85rem; color:var(--muted); font-weight:600}
@@ -213,6 +214,31 @@
   .contact-list{list-style:none; margin:18px 0 0; padding:0; display:grid; gap:8px}
   .contact-list a{color:#7fd1d9; font-weight:600}
 
+  .p-stats{display:flex; flex-wrap:wrap; gap:10px; margin:0 0 16px}
+  .p-stat{background:var(--teal-soft); border:1px solid var(--line); border-radius:8px; padding:8px 14px; font-size:.9rem}
+  .p-stat b{color:var(--navy)}
+  .spec-table{width:100%; border-collapse:collapse; margin:0 0 6px; font-size:.95rem}
+  .spec-table th,.spec-table td{border:1px solid var(--line); padding:9px 12px; text-align:left; vertical-align:top}
+  .spec-table th{background:var(--teal-soft); color:var(--navy); width:34%}
+  .sld-fig{margin:18px 0 0}
+  .sld-fig img{border:1px solid var(--line); border-radius:8px; width:100%}
+  .sld-fig figcaption{font-size:.86rem; color:var(--muted); margin-top:8px}
+  .g-hidden{display:none}
+  .show-more-wrap{text-align:center; margin-top:24px}
+  .date-tag{font-size:.82rem; font-weight:700; color:var(--teal-dark); margin:0 0 6px}
+  .contact-form{display:grid; gap:12px; margin-top:22px; max-width:560px}
+  .contact-form label{font-weight:600; color:#eaf2f8; font-size:.95rem}
+  .contact-form input,.contact-form textarea{width:100%; padding:11px 13px; border-radius:8px; border:1px solid rgba(255,255,255,.35); background:rgba(255,255,255,.08); color:#fff; font:inherit}
+  .contact-form .form-note{font-size:.85rem; color:#b9cede; margin:0}
+  .theme-btn{background:transparent; border:1px solid rgba(255,255,255,.4); color:#fff; border-radius:8px; min-height:44px; padding:8px 13px; font:inherit; font-weight:600; cursor:pointer}
+  html[data-theme="dark"]{--ink:#dbe7f1; --muted:#a9c2d6; --line:#2a4a66; --bg:#0c1d30; --bg-alt:#10273e; --teal-soft:#12303d}
+  html[data-theme="dark"] body{background:var(--bg); color:var(--ink)}
+  html[data-theme="dark"] h1,html[data-theme="dark"] h2,html[data-theme="dark"] h3{color:#eaf2f8}
+  html[data-theme="dark"] .project-card,html[data-theme="dark"] .exp-card,html[data-theme="dark"] .edu-card,html[data-theme="dark"] .skill-card,html[data-theme="dark"] .g-item,html[data-theme="dark"] .a-item{background:#10273e}
+  html[data-theme="dark"] .skill-card h3 a{color:#eaf2f8}
+  html[data-theme="dark"] .focus-card p{color:var(--ink)}
+  html[data-theme="dark"] .spec-table th{color:#eaf2f8}
+  html[data-theme="dark"] .p-stat b{color:#eaf2f8}
   footer{background:var(--navy); color:#a9c2d6; padding:26px 0; font-size:.9rem}
   footer .wrap{display:flex; flex-wrap:wrap; gap:8px 26px; justify-content:space-between}
   footer a{color:#7fd1d9}
@@ -232,7 +258,9 @@
       <a href="#expertise">Expertise</a>
       <a href="#education">Education</a>
       <a href="#insights">Insights</a>
+      <a href="#gallery">Gallery</a>
       <a href="#contact">Contact</a>
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="Toggle dark mode">Dark</button>
     </nav>
   </div>
 </header>
@@ -241,7 +269,8 @@
   <div class="wrap hero-grid">
     <div>
       <h1 id="hero-h">Shipan Barua</h1>
-      <p class="hero-title">Senior Electrical Engineer | Resident Engineer</p>
+      <p class="hero-title">Resident Engineer (Electrical)</p>
+      <p class="hero-target">Targeting Senior Electrical Engineer / Assistant Manager / Electrical Project Manager roles</p>
       <p class="hero-value">Electrical Infrastructure • MEP Systems • Power Distribution • Project Management</p>
       <p class="hero-lead">Electrical engineer with <strong>11+ years of experience</strong> in 11kV substations, HT/LT switchgear, MCC/LVDB/PFI systems, generators, PLC/SCADA and testing &amp; commissioning. Currently Resident Engineer (Electrical) on the World Bank-funded Chattogram Steel Silo Project, supervising a 4,500 kW electrical installation from design review to energization.</p>
       <div class="hero-actions">
@@ -250,13 +279,14 @@
         <a class="btn btn-outline" href="#contact">Contact</a>
       </div>
       <div class="hero-meta">
+        <span>Open to opportunities · Based in Chattogram · Open to Chattogram / Dhaka roles · All over Bangladesh</span>
         <span>📍 Chattogram, Bangladesh</span>
         <span>MIEB M-40142</span>
         <span>ABC Licence holder</span>
       </div>
     </div>
     <figure class="hero-fig">
-      <img src="gallery/shipan-site-profile.webp" alt="Shipan Barua on site during a jetty inspection at the Chattogram Steel Silo Project" />
+      <img src="gallery/shipan-site-profile.webp" alt="Shipan Barua on site during a jetty inspection at the Chattogram Steel Silo Project" / width="900" height="1200">
       <figcaption>Shipan Barua on site — Chattogram Steel Silo Project.</figcaption>
     </figure>
   </div>
@@ -266,7 +296,8 @@
   <div class="wrap stats-grid">
     <div class="stat"><b>11+</b><span>Years of experience</span></div>
     <div class="stat"><b>114,300 MT</b><span>Silo capacity supervised</span></div>
-    <div class="stat"><b>4,500 kW</b><span>Connected HT load</span></div>
+    <div class="stat"><b>24 MVA</b><span>Prime generation — Airport T3</span></div>
+    <div class="stat"><b>3</b><span>MRT stations — MEP scope</span></div>
     <div class="stat"><b>7,000 kVA</b><span>Transformer capacity</span></div>
     <div class="stat"><b>700+</b><span>PLC/SCADA I/O signals</span></div>
   </div>
@@ -318,18 +349,18 @@
         <h3>Electrical Engineer — Projects</h3>
         <p class="job-org">Cross World Power Ltd., Dhaka</p>
         <ul>
-          <li>Delivered the MEP subcontract (electrical, plumbing, HVAC) for three MRT Line-6 CP-05 elevated stations — Bijoy Sarani, Farmgate and Karwan Bazar — under the Tekken-AML-Abenikko JV (LoA value BDT 376,312,536.70).</li>
+          <li>Delivered the MEP subcontract (electrical, plumbing, HVAC) for three MRT Line-6 CP-05 elevated stations — Bijoy Sarani, Farmgate and Karwan Bazar — under the Tekken-AML-Abenikko JV (subcontract value approx. BDT 37 crore).</li>
           <li>Executed the HSIA Terminal-3 generator set package under the Aviation Dhaka Consortium / Samsung C&amp;T: 6 × 4,000 kVA prime 11kV generators for the Generator House, plus 300 kVA (Aeronautical Ground Lighting Station) and 500 kVA (Fire Fighting Station) emergency generators with ATS panels.</li>
-          <li>Handled MV switchgear, generator synchronization panel, fuel system and SCADA workstation scope (EUR 1,114,389 + BDT 79,044,853.67).</li>
+          <li>Handled MV switchgear, generator synchronization panel, fuel system and SCADA workstation scope (package value approx. EUR 1.1 million + BDT 7.9 crore).</li>
           <li>Carried out load-bank tests and factory witness tests for the generator packages.</li>
         </ul>
       </article>
       <article class="job">
-        <p class="job-dates">May 2015 – Jun 2017</p>
+        <p class="job-dates">Jun 2015 – Jun 2017</p>
         <h3>Senior Engineer / Assistant Engineer (Design &amp; Estimation)</h3>
         <p class="job-org">Automation Engineering &amp; Controls Ltd., Agrabad, Chattogram</p>
         <ul>
-          <li>Senior Engineer (Design &amp; Estimation), May–Jun 2017; Assistant Engineer (Design &amp; Estimation), Jun 2015–May 2017.</li>
+          <li>Assistant Engineer (Design &amp; Estimation), Jun 2015 – May 2017 → Senior Engineer (Design &amp; Estimation), May – Jun 2017.</li>
           <li>Prepared electrical designs, load calculations, single-line diagrams and BOQs for industrial and commercial projects.</li>
           <li>Estimated switchgear, panel and automation packages for tender submissions.</li>
         </ul>
@@ -357,20 +388,30 @@
         <li>Automation: PLC/SCADA with 700+ I/O signals and local/remote control stations; Vigan wheat loading/unloading system at the jetty.</li>
         <li>Earthing &amp; lightning protection: mesh earthing with Cadweld exothermic welding and 15 copper grounding rods; 2 ESE arresters; 5 kW on-grid solar lighting system.</li>
       </ul>
+      <div class="p-stats">
+        <span class="p-stat"><b>114,300 MT</b> silo capacity</span>
+        <span class="p-stat"><b>4,500 kW</b> HT load</span>
+        <span class="p-stat"><b>7,000 kVA</b> transformers</span>
+        <span class="p-stat"><b>700+</b> PLC/SCADA I/O</span>
+      </div>
       <div class="p-photos">
         <figure>
-          <img src="gallery/mcc-70-energized.webp" alt="Energized MCC-70 motor control centre lineup with indicator lamps lit in the MCC room" loading="lazy">
+          <img src="gallery/mcc-70-energized.webp" alt="Energized MCC-70 motor control centre lineup with indicator lamps lit in the MCC room" loading="lazy" width="1200" height="900">
           <figcaption>MCC-70 lineup energized after commissioning checks.</figcaption>
         </figure>
         <figure>
-          <img src="gallery/rmu-lineup.webp" alt="Full Westinghouse Alpha Series RMU 12kV lineup with incoming, metering and outgoing panels" loading="lazy">
-          <figcaption>11kV RMU lineup — incomings, metering and outgoing feeders.</figcaption>
+          <img src="gallery/silo-panorama.webp" alt="SYMAGA steel wheat silos with the roof conveyor gallery against a clear blue sky" loading="lazy" width="1200" height="900">
+          <figcaption>Steel silos and roof gallery — 114,300 MT of storage.</figcaption>
         </figure>
         <figure>
-          <img src="gallery/jetty-unloader-arm.webp" alt="Yellow Vigan ship unloader arm and cable reel extending over the river at the jetty" loading="lazy">
-          <figcaption>Vigan ship unloader at the jetty — ship-to-silo wheat handling.</figcaption>
+          <img src="gallery/sld-lvdb-71-redacted.webp" alt="Redacted three-line diagram of LVDB-70 and LVDB-71 incomers showing busbar ratings, CTs and metering" loading="lazy" width="1600" height="1001">
+          <figcaption>LVDB incomer diagram (redacted) — busbar ratings, CTs and metering.</figcaption>
         </figure>
       </div>
+      <figure class="sld-fig">
+        <img src="gallery/sld-lvdb-redacted.webp" alt="Redacted single-line diagram showing the 11kV substation, three transformers and LVDB 70, 71 and 72 distribution boards" loading="lazy" width="1600" height="1119">
+        <figcaption><strong>Single-Line Diagram — 11kV substation to LVDB 70/71/72</strong> (title block, signatures and identifying marks removed for confidentiality). The full electrical architecture I supervise: dual 11kV incomings, SF6 switchgear, HT-AVRs, transformers TR70–TR72 and the three LV distribution boards. <a href="Shipan_Barua_Silo_Project_Fact_Sheet.pdf" download>Download the 1-page Project Fact Sheet (PDF)</a>.</figcaption>
+      </figure>
     </article>
 
     <article class="project-card">
@@ -379,19 +420,21 @@
       <p class="p-role"><strong>My role:</strong> Electrical engineer with the MEP subcontractor (Cross World Power Ltd.) — execution side: installation, testing and handover of station electrical systems.</p>
       <ul>
         <li>MEP subcontract (electrical, plumbing, ventilation &amp; air conditioning) for three elevated stations: Bijoy Sarani, Farmgate and Karwan Bazar.</li>
-        <li>Subcontract value BDT 376,312,536.70.</li>
+        <li>Subcontract value approx. BDT 37 crore.</li>
         <li>Station power distribution, lighting, small power and associated MEP electrical works delivered under the main contractor's programme.</li>
       </ul>
-      <div class="p-photos">
-        <figure>
-          <img src="gallery/lv-switchgear-lineup.webp" alt="Low-voltage switchgear lineup with air circuit breakers during installation" loading="lazy">
-          <figcaption>LV switchgear installation — representative of the station distribution work.</figcaption>
-        </figure>
-        <figure>
-          <img src="gallery/local-control-box.webp" alt="Open local control box showing labelled control wires on a terminal rail and door-mounted pushbuttons" loading="lazy">
-          <figcaption>Local control wiring discipline — labelled ferrules and terminal checks. (Site photo from my current project.)</figcaption>
-        </figure>
+      <div class="p-stats">
+        <span class="p-stat"><b>3</b> elevated stations</span>
+        <span class="p-stat"><b>Approx. BDT 37 crore</b> subcontract</span>
+        <span class="p-stat"><b>MEP</b> electrical, plumbing, HVAC</span>
       </div>
+      <table class="spec-table">
+        <tr><th>Stations</th><td>Bijoy Sarani, Farmgate, Karwan Bazar (elevated)</td></tr>
+        <tr><th>Package</th><td>CP-05 MEP subcontract — electrical, plumbing, ventilation &amp; air conditioning</td></tr>
+        <tr><th>Electrical scope</th><td>Station power distribution, lighting, small power and associated MEP electrical works</td></tr>
+        <tr><th>Main contractor</th><td>Tekken-AML-Abenikko JV</td></tr>
+        <tr><th>Subcontract value</th><td>Approx. BDT 37 crore</td></tr>
+      </table>
     </article>
 
     <article class="project-card">
@@ -402,18 +445,21 @@
         <li>6 × 4,000 kVA prime-rated 11kV diesel generators for the Generator House (24 MVA total).</li>
         <li>Emergency generators: 300 kVA for the Aeronautical Ground Lighting Station and 500 kVA for the Fire Fighting Station, each with ATS/AMF panels.</li>
         <li>MV switchgear, generator synchronization panel, fuel system (2 × 200,000 L bulk tanks; 6 × 6,500 L daily tanks) and SCADA workstation.</li>
-        <li>Package value EUR 1,114,389 + BDT 79,044,853.67; load-bank and factory witness tests completed.</li>
+        <li>Package value approx. EUR 1.1 million + BDT 7.9 crore; load-bank and factory witness tests completed.</li>
       </ul>
-      <div class="p-photos">
-        <figure>
-          <img src="gallery/containerized-gensets.webp" alt="Stacked containerized diesel generator sets on concrete plinths at a project site" loading="lazy">
-          <figcaption>Generator sets on plinths — backup power installation work. (Site photo from my current project.)</figcaption>
-        </figure>
-        <figure>
-          <img src="gallery/panel-fuses-ct.webp" alt="Close-up of 160A NH fuse links with bolted cable lugs and a current transformer inside an LV panel" loading="lazy">
-          <figcaption>Protection devices and CTs verified during panel testing. (Site photo from my current project.)</figcaption>
-        </figure>
+      <div class="p-stats">
+        <span class="p-stat"><b>24 MVA</b> prime generation</span>
+        <span class="p-stat"><b>6 × 4,000 kVA</b> 11kV generators</span>
+        <span class="p-stat"><b>300 + 500 kVA</b> emergency sets with ATS</span>
       </div>
+      <table class="spec-table">
+        <tr><th>Prime generation</th><td>6 × 4,000 kVA, 11 kV diesel generators — Generator House (24 MVA total)</td></tr>
+        <tr><th>Emergency generation</th><td>300 kVA (Aeronautical Ground Lighting Station) and 500 kVA (Fire Fighting Station), each with ATS/AMF panels</td></tr>
+        <tr><th>Systems</th><td>MV switchgear, generator synchronization panel, SCADA workstation</td></tr>
+        <tr><th>Fuel system</th><td>2 × 200,000 L bulk tanks; 6 × 6,500 L daily tanks</td></tr>
+        <tr><th>Testing</th><td>Load-bank tests and factory witness tests</td></tr>
+        <tr><th>Package value</th><td>Approx. EUR 1.1 million + BDT 7.9 crore</td></tr>
+      </table>
     </article>
   </div>
 </section>
@@ -454,6 +500,21 @@
         <p>Drawing and BOQ review, contractor and vendor supervision, RFI management, progress coordination with consultants and clients, BOQ-based estimation.</p>
       </div>
     </div>
+    <h3 style="margin:34px 0 14px">Skills &amp; Software</h3>
+    <div class="exp-grid">
+      <div class="exp-card">
+        <h3>Software</h3>
+        <p>AutoCAD (single-line diagrams and layouts), Odoo ERP, MS Office.</p>
+      </div>
+      <div class="exp-card">
+        <h3>Engineering Skills</h3>
+        <p>Load calculation, BOQ preparation, tender documents, single-line diagrams (SLD).</p>
+      </div>
+      <div class="exp-card">
+        <h3>Languages</h3>
+        <p>Bangla (native), English (professional working).</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -466,27 +527,27 @@
       </div>
       <div class="action-grid">
         <figure class="a-item">
-          <img src="gallery/scada-review.webp" alt="Shipan Barua pointing at a PLC/SCADA process mimic screen during a commissioning review with a colleague" loading="lazy">
+          <img src="gallery/scada-review.webp" alt="Shipan Barua pointing at a PLC/SCADA process mimic screen during a commissioning review with a colleague" loading="lazy" width="643" height="858">
           <figcaption><span class="g-tag">PLC / SCADA · Commissioning</span><h3>Reviewing the SCADA Mimic Before Interlock Testing</h3><p>Walking the process mimic with the team — every conveyor, gate and motor checked against the screen before interlock tests begin. The plant runs on 700+ PLC/SCADA I/O signals across 9 Remote I/O panels.</p></figcaption>
         </figure>
         <figure class="a-item">
-          <img src="gallery/outdoor-panel-testing.webp" alt="Shipan Barua crouching at an outdoor electrical panel checking its door-mounted device while a technician watches" loading="lazy">
+          <img src="gallery/outdoor-panel-testing.webp" alt="Shipan Barua crouching at an outdoor electrical panel checking its door-mounted device while a technician watches" loading="lazy" width="1103" height="1471">
           <figcaption><span class="g-tag">Testing &amp; Commissioning</span><h3>Pre-Energization Checks on an Outdoor Panel</h3><p>Checking a panel device at the equipment before energization — the small field checks that prevent big trips later. Testing and commissioning is where drawings meet reality.</p></figcaption>
         </figure>
         <figure class="a-item">
-          <img src="gallery/shipan-cable-pulling-lv-panel.webp" alt="Shipan Barua supervising the team pulling a large power cable into the bottom entry of an LV switchgear panel" loading="lazy">
+          <img src="gallery/shipan-cable-pulling-lv-panel.webp" alt="Shipan Barua supervising the team pulling a large power cable into the bottom entry of an LV switchgear panel" loading="lazy" width="1200" height="900">
           <figcaption><span class="g-tag">LV Switchgear · Installation</span><h3>Supervising Main Cable Pulling into the LV Panel</h3><p>Guiding the main cable entry into the LV switchgear lineup — bend radius, gland discipline and phase order verified at the panel, not after it.</p></figcaption>
         </figure>
         <figure class="a-item">
-          <img src="gallery/shipan-transformer-positioning.webp" alt="Shipan Barua and the site team positioning a dry-type transformer inside the substation building" loading="lazy">
+          <img src="gallery/shipan-transformer-positioning.webp" alt="Shipan Barua and the site team positioning a dry-type transformer inside the substation building" loading="lazy" width="900" height="1200">
           <figcaption><span class="g-tag">11kV Substation · Transformers</span><h3>Positioning a Dry-Type Transformer</h3><p>Setting a dry-type transformer in the substation building — alignment and safety clearances checked before the cables land. The substation runs 2×2,500 kVA + 1×2,000 kVA units with AVRs.</p></figcaption>
         </figure>
         <figure class="a-item">
-          <img src="gallery/shipan-remote-io-supervision.webp" alt="Shipan Barua supervising Remote I/O panel wiring on an elevated platform at the silo structure" loading="lazy">
+          <img src="gallery/shipan-remote-io-supervision.webp" alt="Shipan Barua supervising Remote I/O panel wiring on an elevated platform at the silo structure" loading="lazy" width="649" height="865">
           <figcaption><span class="g-tag">PLC / SCADA · Field Wiring</span><h3>Supervising Remote I/O Panel Wiring</h3><p>Remote I/O wiring at height on the silo structure — supervision means being where the work is, checking terminations before the loop tests start.</p></figcaption>
         </figure>
         <figure class="a-item">
-          <img src="gallery/shipan-cable-tray-measurement.webp" alt="Shipan Barua supervising a cable tray measurement with a tape measure inside the conveyor gallery" loading="lazy">
+          <img src="gallery/shipan-cable-tray-measurement.webp" alt="Shipan Barua supervising a cable tray measurement with a tape measure inside the conveyor gallery" loading="lazy" width="900" height="1200">
           <figcaption><span class="g-tag">Installation Verification</span><h3>Verifying Cable Tray Runs Against the Drawing</h3><p>Measuring the installed tray run against the drawing — as-builts are verified in the field, not assumed from the office.</p></figcaption>
         </figure>
       </div>
@@ -530,25 +591,29 @@
       <div class="sec-head">
         <p class="sec-kicker">Insights</p>
         <h2 id="insights-h">Insights &amp; Field Notes</h2>
-        <p>Practical notes from substation, MCC and PLC/SCADA commissioning work — written from the field, updated regularly.</p>
+        <p>Practical notes from substation, MCC and PLC/SCADA commissioning work — written from the field.</p>
       </div>
       <div class="skill-grid">
         <article class="skill-card">
+          <p class="date-tag"><time datetime="2026-12-10">10 Dec 2026</time></p>
           <h3><a href="posts/11kv-substation-commissioning.html">11kV Substation Commissioning: What I Check Before First Energization</a></h3>
           <p>Insulation tests, protection injection, earthing and the staged energization sequence — field notes from a 7,000 kVA substation feeding a 4,500 kW facility.</p>
           <p><a href="posts/11kv-substation-commissioning.html">Read the article →</a></p>
         </article>
         <article class="skill-card">
+          <p class="date-tag"><time datetime="2026-12-10">10 Dec 2026</time></p>
           <h3><a href="posts/power-factor-correction-pfi-panel.html">Power Factor Correction PFI Panel Sizing: Mistakes That Cost You Every Month</a></h3>
           <p>Why PFI panels miss their target: sizing from nameplate instead of load profile, step hunting, harmonics and the maintenance nobody schedules.</p>
           <p><a href="posts/power-factor-correction-pfi-panel.html">Read the article →</a></p>
         </article>
         <article class="skill-card">
+          <p class="date-tag"><time datetime="2026-12-09">9 Dec 2026</time></p>
           <h3><a href="posts/mcc-panel-testing-checklist.html">MCC Panel Testing Before Energization: My Field Checklist</a></h3>
           <p>Four tests that catch most MCC faults before energization day — insulation resistance, control wiring continuity, overload relay settings and phase sequence. Includes a short video.</p>
           <p><a href="posts/mcc-panel-testing-checklist.html">Read the article →</a></p>
         </article>
         <article class="skill-card">
+          <p class="date-tag"><time datetime="2026-12-09">9 Dec 2026</time></p>
           <h3><a href="posts/plc-scada-interlock-testing.html">PLC/SCADA Interlock Testing: Test the Whole Chain, Not One Machine</a></h3>
           <p>Lessons from commissioning interlocks on a 114,300 MT wheat silo and jetty unloading system — why the full chain must be tested together, ship side to silo top.</p>
           <p><a href="posts/plc-scada-interlock-testing.html">Read the article →</a></p>
@@ -566,119 +631,103 @@
       </div>
       <div class="gallery-grid">
         <figure class="g-item">
-          <img src="gallery/switchgear-room.webp" alt="Shipan Barua standing with a colleague in the switchgear room between rows of LV panels at the Chattogram Steel Silo Project" loading="lazy">
+          <img src="gallery/switchgear-room.webp" alt="Shipan Barua standing with a colleague in the switchgear room between rows of LV panels at the Chattogram Steel Silo Project" loading="lazy" width="1200" height="1600">
           <figcaption><span class="g-tag">Switchgear Room</span><h3>In the Switchgear Room</h3><p>Shipan between the LV panel rows he supervised through installation and testing — LVDB and MCC lineups for a 4,500 kW facility.</p></figcaption>
         </figure>
         <figure class="g-item">
-          <img src="gallery/rmu-lineup.webp" alt="Full Westinghouse Alpha Series RMU 12kV lineup with incoming, metering and outgoing panels" loading="lazy">
+          <img src="gallery/rmu-lineup.webp" alt="Full Westinghouse Alpha Series RMU 12kV lineup with incoming, metering and outgoing panels" loading="lazy" width="1200" height="900">
           <figcaption><span class="g-tag">11kV Substation</span><h3>11kV RMU Lineup</h3><p>Westinghouse RMU-12kV lineup — two incomings, metering panel and three outgoing feeders, relay-tested before energization.</p></figcaption>
         </figure>
         <figure class="g-item">
-          <img src="gallery/lv-switchgear-lineup.webp" alt="Low-voltage switchgear lineup with air circuit breakers during installation" loading="lazy">
+          <img src="gallery/lv-switchgear-lineup.webp" alt="Low-voltage switchgear lineup with air circuit breakers during installation" loading="lazy" width="1200" height="1600">
           <figcaption><span class="g-tag">MCC / LVDB</span><h3>LV Switchgear Lineup</h3><p>LVDB/MCC panels during installation — every ACB is tested before it ever sees load.</p></figcaption>
         </figure>
         <figure class="g-item">
-          <img src="gallery/pfi-capacitor-bank.webp" alt="Close-up of PFI capacitor cans with discharge resistors and a detuned reactor inside a power factor correction panel" loading="lazy">
+          <img src="gallery/pfi-capacitor-bank.webp" alt="Close-up of PFI capacitor cans with discharge resistors and a detuned reactor inside a power factor correction panel" loading="lazy" width="1200" height="899">
           <figcaption><span class="g-tag">PFI · Power Factor</span><h3>PFI Capacitor Bank</h3><p>Capacitor cans and detuned reactor inside the PFI panel — power factor is a hardware story.</p></figcaption>
         </figure>
-        <figure class="g-item">
-          <img src="gallery/pfi-panel-interior.webp" alt="PFI panel interior showing four capacitor step trays with contactors and NH fuses" loading="lazy">
+        <figure class="g-item g-hidden">
+          <img src="gallery/pfi-panel-interior.webp" alt="PFI panel interior showing four capacitor step trays with contactors and NH fuses" loading="lazy" width="1200" height="1599">
           <figcaption><span class="g-tag">PFI · Power Factor</span><h3>PFI Steps &amp; Contactors</h3><p>Four capacitor steps with contactors and fuses, switched by the power factor controller.</p></figcaption>
         </figure>
         <figure class="g-item">
-          <img src="gallery/jetty-unloader-visit.webp" alt="Engineers in helmets and hi-vis vests inspecting the yellow jetty wheat unloader structure beside the river" loading="lazy">
+          <img src="gallery/jetty-unloader-visit.webp" alt="Engineers in helmets and hi-vis vests inspecting the yellow jetty wheat unloader structure beside the river" loading="lazy" width="1200" height="899">
           <figcaption><span class="g-tag">Jetty Systems</span><h3>Jetty Unloader Inspection</h3><p>Site visit at the jetty wheat unloader — the ship-to-silo chain starts here.</p></figcaption>
         </figure>
-        <figure class="g-item">
-          <img src="gallery/outdoor-panel-testing.webp" alt="Shipan checking an outdoor electrical panel device while a technician watches, conveyor gallery behind" loading="lazy">
-          <figcaption><span class="g-tag">Testing &amp; Commissioning</span><h3>Outdoor Panel Checks</h3><p>Checking an outdoor panel before energization — small checks here prevent big trips later.</p></figcaption>
-        </figure>
-        <figure class="g-item">
-          <img src="gallery/local-control-box.webp" alt="Open local control box showing labelled control wires on a terminal rail and door-mounted pushbuttons" loading="lazy">
+        <figure class="g-item g-hidden">
+          <img src="gallery/local-control-box.webp" alt="Open local control box showing labelled control wires on a terminal rail and door-mounted pushbuttons" loading="lazy" width="1200" height="1600">
           <figcaption><span class="g-tag">Control Wiring</span><h3>Local Control Box Wiring</h3><p>Labelled ferrules and terminal discipline inside a local control box make loop checks painless.</p></figcaption>
         </figure>
         <figure class="g-item">
-          <img src="gallery/motor-local-control.webp" alt="Conveyor drive motor with fluid coupling beside its wall-mounted local control box" loading="lazy">
+          <img src="gallery/motor-local-control.webp" alt="Conveyor drive motor with fluid coupling beside its wall-mounted local control box" loading="lazy" width="1200" height="899">
           <figcaption><span class="g-tag">Motors &amp; Drives</span><h3>Drive Motor &amp; Local Control</h3><p>A conveyor drive and its local control box — local/remote selection starts at the motor.</p></figcaption>
         </figure>
         <figure class="g-item">
-          <img src="gallery/containerized-gensets.webp" alt="Stacked containerized diesel generator sets on concrete plinths at the project site" loading="lazy">
+          <img src="gallery/containerized-gensets.webp" alt="Stacked containerized diesel generator sets on concrete plinths at the project site" loading="lazy" width="1200" height="899">
           <figcaption><span class="g-tag">Backup Power</span><h3>Containerized Generator Sets</h3><p>Containerized gensets on their plinths — backup power for a 4,500 kW facility.</p></figcaption>
         </figure>
         <figure class="g-item">
-          <img src="gallery/earthing-exothermic-weld.webp" alt="Close-up of an exothermic Cadweld joint fusing a copper earth rod to a stranded copper conductor" loading="lazy">
+          <img src="gallery/earthing-exothermic-weld.webp" alt="Close-up of an exothermic Cadweld joint fusing a copper earth rod to a stranded copper conductor" loading="lazy" width="1200" height="900">
           <figcaption><span class="g-tag">Earthing &amp; LPS</span><h3>Exothermic Earthing Weld</h3><p>A Cadweld joint fusing rod and conductor into one piece of copper — a welded joint never loosens.</p></figcaption>
         </figure>
         <figure class="g-item">
-          <img src="gallery/transformer-cable-terminations.webp" alt="Colour-coded single-core LV cables with bolted lugs terminated inside a transformer termination box" loading="lazy">
+          <img src="gallery/transformer-cable-terminations.webp" alt="Colour-coded single-core LV cables with bolted lugs terminated inside a transformer termination box" loading="lazy" width="724" height="1200">
           <figcaption><span class="g-tag">Transformers</span><h3>Transformer LV Terminations</h3><p>Colour-coded single-core cables landed on the transformer — phase identification done right.</p></figcaption>
         </figure>
-        <figure class="g-item">
-          <img src="gallery/silo-hopper-weighing.webp" alt="Silo discharge hoppers with blue load-cell weighing units along the gallery walkway" loading="lazy">
+        <figure class="g-item g-hidden">
+          <img src="gallery/silo-hopper-weighing.webp" alt="Silo discharge hoppers with blue load-cell weighing units along the gallery walkway" loading="lazy" width="900" height="1200">
           <figcaption><span class="g-tag">Process Systems</span><h3>Silo Hoppers &amp; Weighing</h3><p>Discharge hoppers with load-cell weighing units — where stored wheat becomes a measured flow.</p></figcaption>
         </figure>
         <figure class="g-item">
-          <img src="gallery/jetty-unloader-cranes.webp" alt="Yellow jetty ship-unloader cranes and conveyor gallery along the river jetty" loading="lazy">
+          <img src="gallery/jetty-unloader-cranes.webp" alt="Yellow jetty ship-unloader cranes and conveyor gallery along the river jetty" loading="lazy" width="1200" height="675">
           <figcaption><span class="g-tag">Jetty Systems</span><h3>Jetty Ship-Unloaders</h3><p>The ship-unloader cranes on the river jetty — where the whole silo operation begins.</p></figcaption>
         </figure>
-        <figure class="g-item">
-          <img src="gallery/cable-tray-installation.webp" alt="Workers installing wire-mesh cable tray sections vertically against a concrete column" loading="lazy">
+        <figure class="g-item g-hidden">
+          <img src="gallery/cable-tray-installation.webp" alt="Workers installing wire-mesh cable tray sections vertically against a concrete column" loading="lazy" width="886" height="1181">
           <figcaption><span class="g-tag">Cable Systems</span><h3>Wire-Mesh Cable Tray</h3><p>Mesh tray going up under supervision — neat routing today means easy fault-finding tomorrow.</p></figcaption>
         </figure>
         <figure class="g-item">
-          <img src="gallery/site-team-substation.webp" alt="Shipan Barua in a white helmet with three colleagues in front of the substation building and conveyor gallery" loading="lazy">
+          <img src="gallery/site-team-substation.webp" alt="Shipan Barua in a white helmet with three colleagues in front of the substation building and conveyor gallery" loading="lazy" width="900" height="1200">
           <figcaption><span class="g-tag">Site Team</span><h3>With the Site Team</h3><p>Shipan with colleagues at the substation building — projects are built by people first.</p></figcaption>
         </figure>
-        <figure class="g-item">
-          <img src="gallery/mcc-70-energized.webp" alt="Energized MCC-70 motor control centre lineup with indicator lamps lit in the MCC room" loading="lazy">
-          <figcaption><span class="g-tag">MCC · Commissioning</span><h3>MCC-70 Energized</h3><p>The MCC-70 lineup live after commissioning — indicator lamps on, feeders proven under load.</p></figcaption>
-        </figure>
-        <figure class="g-item">
-          <img src="gallery/scada-review.webp" alt="Shipan pointing at a SCADA process mimic screen during a commissioning review with a colleague" loading="lazy">
-          <figcaption><span class="g-tag">PLC / SCADA</span><h3>SCADA Mimic Review</h3><p>Walking the SCADA mimic with the team — every interlock checked against the screen before SAT.</p></figcaption>
-        </figure>
-        <figure class="g-item">
-          <img src="gallery/silo-panorama.webp" alt="SYMAGA steel wheat silos with the roof conveyor gallery against a clear blue sky" loading="lazy">
-          <figcaption><span class="g-tag">Project Overview</span><h3>Steel Silos &amp; Roof Gallery</h3><p>114,300 MT of steel silo capacity — the roof gallery ties the whole plant together.</p></figcaption>
-        </figure>
-        <figure class="g-item">
-          <img src="gallery/jetty-unloader-arm.webp" alt="Yellow Vigan ship unloader arm and cable reel extending over the river at the jetty" loading="lazy">
+        <figure class="g-item g-hidden">
+          <img src="gallery/jetty-unloader-arm.webp" alt="Yellow Vigan ship unloader arm and cable reel extending over the river at the jetty" loading="lazy" width="900" height="1200">
           <figcaption><span class="g-tag">Jetty Systems</span><h3>Vigan Ship Unloader</h3><p>The Vigan ship unloader over the river — wheat's first step from ship to silo.</p></figcaption>
         </figure>
         <figure class="g-item">
-          <img src="gallery/weighing-hmi-panel.webp" alt="Weighing panel with three digital weighing controllers and an HMI screen showing silo weights" loading="lazy">
+          <img src="gallery/weighing-hmi-panel.webp" alt="Weighing panel with three digital weighing controllers and an HMI screen showing silo weights" loading="lazy" width="900" height="1200">
           <figcaption><span class="g-tag">Instrumentation</span><h3>Weighing Controllers &amp; HMI</h3><p>Three weighing controllers and one HMI — every kilogram of wheat accounted for.</p></figcaption>
         </figure>
         <figure class="g-item">
-          <img src="gallery/11kv-pole-termination.webp" alt="11kV pole-top cable termination with drop-out fuses, surge arresters and heat-shrink trifurcation" loading="lazy">
+          <img src="gallery/11kv-pole-termination.webp" alt="11kV pole-top cable termination with drop-out fuses, surge arresters and heat-shrink trifurcation" loading="lazy" width="1200" height="900">
           <figcaption><span class="g-tag">11kV Distribution</span><h3>11kV Pole Cable Termination</h3><p>Where the 11kV overhead line becomes a cable — fuses, arresters and a heat-shrink termination.</p></figcaption>
         </figure>
-        <figure class="g-item">
-          <img src="gallery/conveyor-gallery-work.webp" alt="Workers on the elevated conveyor gallery walkway with the steel silos and port in the background" loading="lazy">
+        <figure class="g-item g-hidden">
+          <img src="gallery/conveyor-gallery-work.webp" alt="Workers on the elevated conveyor gallery walkway with the steel silos and port in the background" loading="lazy" width="804" height="1072">
           <figcaption><span class="g-tag">Conveyor Systems</span><h3>Conveyor Gallery Work</h3><p>Gallery walkway work high above the yard — conveyors are the plant's arteries.</p></figcaption>
         </figure>
-        <figure class="g-item">
-          <img src="gallery/local-control-box-ss709.webp" alt="Local Control Box SS-709 mounted on a concrete column beneath the silo structure" loading="lazy">
+        <figure class="g-item g-hidden">
+          <img src="gallery/local-control-box-ss709.webp" alt="Local Control Box SS-709 mounted on a concrete column beneath the silo structure" loading="lazy" width="858" height="1144">
           <figcaption><span class="g-tag">Field Devices</span><h3>Local Control Box SS-709</h3><p>One of 235 local control boxes tying field motors to the PLC — local/remote control at the equipment.</p></figcaption>
         </figure>
-        <figure class="g-item">
-          <img src="gallery/mcc-71a-live-meters.webp" alt="Energized MCC-71A lineup with digital meters showing live voltage and current readings and R/Y/B indicator lamps lit" loading="lazy">
+        <figure class="g-item g-hidden">
+          <img src="gallery/mcc-71a-live-meters.webp" alt="Energized MCC-71A lineup with digital meters showing live voltage and current readings and R/Y/B indicator lamps lit" loading="lazy" width="900" height="1200">
           <figcaption><span class="g-tag">MCC · Energized</span><h3>MCC-71A Live Meter Readings</h3><p>Voltage, current and frequency proven on the meters before load transfer — energization is verified, not assumed.</p></figcaption>
         </figure>
-        <figure class="g-item">
-          <img src="gallery/plc-marshalling-panel.webp" alt="PLC and Remote I/O marshalling panel interior with dense terminal rows and cable ducts during wiring" loading="lazy">
+        <figure class="g-item g-hidden">
+          <img src="gallery/plc-marshalling-panel.webp" alt="PLC and Remote I/O marshalling panel interior with dense terminal rows and cable ducts during wiring" loading="lazy" width="777" height="1036">
           <figcaption><span class="g-tag">PLC / SCADA</span><h3>PLC Marshalling Panel</h3><p>700+ I/O signals land here — marshalling discipline decides how smoothly site acceptance testing goes.</p></figcaption>
         </figure>
-        <figure class="g-item">
-          <img src="gallery/rmu-outgoing-feeders.webp" alt="Westinghouse Alpha Series RMU outgoing feeder panels AH4 to AH6 with protection relays and mimic diagrams" loading="lazy">
+        <figure class="g-item g-hidden">
+          <img src="gallery/rmu-outgoing-feeders.webp" alt="Westinghouse Alpha Series RMU outgoing feeder panels AH4 to AH6 with protection relays and mimic diagrams" loading="lazy" width="1200" height="900">
           <figcaption><span class="g-tag">11kV Switchgear</span><h3>RMU Outgoing Feeders AH4–AH6</h3><p>Protection relays and mimic diagrams that must match the single-line diagram before the 11kV system is energized.</p></figcaption>
         </figure>
-        <figure class="g-item">
-          <img src="gallery/earthing-cadweld-joints.webp" alt="Four exothermic Cadweld joints joining copper earth rods to stranded copper conductors after welding" loading="lazy">
+        <figure class="g-item g-hidden">
+          <img src="gallery/earthing-cadweld-joints.webp" alt="Four exothermic Cadweld joints joining copper earth rods to stranded copper conductors after welding" loading="lazy" width="783" height="1044">
           <figcaption><span class="g-tag">Earthing &amp; LPS</span><h3>Exothermic Earthing Joints</h3><p>Four welded joints in a row — a Cadweld joint never loosens, unlike a clamp. Part of the mesh earthing system with 15 copper rods.</p></figcaption>
         </figure>
-        <figure class="g-item">
-          <img src="gallery/panel-fuses-ct.webp" alt="Close-up of 160A NH fuse links with bolted cable lugs and a current transformer inside an LV panel" loading="lazy">
+        <figure class="g-item g-hidden">
+          <img src="gallery/panel-fuses-ct.webp" alt="Close-up of 160A NH fuse links with bolted cable lugs and a current transformer inside an LV panel" loading="lazy" width="900" height="1200">
           <figcaption><span class="g-tag">Protection</span><h3>NH Fuses &amp; CTs Inside the Panel</h3><p>160A NH fuses and current transformers — protection coordination you can touch, checked during panel testing.</p></figcaption>
         </figure>
         <figure class="g-item">
@@ -687,6 +736,9 @@
           </video>
           <figcaption><span class="g-tag">Video · Conveyors</span><h3>Chain Conveyor Inspection</h3><p>A short site clip inside an open drag-chain conveyor — chain, flights and guide rails under inspection.</p></figcaption>
         </figure>
+      </div>
+      <div class="show-more-wrap">
+        <button class="btn btn-navy" id="showMoreBtn" type="button" aria-expanded="false">Show more photos</button>
       </div>
     </div>
   </section>
@@ -699,14 +751,32 @@
       <p>I am open to Senior Electrical Engineer, Assistant Manager and Electrical Project Manager roles in electrical infrastructure, utilities and automation — in Chattogram, Dhaka or elsewhere in Bangladesh. The fastest way to reach me is by email or LinkedIn.</p>
       <div class="contact-actions">
         <a class="btn btn-teal" href="mailto:shipan.barua123@gmail.com">Email Me</a>
+        <a class="btn btn-outline" href="https://wa.me/8801680835854" target="_blank" rel="noopener">WhatsApp</a>
         <a class="btn btn-outline" href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">LinkedIn Profile</a>
         <a class="btn btn-outline" href="Shipan_Barua_CV.pdf" download>Download CV</a>
       </div>
       <ul class="contact-list">
         <li>Email: <a href="mailto:shipan.barua123@gmail.com">shipan.barua123@gmail.com</a></li>
         <li>LinkedIn: <a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">linkedin.com/in/shipan-barua</a></li>
-        <li>Location: Chattogram, Bangladesh</li>
+        <li>Location: Chattogram or Dhaka, Bangladesh · All over Bangladesh</li>
+        <li>Open to opportunities · Based in Chattogram · Open to Chattogram / Dhaka roles · All over Bangladesh</li>
       </ul>
+      <form class="contact-form" id="contactForm">
+        <div>
+          <label for="cf-name">Your name</label>
+          <input id="cf-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div>
+          <label for="cf-email">Your email</label>
+          <input id="cf-email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div>
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" name="message" rows="4" required></textarea>
+        </div>
+        <p class="form-note">Submitting opens your email app with the message addressed to me — nothing is sent until you press send there.</p>
+        <div><button class="btn btn-teal" type="submit">Send via Email</button></div>
+      </form>
     </div>
   </div>
 </section>
@@ -730,6 +800,43 @@
     });
     links.addEventListener('click', function(e){
       if (e.target.tagName === 'A') { links.classList.remove('open'); btn.setAttribute('aria-expanded','false'); }
+    });
+  })();
+  (function(){
+    var sm = document.getElementById('showMoreBtn');
+    if (sm) {
+      sm.addEventListener('click', function(){
+        var hidden = document.querySelectorAll('.g-hidden');
+        var show = sm.getAttribute('aria-expanded') !== 'true';
+        hidden.forEach(function(el){ el.classList.toggle('g-hidden', !show); });
+        sm.setAttribute('aria-expanded', show ? 'true' : 'false');
+        sm.textContent = show ? 'Show fewer photos' : 'Show more photos';
+      });
+    }
+    var form = document.getElementById('contactForm');
+    if (form) {
+      form.addEventListener('submit', function(e){
+        e.preventDefault();
+        var name = document.getElementById('cf-name').value;
+        var email = document.getElementById('cf-email').value;
+        var msg = document.getElementById('cf-message').value;
+        var subject = encodeURIComponent('Website enquiry from ' + name);
+        var body = encodeURIComponent(msg + '\n\n— ' + name + ' (' + email + ')');
+        window.location.href = 'mailto:shipan.barua123@gmail.com?subject=' + subject + '&body=' + body;
+      });
+    }
+    var tb = document.getElementById('themeBtn');
+    function setTheme(t){
+      document.documentElement.setAttribute('data-theme', t);
+      try { localStorage.setItem('sb-theme', t); } catch(e){}
+      if (tb) tb.textContent = t === 'dark' ? 'Light' : 'Dark';
+    }
+    var saved = null;
+    try { saved = localStorage.getItem('sb-theme'); } catch(e){}
+    if (saved) setTheme(saved);
+    else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) setTheme('dark');
+    if (tb) tb.addEventListener('click', function(){
+      setTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
     });
   })();
 </script>

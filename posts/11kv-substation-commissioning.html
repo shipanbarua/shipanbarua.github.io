@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>11kV Substation Commissioning: What I Check Before First Energization — Shipan Barua</title>
+<meta name="description" content="11kV substation commissioning field notes from Chattogram: insulation tests, protection relay settings, transformer checks, earthing and the energization sequence that prevents first-day failures." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="11kV Substation Commissioning: What I Check Before First Energization" />
+<meta property="og:description" content="Field lessons from commissioning an 11kV substation with 7,000 kVA of transformer capacity at a 4,500 kW industrial facility in Bangladesh." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/11kv-substation-commissioning.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/11kv-substation-commissioning.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  video{width:100%;border-radius:12px;margin:12px 0;background:#000}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"11kV Substation Commissioning: What I Check Before First Energization","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-10","image":"https://shipanbarua.github.io/posts/11kv-substation-commissioning.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div class="wrap">
+<h1>11kV Substation Commissioning: What I Check Before First Energization</h1>
+<p class="meta">By Shipan Barua · 10 December 2026 · Substations &amp; Commissioning</p>
+<img class="hero" src="11kv-substation-commissioning.webp" alt="Illustration of an 11kV substation with SF6 switchgear and power transformers being tested by an engineer before energization" />
+
+<p>First energization of an 11kV substation is the moment a project stops being drawings and starts being a power system. I have stood in front of that switchgear more than once — most recently at the Chattogram Steel Silo Project, where a single 11kV substation feeds a 4,500 kW connected load through three dry-type transformers (2 × 2,500 kVA and 1 × 2,000 kVA) with SF6 switchgear on the HT side. When that much load depends on one substation, 11kV substation commissioning is not a formality. It is the last chance to find small faults while they are still cheap.</p>
+<p>Here is the sequence I follow before I let anyone close that first breaker.</p>
+
+<h2>1. Start with the paper, not the tester</h2>
+<p>Before any test instrument comes out, I walk the substation with the approved single-line diagram, the protection settings sheet, and the transformer test certificates in hand. I check that what is installed matches what was approved: breaker ratings, CT and PT ratios, cable sizes, and the physical arrangement of feeders. On large projects, equipment gets substituted during construction — a CT with a different ratio, a relay with a different range — and nobody updates the settings sheet. If the paper and the panel disagree, testing only proves that the wrong system works perfectly.</p>
+<p>This is also where I confirm the mundane things that later become emergencies: breaker racking and interlocks, shutter operation, panel labelling that matches the SLD feeder names, and that every earth switch actually reaches its contact. A mislabelled feeder is a safety hazard for the next twenty years, not a cosmetic issue.</p>
+
+<h2>2. Insulation and continuity tests on every circuit</h2>
+<p>Every HT cable, busbar section, and transformer winding gets an insulation resistance test before energization, with results recorded against temperature so the readings mean something later. For transformers, I add winding resistance and turns-ratio checks — a wrong tap position or a damaged winding shows up here, not after energization. In my experience, the most common findings at this stage are unglamorous: a cable damaged by a later trade working nearby, moisture in a termination made on a rainy week, or a screen earthing connection that was never finished.</p>
+<p>On the LV side, the same discipline continues into the LVDBs and MCC panels — at the silo we have three LVDBs and five MCC panels downstream of this substation — because an insulation fault in a downstream panel will trip the HT breaker just the same, and everyone will blame the substation first.</p>
+
+<h2>3. Protection settings: verify, then prove by injection</h2>
+<p>A protection relay is only as good as its settings and its wiring. I verify every setting against the approved coordination study — overcurrent pickup, time delays, earth-fault settings — and then prove the whole chain by secondary injection: inject current at the relay, watch it pick up, time the trip, and confirm the correct breaker actually opens. Tripping the wrong breaker is a classic commissioning discovery, and it is far better discovered with a test set than during a real fault.</p>
+<p>Transformer protection deserves its own attention. With three transformers and automatic voltage regulators (AVRs) in our arrangement, I check that AVR control, tap-changer operation, and temperature alarms all report correctly to the control system before load goes on. Voltage regulation problems found at no-load are adjustments; the same problems found at full load are complaints.</p>
+
+<h2>4. Earthing is a test, not an assumption</h2>
+<p>Our silo substation sits on a mesh earthing system with exothermic welded joints, and I treat the earth resistance measurement as a commissioning gate, not a formality. I measure earth resistance at multiple points, check continuity of equipment earth connections back to the main grid, and confirm that lightning protection down-conductors — we have two ESE arresters on the tall silo structures — are bonded into the same system correctly. An 11kV fault on a weak earth path does not just damage equipment; it raises touch voltages where people are standing. This is the one test I never accept on someone else's word.</p>
+
+<h2>5. Energize in stages, and watch everything</h2>
+<p>When the tests pass, energization still happens in stages: HT busbar first with no load, then one transformer at a time, watching magnetizing inrush behaviour and listening to the transformer — an abnormal hum at no-load is information. Then LV boards feeder by feeder, checking phase sequence and voltage balance at each step, and only then motor loads, smallest first. At every stage I want a person watching the relay indications and a person watching the plant, because the first minutes of a substation's life are when loose connections heat up and wrong settings announce themselves.</p>
+
+<div class="note"><p><strong>My key lesson: commissioning does not prove the substation is perfect — it proves the substation fails safely. Test the protection chain end to end, and energization day becomes a procedure instead of a gamble.</strong></p></div>
+
+<p>Substation work is where my eleven years in this field started to make sense as one discipline: design intent, installation quality, and testing discipline either meet at energization — or they collide there. If you commission substations, I would like to compare notes: what is the one pre-energization check you refuse to skip, even when the programme is pushing? Connect with me on LinkedIn and tell me.</p>
+
+<footer>
+<p><a href="../">← Back to portfolio</a> · <a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">Connect on LinkedIn</a> · <a href="../privacy.html">Privacy Policy</a></p>
+<p>Shipan Barua is a Resident Engineer (Electrical) with 11+ years of experience in 11kV substations, MCC/LVDB panels, PLC/SCADA integration, and testing &amp; commissioning, currently at the World Bank-funded Chattogram Steel Silo Project in Bangladesh.</p>
+</footer>
+</div>
+</body>
+</html>

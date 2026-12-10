@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Power Factor Correction PFI Panel Sizing: Mistakes That Cost You Every Month — Shipan Barua</title>
+<meta name="description" content="Power factor correction PFI panel sizing mistakes from real industrial projects: wrong load profiles, fixed capacitors on variable loads, harmonics, and why your PF penalty keeps coming back." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Power Factor Correction PFI Panel Sizing: Mistakes That Cost You Every Month" />
+<meta property="og:description" content="Why PFI panels fail to hold power factor: sizing from nameplate instead of load profile, step sizing, harmonics and maintenance — field notes from a 3 × 1,000 kVAr installation." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/pfi-panel-power-factor-correction.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/power-factor-correction-pfi-panel.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration: none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  video{width:100%;border-radius:12px;margin:12px 0;background:#000}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Power Factor Correction PFI Panel Sizing: Mistakes That Cost You Every Month","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-10","image":"https://shipanbarua.github.io/posts/pfi-panel-power-factor-correction.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div class="wrap">
+<h1>Power Factor Correction PFI Panel Sizing: Mistakes That Cost You Every Month</h1>
+<p class="meta">By Shipan Barua · 10 December 2026 · Power Factor &amp; PFI Panels</p>
+<img class="hero" src="pfi-panel-power-factor-correction.webp" alt="Illustration of a power factor correction PFI capacitor bank panel with capacitor cans and automatic controller in an industrial electrical room" />
+
+<p>Every industrial electrical engineer in Bangladesh knows the monthly ritual: the electricity bill arrives, the power factor penalty line is there again, and someone asks why the PFI panel is not doing its job. In my experience, the panel is rarely broken. The sizing was wrong from the start — or the plant changed and the panel did not. Power factor correction PFI panel sizing looks like simple arithmetic, but it is really a load-profile problem wearing an arithmetic costume.</p>
+<p>At the Chattogram Steel Silo Project, our power factor correction is handled by three 1,000 kVAr capacitor panels serving a 4,500 kW connected load with large motor drives across five MCC panels. Working with that system — and with smaller PFI installations before it — has taught me where the sizing mistakes actually happen.</p>
+
+<h2>Mistake 1: Sizing from nameplate kW instead of the real load profile</h2>
+<p>The classic error is taking the sanctioned load or the sum of motor nameplates, applying a formula, and ordering that many kVAr. But motors rarely run at nameplate load, and they almost never all run at once. A plant with 4,500 kW connected may draw a working load far below that for most of the day, then peak hard when a ship is unloading at the jetty and every conveyor, elevator, and fan is running together. If you size for the nameplate total, you overcompensate at light load — pushing power factor leading, raising voltage, and stressing capacitors — and still miss the target at the moments that matter.</p>
+<p>The honest method is to measure: record kW and kVAr over a representative production cycle, find the actual reactive demand at the loads you really run, and size the bank so the controller can hold the target band across that range. On new projects without operating history, I size from the load list with realistic demand and diversity factors — and I write those assumptions down, so the next engineer knows what the number was based on.</p>
+
+<h2>Mistake 2: One big fixed bank for a variable load</h2>
+<p>A fixed capacitor bank is correct for exactly one load condition and wrong for every other. Industrial loads swing: silo filling, jetty unloading, and idle periods produce completely different reactive demands within the same day. That is why automatic stepped panels exist — the controller switches capacitor steps in and out as demand changes. But step sizing matters as much as total size. If the smallest step is too large, the controller hunts: one step overshoots, switches out, undershoots, switches back in. The contactors wear, the capacitors suffer, and the average power factor still misses the target.</p>
+<p>My practice is to use smaller steps at the bottom of the range — where fine control matters at light load — and larger steps above, so the controller can trim precisely without hunting. When I review a PFI panel design, the step sequence is the first thing I look at, before the total kVAr.</p>
+
+<h2>Mistake 3: Ignoring harmonics from drives</h2>
+<p>Modern plants are full of variable frequency drives, soft starters, and other non-linear loads, and capacitors and harmonics do not mix quietly. A plain capacitor bank can resonate with the supply inductance at a harmonic frequency, amplifying harmonic currents, overheating capacitors, and blowing fuses in a way that looks like random failure. If a plant has significant drive load, detuned reactor-equipped steps are not a luxury — they are what keeps the bank alive. I have seen panels fail repeatedly until someone finally measured the harmonic spectrum instead of replacing capacitors.</p>
+<p>The check is simple to state and often skipped: before finalizing a PFI design, ask what percentage of the load is non-linear. If the answer is substantial, specify detuned steps and confirm the reactor tuning with the manufacturer.</p>
+
+<h2>Mistake 4: Forgetting the CT, the controller settings, and the target</h2>
+<p>The controller can only correct what it can measure. A CT on the wrong feeder, reversed, or mismatched to the controller setting produces a panel that switches confidently in the wrong direction. I verify CT position and ratio at commissioning and watch the controller respond to a real load change before signing off. The target matters too: chasing exactly 1.00 invites hunting; a band just below unity holds the penalty away without fighting the load. Capacitor discharge delays are part of sizing, not an afterthought.</p>
+
+<h2>Mistake 5: Treating the PFI panel as install-and-forget</h2>
+<p>Capacitors age. Capacitance drifts down, individual cans fail, contactor contacts pit, and cooling fans stop. A bank that delivered 1,000 kVAr at commissioning may deliver noticeably less two years later, and the penalty quietly returns. The fix is boring and effective: periodic capacitance checks per step, thermal inspection of connections, and watching the controller's step-utilization — if the top steps are always on, the bank is effectively undersized for the plant's current load and needs attention before the bill tells you.</p>
+
+<div class="note"><p><strong>My key lesson: size a PFI panel for the load profile you actually have, in steps fine enough to follow it — and then maintain it like the money-saving equipment it is. The penalty line on the bill is a maintenance report you pay for.</strong></p></div>
+
+<p>Power factor correction is unglamorous work, but it is one of the few electrical investments that pays for itself on a schedule you can read off the bill. If you run a plant electrical system, I would like to hear your experience: did your PFI panel hold its target after the first year, or did the load outgrow it? Connect with me on LinkedIn and share what you found.</p>
+
+<footer>
+<p><a href="../">← Back to portfolio</a> · <a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">Connect on LinkedIn</a> · <a href="../privacy.html">Privacy Policy</a></p>
+<p>Shipan Barua is a Resident Engineer (Electrical) with 11+ years of experience in 11kV substations, MCC/LVDB panels, PLC/SCADA integration, and testing &amp; commissioning, currently at the World Bank-funded Chattogram Steel Silo Project in Bangladesh.</p>
+</footer>
+</div>
+</body>
+</html>

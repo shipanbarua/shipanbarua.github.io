@@ -9,6 +9,8 @@
 <meta property="og:type" content="article" />
 <meta property="og:title" content="PLC/SCADA Interlock Testing: Test the Whole Chain, Not One Machine" />
 <meta property="og:description" content="Field lessons from commissioning PLC/SCADA interlocks on a 114,300 MT wheat silo and jetty unloading system in Chattogram." />
+<meta property="og:image" content="https://shipanbarua.github.io/site-img-1.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/plc-scada-interlock-testing.html" />
 <style>
   body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
   .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
@@ -16,13 +18,14 @@
   header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
   h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
   .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
   h2{color:#0d3b66;margin-top:1.4em}
   .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
   footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
   footer a{color:#0d3b66}
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"PLC/SCADA Interlock Testing: Test the Whole Chain, Not One Machine","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-09"}
+{"@context":"https://schema.org","@type":"Article","headline":"PLC/SCADA Interlock Testing: Test the Whole Chain, Not One Machine","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-09","image":"https://shipanbarua.github.io/site-img-1.webp"}
 </script>
 </head>
 <body>
@@ -30,6 +33,7 @@
 <div class="wrap">
 <h1>PLC/SCADA Interlock Testing: Test the Whole Chain, Not One Machine</h1>
 <p class="meta">By Shipan Barua · 9 December 2026 · PLC/SCADA &amp; Commissioning</p>
+<img class="hero" src="../site-img-1.webp" alt="Illustration of a steel wheat silo with jetty ship unloading, conveyor chain and 11kV substation at sunset" />
 
 <p>Most people see a grain silo as storage. The electrical and automation work behind it is where it gets interesting. At the Chattogram Steel Silo Project, a Vigan ship unloader at the jetty moves wheat from ship to silo through a chain of conveyors. Every motor, sensor, and interlock on that line has to agree with the silo filling system. If the unloader runs faster than the silo side can receive, you get spillage and trips.</p>
 

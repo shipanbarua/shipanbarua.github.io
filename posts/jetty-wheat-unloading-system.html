@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Jetty Wheat Unloading System: Commissioning the Ship-to-Silo Chain — Shipan Barua</title>
+<meta name="description" content="Field notes on commissioning a Vigan jetty wheat unloading system at the Chattogram Steel Silo Project: conveyor interlocks, PLC/SCADA chain testing, cable reels and the lessons bulk handling teaches an electrical engineer." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Jetty Wheat Unloading System: Commissioning the Ship-to-Silo Chain" />
+<meta property="og:description" content="A grain silo is storage, but the jetty is where the electrical system earns its keep — interlocks, conveyors and chain testing from ship to silo top." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/jetty-ship-unloader.webp" />
+<meta property="og:url" content="https://shipanbarua.github.io/posts/jetty-wheat-unloading-system.html" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/jetty-wheat-unloading-system.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Jetty Wheat Unloading System: Commissioning the Ship-to-Silo Chain","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-11","image":"https://shipanbarua.github.io/posts/jetty-ship-unloader.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div class="wrap">
+<h1>Jetty Wheat Unloading System: Commissioning the Ship-to-Silo Chain</h1>
+<p class="meta">By Shipan Barua · 11 December 2026 · Jetty Systems &amp; PLC/SCADA</p>
+<img class="hero" src="jetty-ship-unloader.webp" alt="Vigan jetty ship unloader close-up showing twin cable reels and the operator cabin at the Chattogram Steel Silo Project" />
+<p><em>Site photo: cable reels and operator cabin of the Vigan jetty unloader. Power and control travel with the machine.</em></p>
+
+<p>Most people picture a grain silo as storage — tall steel bins and not much else. On the Chattogram Steel Silo Project, the part that keeps an electrical engineer honest is not the bins. It is the jetty. Wheat arrives by ship, and the Vigan ship unloader lifts it from the hold and hands it to a chain of conveyors that carries it to the silo top. Every motor, sensor and interlock on that route has to agree with every other one, all the time. If one link disagrees, the whole line stops — usually with a ship waiting and a schedule burning.</p>
+
+<h2>One long machine, many drives</h2>
+<p>The unloader does not work alone. From the jetty, wheat travels through conveyor galleries toward the silo filling system, passing drives, gates and weighing points on the way. Electrically, that means MCC feeders, local control boxes at the motors, limit switches on the conveyor steelwork, and a PLC/SCADA system watching the full chain — in our case 700+ I/O signals across 9 Remote I/O panels, with local and remote control stations.</p>
+<p>The photo above shows a detail people rarely think about: the unloader's cable reels. A moving machine on a jetty needs power and control that move with it. Cable management on a reel looks mechanical, but a damaged core or a tired slip arrangement shows up as an electrical fault at the worst possible moment — mid-discharge. Inspecting reels, terminations and the cabin controls is part of the electrical scope, not somebody else's problem.</p>
+
+<h2>Interlocks are the real product</h2>
+<p>In bulk handling, the interlock logic is where safety and production meet. The unloader must not run faster than the silo side can receive. A downstream conveyor trip must stop everything feeding into it, in the right order and fast enough to prevent spillage and blockage. A gate that is not proven open must hold the upstream drive. None of this is visible when the plant is running well. All of it decides whether a bad minute becomes a bad day.</p>
+<p>During commissioning, we test these sequences deliberately: trip a downstream drive and watch the upstream equipment respond; simulate a blocked chute signal; prove that a local stop at a control box overrides a remote start command from SCADA. Each test is simple on its own. Together they prove the chain behaves as one machine.</p>
+
+<div class="note"><p><strong>The lesson I keep relearning: test the full chain together, ship side to silo top — never each machine alone.</strong> A conveyor that runs perfectly by itself can still fail the plant if its handshake with the next drive was never proven.</p></div>
+
+<h2>What commissioning on a jetty teaches you</h2>
+<p>Jetty work adds its own discipline. Equipment lives outdoors in river air, so terminations, glands and enclosures get checked harder and more often. Access is by gallery walkways and platforms, so fault-finding has to be planned, not improvised. And because the ship's clock is always ticking, the team learns to separate real faults from nuisance trips quickly — a misaligned limit switch and a genuine overload can look identical on a screen until someone walks the line.</p>
+<p>That walking matters. SCADA tells you a drive tripped; the field tells you why. I have found that the engineers who walk the conveyor route regularly — checking local control boxes, listening to drives, looking at cable trays — catch the small things before they become stoppages. The screen is a map. The gallery is the territory.</p>
+
+<h2>My checklist for a ship-to-silo chain</h2>
+<ul>
+<li>Prove every interlock end-to-end, including downstream-trip and gate-proving sequences</li>
+<li>Test local stop and local/remote selection at every control box, not just from SCADA</li>
+<li>Inspect cable reels, glands and outdoor terminations before the first discharge, and on a schedule after</li>
+<li>Confirm the unloader rate and silo receiving rate are matched in the control logic, with alarms operators actually understand</li>
+<li>Walk the full conveyor route during the first loaded run — eyes on the field, not only on the mimic</li>
+</ul>
+
+<p>A silo stores wheat. A jetty system moves it, safely and at rate, from a ship's hold to the top of a bin. The electrical work behind that movement — drives, interlocks, control stations and honest commissioning — is what makes the storage useful. Have you worked on bulk material handling or ship unloading? I would like to hear which interlock gave you the hardest day. You can also connect with me on <a href="https://www.linkedin.com/in/shipan-barua/">LinkedIn</a>.</p>
+
+<section style="margin-top:2rem;border-top:1px solid #d7e3ee;padding-top:1rem"><h2>Related articles</h2><ul><li><a href="plc-scada-interlock-testing.html">PLC/SCADA Interlock Testing</a> — Test the whole chain, not one machine</li><li><a href="earthing-system-testing.html">Earthing System Testing</a> — Why I trust Cadweld joints and measured results</li><li><a href="mcc-panel-testing-checklist.html">MCC Panel Testing Before Energization</a> — A field checklist from real panel rooms</li><li><a href="11kv-substation-commissioning.html">11kV Substation Commissioning Checklist</a> — Before first energization: checks that prevent costly faults</li></ul></section>
+
+<footer>
+<p>Shipan Barua is a Senior Electrical Engineer and Resident Engineer (Electrical) at the Chattogram Steel Silo Project, Bangladesh. <a href="../">Read more about his work</a> · <a href="https://www.linkedin.com/in/shipan-barua/">LinkedIn</a> · <a href="../privacy.html">Privacy Policy</a></p>
+</footer>
+</div>
+</body>
+</html>

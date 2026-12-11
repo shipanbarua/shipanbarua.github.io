@@ -828,8 +828,9 @@
           <label for="cf-message">Message</label>
           <textarea id="cf-message" name="message" rows="4" required></textarea>
         </div>
-        <p class="form-note">Submitting opens your email app with the message addressed to me — nothing is sent until you press send there.</p>
-        <div><button class="btn btn-teal" type="submit">Send via Email</button></div>
+        <p class="form-note">Your message is sent directly to my inbox — no email app needed. I usually reply within a day or two.</p>
+        <div><button class="btn btn-teal" type="submit" id="cf-submit">Send Message</button></div>
+        <p class="form-note" id="cf-status" role="status" aria-live="polite"></p>
       </form>
     </div>
   </div>
@@ -871,12 +872,37 @@
     if (form) {
       form.addEventListener('submit', function(e){
         e.preventDefault();
-        var name = document.getElementById('cf-name').value;
-        var email = document.getElementById('cf-email').value;
-        var msg = document.getElementById('cf-message').value;
-        var subject = encodeURIComponent('Website enquiry from ' + name);
-        var body = encodeURIComponent(msg + '\n\n— ' + name + ' (' + email + ')');
-        window.location.href = 'mailto:shipan.barua123@gmail.com?subject=' + subject + '&body=' + body;
+        var name = document.getElementById('cf-name').value.trim();
+        var email = document.getElementById('cf-email').value.trim();
+        var msg = document.getElementById('cf-message').value.trim();
+        var btn = document.getElementById('cf-submit');
+        var status = document.getElementById('cf-status');
+        btn.disabled = true;
+        btn.textContent = 'Sending...';
+        status.textContent = '';
+        fetch('https://formsubmit.co/ajax/shipan.barua123@gmail.com', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify({
+            name: name,
+            email: email,
+            message: msg,
+            _subject: 'Website enquiry from ' + name,
+            _template: 'table'
+          })
+        }).then(function(r){ return r.json(); }).then(function(data){
+          if (data && (data.success === 'true' || data.success === true)) {
+            status.textContent = 'Thank you — your message has been sent. I will reply soon.';
+            form.reset();
+          } else {
+            status.textContent = 'Sorry, the message could not be sent. Please email me directly at shipan.barua123@gmail.com.';
+          }
+        }).catch(function(){
+          status.textContent = 'Sorry, the message could not be sent. Please email me directly at shipan.barua123@gmail.com.';
+        }).finally(function(){
+          btn.disabled = false;
+          btn.textContent = 'Send Message';
+        });
       });
     }
     var tb = document.getElementById('themeBtn');

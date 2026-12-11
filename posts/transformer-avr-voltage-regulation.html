@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Transformer AVR Voltage Regulation: Keeping 415V Steady Under Load — Shipan Barua</title>
+<meta name="description" content="Transformer AVR voltage regulation explained from site experience: how automatic voltage regulators hold LV voltage steady during motor starts and load swings on a 7,000 kVA substation in Chattogram." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Transformer AVR Voltage Regulation: Keeping 415V Steady Under Load" />
+<meta property="og:description" content="How AVRs behave during large motor starts, why tap settings matter, and what I check before trusting voltage regulation on a 2×2,500 kVA + 2,000 kVA substation." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/transformer-avr-voltage-regulation.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/transformer-avr-voltage-regulation.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Transformer AVR Voltage Regulation: Keeping 415V Steady Under Load","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-11","image":"https://shipanbarua.github.io/posts/transformer-avr-voltage-regulation.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div class="wrap">
+<h1>Transformer AVR Voltage Regulation: Keeping 415V Steady Under Load</h1>
+<p class="meta">By Shipan Barua · Published: 11 December 2026 · Transformers &amp; Voltage Regulation</p>
+<img class="hero" src="transformer-avr-voltage-regulation.webp" alt="Positioning a dry-type transformer in the substation building at the Chattogram Steel Silo Project, LV side facing out" />
+<p><em>Site photo: positioning one of our dry-type transformers during substation installation at the Chattogram Steel Silo Project.</em></p>
+
+<p>Transformer AVR voltage regulation sounds like a quiet, automatic function — set it once and forget it. On a real industrial plant, it is anything but quiet. At the Chattogram Steel Silo Project, our 11kV substation feeds a 4,500 kW facility through three dry-type transformers — 2×2,500 kVA and 1×2,000 kVA — each paired with its own automatic voltage regulator. The loads behind them are not gentle: large conveyor drives, jetty unloading equipment, aeration fans and hundreds of motors starting and stopping through the day. The AVR's job is to keep the low-voltage bus close to 415V while all of that is happening. When it does its job well, nobody notices. When it does not, contactors chatter, drives trip and operators start blaming the PLC.</p>
+
+<h2>What the AVR actually does</h2>
+<p>An automatic voltage regulator watches the transformer's output voltage and corrects it by adjusting the tap position — in our case through the transformer's tap-changing arrangement driven by the AVR controller. If the incoming 11kV supply drifts, or the plant load pulls the LV voltage down, the AVR steps the tap up or down to bring the output back inside its set band. Two settings decide how it behaves: the voltage setpoint with its deadband (how far the voltage may wander before the AVR acts), and the time delay (how long it waits before acting). Get those two right and regulation is smooth. Get them wrong and the AVR either hunts constantly or reacts too late to matter.</p>
+
+<h2>Motor starts: where regulation is truly tested</h2>
+<p>The hardest moment for any AVR is a large motor start. A direct-on-line motor can draw five to seven times its running current for a few seconds, and that inrush pulls the bus voltage down across the whole transformer. The AVR cannot cancel a two-second dip — tap changers are mechanical and need time — but its settings decide what happens next. If the delay is too short, the AVR starts stepping taps during the dip and then has to step back when the motor reaches speed, adding wear and voltage swings. If the delay is too long, a genuine sustained undervoltage goes uncorrected and the plant runs hot and inefficient. My practice is to set the delay long enough to ride through normal motor starts, then verify with real starts during commissioning — watching the bus voltage on the meters while the biggest drives on the MCC come on line.</p>
+
+<h2>Parallel transformers must agree, or they fight</h2>
+<div class="note"><p><strong>Key lesson: two AVRs on parallel transformers must be set up as one system, not two independent controllers.</strong> If each AVR chases its own setpoint, they will push circulating current between the transformers instead of sharing load cleanly.</p></div>
+<p>With two 2,500 kVA units capable of running in parallel, tap positions must stay matched. A one-step tap difference between paralleled transformers creates a voltage difference that drives reactive circulating current — wasted capacity, extra heating, and confusing readings for everyone. This is why master–follower or circulating-current schemes exist: one AVR leads, the other follows the same tap commands. During commissioning I check three things: tap position indication agrees on both units, the AVRs step together when a correction is called, and load sharing stays balanced after the step. Voltage regulation that ignores load sharing is only half a system.</p>
+
+<h2>What I verify before trusting an AVR</h2>
+<ul>
+<li><strong>Sensing is correct:</strong> the AVR's voltage sensing PT ratio and phase reference match the actual bus — a sensing error makes every correction wrong.</li>
+<li><strong>Setpoint and deadband suit the load:</strong> the band must be wider than normal short dips from motor starts, narrower than the voltage tolerance of the drives and contactors downstream.</li>
+<li><strong>Time delay rides through starts:</strong> confirmed by starting the largest motors while recording bus voltage behaviour.</li>
+<li><strong>Tap indication is honest:</strong> the position shown on the panel matches the physical tap — verified during the tap-change test, not assumed from the display.</li>
+<li><strong>Manual and auto both work:</strong> operators must be able to raise and lower taps manually, and the AVR must return to automatic control cleanly afterward.</li>
+<li><strong>Alarms reach someone:</strong> AVR failure or tap-changer fault alarms land on the SCADA screen, because a silent AVR failure shows up later as a plant-wide voltage complaint.</li>
+</ul>
+
+<h2>Regulation is a plant-wide habit, not a panel setting</h2>
+<p>Good voltage regulation also depends on the loads behaving. Our PFI panels hold power factor close to target, which reduces the reactive burden the transformers and AVRs must absorb. Staggered motor starting through the PLC/SCADA sequence avoids several large drives hitting the bus in the same second. And when we trend voltage on SCADA, we can see whether dips follow a pattern — a particular conveyor start, a jetty operation — instead of guessing. The AVR is one device, but steady voltage is the result of the whole system being commissioned together: transformer, AVR, PFI, MCC and control sequence.</p>
+
+<p>If you work with transformer AVRs and parallel operation, I would be glad to compare notes on deadband and delay settings — connect with me on <a href="https://www.linkedin.com/in/shipan-barua">LinkedIn</a> or through the <a href="../">homepage</a>. I write these field notes from real commissioning work in Chattogram, and honest settings from real plants are worth more than catalogue defaults.</p>
+
+<section style="margin-top:2rem;border-top:1px solid #d7e3ee;padding-top:1rem"><h2>Related articles</h2><ul><li><a href="11kv-substation-commissioning.html">11kV Substation Commissioning Checklist</a> — Before first energization: checks that prevent costly faults</li><li><a href="power-factor-correction-pfi-panel.html">Power Factor Correction &amp; PFI Panel Sizing</a> — Size the PFI bank right and stop paying penalty charges</li><li><a href="mcc-panel-testing-checklist.html">MCC Panel Testing Before Energization</a> — A field checklist from real panel rooms</li><li><a href="earthing-system-testing.html">Earthing System Testing</a> — Why I trust Cadweld joints and measured results</li></ul></section>
+
+<footer>
+<p>Shipan Barua is a Senior Electrical Engineer and Resident Engineer (Electrical) at the Chattogram Steel Silo Project, Bangladesh. <a href="../">Read more about his work</a> · <a href="https://www.linkedin.com/in/shipan-barua">LinkedIn</a> · <a href="../privacy.html">Privacy</a></p>
+</footer>
+</div>
+</body>
+</html>

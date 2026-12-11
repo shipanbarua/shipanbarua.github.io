@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Diesel Generator Synchronization Basics: Paralleling Sets Without the Drama — Shipan Barua</title>
+<meta name="description" content="Diesel generator synchronization basics from real projects: voltage, frequency and phase matching, load sharing, protection checks and the commissioning tests behind a 6×4,000 kVA generator package." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Diesel Generator Synchronization Basics: Paralleling Sets Without the Drama" />
+<meta property="og:description" content="The four conditions for closing a breaker onto a live bus, load sharing in practice, and what I check during synchronization testing." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/generator-synchronization.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/diesel-generator-synchronization-basics.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Diesel Generator Synchronization Basics: Paralleling Sets Without the Drama","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-11","image":"https://shipanbarua.github.io/posts/generator-synchronization.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div class="wrap">
+<h1>Diesel Generator Synchronization Basics: Paralleling Sets Without the Drama</h1>
+<p class="meta">By Shipan Barua · Published: 11 December 2026 · Generators &amp; Backup Power</p>
+<img class="hero" src="generator-synchronization.webp" alt="AI-generated technical illustration of two diesel generator sets synchronizing onto a common switchgear panel" />
+<p><em>Illustration: AI-generated visual of generator synchronization. The project experience described below is from my own generator package work.</em></p>
+
+<p>Diesel generator synchronization is the moment where backup power stops being a single machine and becomes a system. One generator feeding a dead bus is simple: start it, close the breaker, carry the load. The interesting work begins when a second set must join a bus that is already live — closing its breaker at exactly the right instant so the two machines share load instead of fighting each other. I learned this discipline on the Hazrat Shahjalal International Airport Terminal-3 generator package, where six 4,000 kVA prime 11kV sets work through a synchronization panel, with separate emergency sets of 300 kVA and 500 kVA on ATS duty. At that scale, synchronization is not a feature on a datasheet. It is the difference between a power house and a very expensive argument.</p>
+
+<h2>The four conditions before closing the breaker</h2>
+<p>Synchronizing means matching the incoming generator to the live bus on four conditions, and all four must be true at the same moment:</p>
+<ul>
+<li><strong>Same phase sequence:</strong> R-Y-B must match R-Y-B. This is verified once, carefully, during commissioning — a wrong sequence can never be synchronized, no matter how good the controller is.</li>
+<li><strong>Voltage matched:</strong> the incoming set's voltage must be close to bus voltage, typically within a few percent. A voltage difference at closing drives reactive current between machines.</li>
+<li><strong>Frequency matched — slightly higher:</strong> the incoming set runs a fraction of a hertz faster than the bus, so it picks up load smoothly when the breaker closes instead of being dragged.</li>
+<li><strong>Phase angle near zero:</strong> the breaker must close as the two voltage waveforms pass through alignment. Close at the wrong angle and the resulting current surge can trip protection or stress the alternator mechanically.</li>
+</ul>
+<p>Modern synchronizing controllers and sync-check relays watch these conditions continuously and only permit closing inside safe windows. The engineer's job is to prove those windows are set correctly — not to trust the factory defaults blindly.</p>
+
+<h2>Load sharing: the part that continues after closing</h2>
+<div class="note"><p><strong>Key lesson: synchronization is not finished when the breaker closes — it is finished when the machines share load stably for hours.</strong> Closing is an event; load sharing is a behaviour.</p></div>
+<p>Once paralleled, the sets divide the load. Active power (kW) sharing is governed by the governors: droop settings or load-sharing lines decide how each engine responds as total load changes. Reactive power (kVAr) sharing is governed by the AVRs of the alternators. If kW sharing is unbalanced, one engine overloads while the other idles. If kVAr sharing is unbalanced, one alternator runs hot at high power factor while the other absorbs reactive current. During testing, we watch both: apply load in steps with a load bank, confirm each set takes its proportional share, and confirm that adding or removing a set transfers load without voltage or frequency excursions that the plant can feel.</p>
+
+<h2>Protection that guards the parallel operation</h2>
+<p>Paralleled generators need protection that a single standby set does not. Reverse power protection trips a set that starts motoring instead of generating. Loss-of-excitation and over/under voltage and frequency relays protect both the machine and the bus. Synchronizing failure alarms and breaker-failure logic matter too: if a breaker does not close when commanded, the controller must not keep trying blindly. On the Terminal-3 package, these functions were proven during factory witness tests and again on site with load-bank testing — because protection that has never been tested is only a hope with a relay number.</p>
+
+<h2>My synchronization testing checklist</h2>
+<ul>
+<li>Phase sequence verified at every generator breaker and at the bus</li>
+<li>Sync-check relay windows (voltage difference, frequency difference, phase angle) reviewed against the alternator manufacturer's limits</li>
+<li>Automatic synchronizing tested repeatedly — one successful close proves little; ten smooth closes prove the settings</li>
+<li>Manual synchronizing proven as the fallback, with synchroscope or sync lamps checked</li>
+<li>kW and kVAr load sharing verified at several load steps on the load bank</li>
+<li>Set addition and removal tested under load, watching bus voltage and frequency</li>
+<li>Reverse power, over/under voltage and frequency protection injection-tested</li>
+<li>Alarms and events confirmed on the SCADA workstation, with time stamps that make fault analysis possible</li>
+</ul>
+
+<h2>Essential loads decide the design</h2>
+<p>Synchronization design starts with an honest question: which loads are truly essential? At the airport, aeronautical ground lighting and fire fighting had their own dedicated emergency sets with ATS panels, because those loads cannot wait for a synchronizing sequence. The big prime sets carry the wider facility load where a few seconds of transfer logic is acceptable. The same thinking applies on any industrial site: separate the loads that must never blink from the loads that merely must not stop for long, then design the generator scheme around that truth. Synchronization gives capacity and redundancy, but only for the loads you have honestly classified.</p>
+
+<p>If you commission or operate paralleled generator sets, I would enjoy comparing load-sharing and protection practices — connect with me on <a href="https://www.linkedin.com/in/shipan-barua">LinkedIn</a> or through the <a href="../">homepage</a>. These notes come from real generator package work in Bangladesh, and the basics hold everywhere: match the four conditions, prove the sharing, test the protection.</p>
+
+<section style="margin-top:2rem;border-top:1px solid #d7e3ee;padding-top:1rem"><h2>Related articles</h2><ul><li><a href="11kv-substation-commissioning.html">11kV Substation Commissioning Checklist</a> — Before first energization: checks that prevent costly faults</li><li><a href="transformer-avr-voltage-regulation.html">Transformer AVR Voltage Regulation</a> — Keeping 415V steady under load</li><li><a href="mcc-panel-testing-checklist.html">MCC Panel Testing Before Energization</a> — A field checklist from real panel rooms</li><li><a href="plc-scada-interlock-testing.html">PLC/SCADA Interlock Testing</a> — Test the whole chain, not one machine</li></ul></section>
+
+<footer>
+<p>Shipan Barua is a Senior Electrical Engineer and Resident Engineer (Electrical) at the Chattogram Steel Silo Project, Bangladesh. <a href="../">Read more about his work</a> · <a href="https://www.linkedin.com/in/shipan-barua">LinkedIn</a> · <a href="../privacy.html">Privacy</a></p>
+</footer>
+</div>
+</body>
+</html>

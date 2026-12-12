@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Lightning Protection System Installation for Tall Steel Silos — Shipan Barua</title>
+<meta name="description" content="Lightning protection system installation explained from site experience: ESE air terminals, down conductors, bonding and earthing for tall steel silos at a 114,300 MT grain facility in Chattogram." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Lightning Protection System Installation for Tall Steel Silos" />
+<meta property="og:description" content="Why tall steel silos need a planned LPS, how ESE terminals, down conductors and mesh earthing work together, and the installation checks I never skip." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/lightning-protection-system-installation.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/lightning-protection-system-installation.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Lightning Protection System Installation for Tall Steel Silos","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-12","image":"https://shipanbarua.github.io/posts/lightning-protection-system-installation.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div class="wrap">
+<h1>Lightning Protection System Installation for Tall Steel Silos</h1>
+<p class="meta">By Shipan Barua · Published: 12 December 2026 · Earthing &amp; Lightning Protection</p>
+<img class="hero" src="lightning-protection-system-installation.webp" alt="Roof lightning protection conductor connections on steel purlins at the Chattogram Steel Silo Project" />
+<p><em>Site photo: roof lightning/earthing conductor connections on the steel purlins at the Chattogram Steel Silo Project — the LPS is only as good as its clamps.</em></p>
+
+<p>Lightning protection system installation is easy to treat as an afterthought — a rod on the roof, a wire down the wall, job done. On a tall steel silo plant in coastal Chattogram, that thinking is dangerous. Our facility stores 114,300 MT of wheat in steel silos, with conveyor galleries, a jetty unloader and an 11kV substation spread across the site. Steel structures that tall, in a region with heavy monsoon thunderstorms, will be struck sooner or later. The only question is whether the strike current finds a planned, low-impedance path to earth — or finds its own path through your PLC panels, weighing electronics and people. This article explains how I approach LPS installation on a plant like ours: air termination, down conductors, bonding and earthing as one system.</p>
+
+<h2>Start with the structure, not the rod</h2>
+<p>The first decision is what you are protecting and how the structure itself behaves. A steel silo is already a large conductive mass, but that does not make it a lightning protection system by itself. Painted joints, bolted flanges and gasketed connections can interrupt electrical continuity, and a strike to an unbonded roof can side-flash to nearby cable trays, instruments or the conveyor gallery. So before any terminal goes up, I walk the structure with the drawings: where are the highest points, where do galleries connect buildings, where do cables enter, and which metal masses must be bonded together so the whole plant rises and falls in potential as one.</p>
+<p>At our project the design uses two early streamer emission (ESE) air terminals with protection radii of about 173 m and 134 m, covering the silo group and the jetty-side structures. Whatever terminal technology a project specifies, the installation discipline is the same: correct mounting height above the highest point it protects, a mechanically sound mast fixing that survives coastal wind, and a conductor route that is as short and straight as the structure allows.</p>
+
+<h2>Down conductors: the path must be boring</h2>
+<p>A lightning impulse does not like sharp bends, long detours or loose clamps. Every bend adds inductance, and inductance is what turns a controlled discharge into a side-flash. My installation checks on down conductors are simple and strict: route them as straight as possible, keep bend radii generous, fix them at regular intervals so they cannot flap or chafe in wind, and protect the lower portion against mechanical damage where people and vehicles pass. Where the conductor crosses from roof steel to wall to earth pit, each joint is made with proper clamps or exothermic welding — never twisted wire and hope.</p>
+<p>The roof connections in the photo above are a good example of the detail that matters. Conductor-to-purlin clamps look minor on a drawing, but a corroded or under-torqued clamp is a resistor in the middle of your discharge path. In Chattogram's salty air, I also check material compatibility: mixing metals carelessly invites galvanic corrosion, and a joint that was fine at handover can be green and loose two monsoons later.</p>
+
+<h2>Bonding is where LPS meets the rest of the plant</h2>
+<div class="note"><p><strong>Key lesson: an LPS that is not bonded to the plant earthing system is a hazard, not a protection.</strong> If the lightning earth and the electrical earth sit at different potentials during a strike, the difference will discharge through your equipment — usually the most expensive electronics on site.</p></div>
+<p>Our plant uses a mesh earthing system with exothermic (Cadweld) welded joints and multiple copper earth rods, and the lightning down conductors terminate into that same earth network. Bonding extends beyond the earth grid: cable trays, conveyor steelwork, panel enclosures, the jetty structure and metallic pipework are all tied into the equipotential system. With 235 local control boxes, 9 remote I/O panels and 700+ PLC/SCADA signals spread over steel structures, this bonding is also what protects the control system from induced surges — a nearby strike that never touches the plant can still couple enough energy into long cable runs to kill I/O cards if screens and trays are left floating.</p>
+
+<h2>Surge protection completes the system</h2>
+<p>External LPS handles the direct strike; surge protective devices handle what arrives on cables. Power incomers at the LVDBs and MCCs, and sensitive signal lines entering panels from the field, need coordinated SPDs with short, straight earth leads — a long coiled earth lead on an SPD quietly defeats it. During commissioning I verify SPD status indicators, lead lengths and that the earth bar they connect to is genuinely the bonded plant earth, not a convenient piece of nearby steel.</p>
+
+<h2>Testing and maintenance: prove it, then keep proving it</h2>
+<ul>
+<li><strong>Continuity checks:</strong> every down conductor and bond measured from terminal to earth pit, not just visually inspected.</li>
+<li><strong>Earth resistance test:</strong> measured after installation and re-measured after the first monsoon, when soil conditions have changed.</li>
+<li><strong>Clamp and joint inspection:</strong> torque and corrosion checked on roof and wall joints, especially dissimilar-metal interfaces.</li>
+<li><strong>Strike counter / event review:</strong> where fitted, check after storm season so a strike triggers an inspection, not a surprise.</li>
+<li><strong>Damage survey:</strong> after any known strike, inspect terminals, conductors and SPD indicators before assuming the system is still intact.</li>
+</ul>
+<p>An LPS is one of the few systems you install hoping it never works. When it does work, it works in microseconds, and nobody gets a second chance to tighten a clamp. That is why I treat lightning protection installation with the same seriousness as energizing the 11kV substation itself: planned routes, honest joints, measured results.</p>
+
+<p>If you maintain LPS on tall industrial structures — silos, towers, process plants — I would be glad to compare inspection practices. Connect with me on <a href="https://www.linkedin.com/in/shipan-barua">LinkedIn</a> or through the <a href="../">homepage</a>. I write these notes from real commissioning work in Chattogram, Bangladesh.</p>
+
+<section style="margin-top:2rem;border-top:1px solid #d7e3ee;padding-top:1rem"><h2>Related articles</h2><ul><li><a href="earthing-system-testing.html">Earthing System Testing</a> — Why I trust Cadweld joints and measured results</li><li><a href="11kv-substation-commissioning.html">11kV Substation Commissioning Checklist</a> — Before first energization: checks that prevent costly faults</li><li><a href="plc-scada-interlock-testing.html">PLC/SCADA Interlock Testing</a> — Proving 700+ signals before the plant trusts them</li><li><a href="jetty-wheat-unloading-system.html">Jetty Wheat Unloading System</a> — Commissioning the ship-to-silo chain</li></ul></section>
+
+<footer>
+<p>Shipan Barua is a Senior Electrical Engineer and Resident Engineer (Electrical) at the Chattogram Steel Silo Project, Bangladesh. <a href="../">Read more about his work</a> · <a href="https://www.linkedin.com/in/shipan-barua">LinkedIn</a> · <a href="../privacy.html">Privacy</a></p>
+</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Busbar Trunking Installation: Getting High-Current Distribution Right — Shipan Barua</title>
+<meta name="description" content="Busbar trunking installation explained from industrial site experience: sizing, jointing, support, tap-off units and testing for high-current LV distribution from transformers to LVDB and MCC panels." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Busbar Trunking Installation: Getting High-Current Distribution Right" />
+<meta property="og:description" content="Why busbar trunking beats parallel cable runs at high current, and the jointing, support and testing details that decide whether it runs cool for 20 years." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/busbar-trunking-installation.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/busbar-trunking-installation.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Busbar Trunking Installation: Getting High-Current Distribution Right","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-12","image":"https://shipanbarua.github.io/posts/busbar-trunking-installation.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div class="wrap">
+<h1>Busbar Trunking Installation: Getting High-Current Distribution Right</h1>
+<p class="meta">By Shipan Barua · Published: 12 December 2026 · LV Distribution</p>
+<img class="hero" src="busbar-trunking-installation.webp" alt="Illustration of busbar trunking running above LV switchgear and MCC panels in an industrial substation room" />
+<p><em>Illustration (AI-generated): busbar trunking distributing high current above a row of LV panels.</em></p>
+
+<p>Busbar trunking installation is one of those topics that looks simple in a catalogue and unforgiving on site. When a transformer secondary has to deliver thousands of amperes to an LV distribution board, the choice is usually between many parallel cable runs or a busbar trunking system. On the projects I have worked on — from a 4,500 kW grain silo facility with 2×2,500 kVA and 1×2,000 kVA transformers feeding LVDB and MCC lineups, to metro station and airport generator packages — high-current distribution done badly shows up later as hot joints, nuisance trips and panels nobody can expand. Done well, busbar trunking is compact, cool-running and flexible. This article covers how I judge a busbar trunking installation: sizing, routing, jointing, support and testing.</p>
+
+<h2>Why busbar trunking instead of parallel cables</h2>
+<p>At currents above roughly 1,000 A, parallel single-core cables become a management problem: many runs to pull, gland and terminate, unequal current sharing if lengths differ, and a cable trench or tray that fills up fast. Busbar trunking replaces all that with factory-made sections of copper or aluminium bar in a steel or aluminium enclosure. Voltage drop is lower and predictable, short-circuit withstand is type-tested as a system, and tap-off units let you feed additional loads along the run without rebuilding the distribution. For a plant that will grow — and most industrial plants grow — that flexibility is worth real money.</p>
+<p>The trade-off is discipline. Cables forgive a route change; busbar trunking does not. Every bend, offset and tap-off position must be measured and ordered correctly, because a wrong section length cannot be trimmed with a hacksaw on site. My estimation years taught me this the hard way: the busbar BOQ is only as good as the site measurement behind it.</p>
+
+<h2>Sizing: current rating is only the first line</h2>
+<p>Selecting trunking by nominal current alone is the most common mistake I see. The checks that actually matter are: continuous current at the real ambient temperature of the room (a substation room in Chattogram summer is not the 35°C of a catalogue), short-circuit withstand against the prospective fault level from the transformer, voltage drop over the full run at design load, and the degree of protection the environment demands — dust, humidity and wash-down areas each push the IP rating up. Where the trunking connects a transformer to its LVDB, I also confirm the flange and terminal arrangement matches the transformer LV terminals exactly, including phase sequence, before anything is fabricated.</p>
+
+<h2>Jointing: where busbar systems succeed or fail</h2>
+<div class="note"><p><strong>Key lesson: a busbar trunking system is only as good as its worst joint.</strong> One under-torqued joint block will run hot for years, cook its insulation, and eventually fail under load — usually at the worst possible time.</p></div>
+<p>Section joints are the heart of the installation. Each joint must be assembled with clean contact surfaces, the correct joint block and hardware, and bolts torqued to the manufacturer's value with a calibrated wrench — then marked so an inspector can see at a glance that torquing was done. I insist on a joint register during installation: joint number, location, torque value, date and who torqued it. It feels bureaucratic until the first thermal scan, when it becomes the fastest fault-finding tool on the plant. Expansion joints deserve the same respect on long straight runs; copper and aluminium grow with temperature, and a run with nowhere to expand will stress its supports and joints instead.</p>
+
+<h2>Supports, routing and tap-offs</h2>
+<p>Busbar trunking is heavy, and its supports are structural items, not accessories. Hangers must be spaced per the manufacturer's table, anchored into real structure — not into cable tray or false ceiling — and the run kept level so joint blocks are not carrying bending stress. Routing needs clearance for joint access and future tap-off installation; trunking buried behind other services cannot be inspected or extended. Tap-off units themselves must be interlocked or sequenced so they cannot be inserted or removed live unless they are specifically rated for it, and each tap-off feeder gets its own protection sized to the cable or load it feeds, not to the trunking rating.</p>
+<p>Fire stopping is another detail that gets missed: where trunking passes through a fire-rated wall or floor, the penetration must be sealed with the approved fire-stop system for that trunking, restoring the rating of the barrier. An unsealed busbar penetration is a chimney between fire zones.</p>
+
+<h2>Testing before energization</h2>
+<ul>
+<li><strong>Insulation resistance:</strong> phase-to-phase and phase-to-earth on the complete run, after jointing and before connection to panels.</li>
+<li><strong>Continuity and phase sequence:</strong> proven end to end, especially where sections change direction or phase transposition pieces are used.</li>
+<li><strong>Torque verification:</strong> sample re-check of joint bolts against the joint register, with witness marks intact.</li>
+<li><strong>Earth continuity:</strong> enclosure bonding proven back to the main earth bar — the trunking case is part of the fault path.</li>
+<li><strong>Thermal scan under load:</strong> after energization and load build-up, scan every joint and tap-off; a joint running noticeably hotter than its neighbours gets opened and remade, not watched.</li>
+</ul>
+<p>That last step is the one I never skip. A busbar system can pass every dead test and still hide one bad joint. Under real load, the thermal camera finds it in minutes. On a facility where an LVDB feeds MCC panels, PFI banks and hundreds of motors, finding that joint during commissioning instead of during production is the whole point of testing.</p>
+
+<p>If you install or maintain busbar trunking in industrial plants, I would be glad to compare jointing and thermal-scan practices. Connect with me on <a href="https://www.linkedin.com/in/shipan-barua">LinkedIn</a> or through the <a href="../">homepage</a>. I write these field notes from real substation and MCC commissioning work in Chattogram, Bangladesh.</p>
+
+<section style="margin-top:2rem;border-top:1px solid #d7e3ee;padding-top:1rem"><h2>Related articles</h2><ul><li><a href="11kv-substation-commissioning.html">11kV Substation Commissioning Checklist</a> — Before first energization: checks that prevent costly faults</li><li><a href="mcc-panel-testing-checklist.html">MCC Panel Testing Before Energization</a> — A field checklist from real panel rooms</li><li><a href="transformer-avr-voltage-regulation.html">Transformer AVR Voltage Regulation</a> — Keeping 415V steady under load</li><li><a href="power-factor-correction-pfi-panel.html">Power Factor Correction &amp; PFI Panel Sizing</a> — Size the PFI bank right and stop paying penalty charges</li></ul></section>
+
+<footer>
+<p>Shipan Barua is a Senior Electrical Engineer and Resident Engineer (Electrical) at the Chattogram Steel Silo Project, Bangladesh. <a href="../">Read more about his work</a> · <a href="https://www.linkedin.com/in/shipan-barua">LinkedIn</a> · <a href="../privacy.html">Privacy</a></p>
+</footer>
+</div>
+</body>
+</html>

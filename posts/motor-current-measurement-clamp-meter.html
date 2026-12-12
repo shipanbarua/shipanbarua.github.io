@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Motor Current Measurement with a Clamp Meter: Phase Checks During Commissioning — Shipan Barua</title>
+<meta name="description" content="Motor current measurement with a clamp meter during commissioning: phase readings of 79.6 A, 62.4 A and 73.2 A, MCC voltage checks at 413 V, and how to judge whether a motor is healthy or hiding a fault." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Motor Current Measurement with a Clamp Meter: Phase Checks During Commissioning" />
+<meta property="og:description" content="Why I measure all three phases, what unbalanced readings really mean, and the checks that turn a clamp meter number into a commissioning decision." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/motor-current-measurement-clamp-meter.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/motor-current-measurement-clamp-meter.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Motor Current Measurement with a Clamp Meter: Phase Checks During Commissioning","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-12","image":"https://shipanbarua.github.io/posts/motor-current-measurement-clamp-meter.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div class="wrap">
+<h1>Motor Current Measurement with a Clamp Meter: Phase Checks During Commissioning</h1>
+<p class="meta">By Shipan Barua · Published: 12 December 2026 · Testing &amp; Commissioning</p>
+<img class="hero" src="motor-current-measurement-clamp-meter.webp" alt="Clamp meter measuring 79.6 amps on a motor phase cable inside an MCC panel at the Chattogram Steel Silo Project" />
+<p><em>Site photo: clamp meter on a motor phase cable during commissioning at the Chattogram Steel Silo Project — 79.6 A on this phase, with the other phases checked the same way.</em></p>
+
+<p>A clamp meter is the first instrument I reach for when a motor starts for the first time, and it is also the instrument most often misread. The number on the display looks simple — 79.6 A in the photo above — but a single reading tells you almost nothing. During commissioning at the Chattogram Steel Silo Project, where hundreds of conveyor, elevator and fan motors are fed from MCC lineups across a 4,500 kW facility, motor current measurement is a routine with a purpose: prove that each motor draws what its nameplate says it should, on all three phases, under real load, before the plant is handed over to operations. This article explains how I run those checks and how I judge the results.</p>
+
+<h2>Measure all three phases, every time</h2>
+<p>The most common shortcut is clamping one phase, seeing a reasonable number, and moving on. I do not accept that. On the motor in these site photos, the three phase readings were 79.6 A, 62.4 A and 73.2 A. A healthy three-phase motor on a balanced supply should draw currents within a few percent of each other. A spread like this one is not automatically a fault — the readings were taken during load variation — but it is a flag that demands a second look: re-measure under steady load, check the supply voltage balance at the MCC, and confirm the clamp is around one conductor only, seated properly, away from adjacent cables whose magnetic fields can bias the reading.</p>
+<p>Technique matters more than the instrument. The conductor should sit near the centre of the clamp jaws, the jaws must close fully, and the meter range should be chosen so the reading sits in the upper half of the scale where accuracy is best. True-RMS meters matter on circuits with variable speed drives or soft starters, where the current waveform is not a clean sine wave and an average-responding meter will lie to you politely.</p>
+
+<h2>Current means little without voltage</h2>
+<div class="note"><p><strong>Key lesson: never judge a motor current reading without the voltage at the same moment.</strong> A motor drawing high current on low voltage may be perfectly healthy and simply working harder to deliver the same torque; the same current at full voltage can mean a mechanical overload.</p></div>
+<p>That is why my MCC checks pair the clamp meter with the panel metering. At MCC-71A the voltmeter showed 413 V with all three phase lamps lit — close to the 415 V nominal, which tells me the supply side is doing its job and current readings downstream can be judged fairly. I also record line voltage at the motor terminals for larger drives, because voltage drop on a long cable run can quietly turn a correctly sized motor into a hot, short-lived one. If voltage is low at the motor but healthy at the MCC, the problem is the cable or a connection, not the motor.</p>
+
+<h2>Compare against the nameplate and the overload setting</h2>
+<p>Every reading goes into the commissioning record next to three references: the motor nameplate full-load current, the overload relay setting, and the expected load at that stage of testing. A conveyor running empty should draw well below full-load current; the same conveyor at rated throughput should approach it but not exceed it. When a reading exceeds nameplate current, I work through the causes in order: mechanical load first (belt tension, misalignment, a jammed idler, material build-up), then supply quality (voltage unbalance, single-phasing risk, harmonics), then the motor itself (winding resistance balance, insulation resistance, bearing condition). Current unbalance beyond roughly 5% under steady load, with balanced voltage, points toward the motor or its connections — a high-resistance lug will show up here before it shows up as a failure.</p>
+<p>Starting current deserves its own note. Direct-on-line starters draw six to eight times full-load current for a few seconds, and a clamp meter without an inrush function will miss the peak entirely. Where protection settings are being proven, I use the meter's MAX or inrush capture and compare the result with the relay curve, so that a healthy start is never mistaken for a fault — and a genuine locked-rotor condition is never waved through as a "heavy start".</p>
+
+<h2>From readings to decisions</h2>
+<ul>
+<li><strong>Balanced phases, current within nameplate, voltage healthy:</strong> record and move on — the motor is proven at that load.</li>
+<li><strong>Unbalanced phases, balanced voltage:</strong> check terminations and lug torque first, then winding resistance balance.</li>
+<li><strong>High current, low voltage at motor:</strong> suspect cable voltage drop or a poor joint; thermal-scan the connections under load.</li>
+<li><strong>High current, healthy voltage:</strong> suspect mechanical overload; inspect the driven equipment before touching protection settings.</li>
+<li><strong>Any reading that changes between visits:</strong> trend it. A motor whose current creeps up week by week is telling you a bearing or belt story early.</li>
+</ul>
+<p>The discipline is simple: measure carefully, record honestly, and never let one number stand alone. A clamp meter cannot tell you a motor is healthy — but three phase currents, a voltage, a nameplate and a steady load, taken together, come very close. That combination is what I sign off during commissioning, from small local-control motors to the large drives that move wheat from the jetty to the silo top.</p>
+
+<p>If you commission motors on industrial plants — conveyors, pumps, fans, compressors — I would be glad to compare test records and acceptance criteria. Connect with me on <a href="https://www.linkedin.com/in/shipan-barua">LinkedIn</a> or through the <a href="../">homepage</a>. I write these notes from real commissioning work in Chattogram, Bangladesh.</p>
+
+<section style="margin-top:2rem;border-top:1px solid #d7e3ee;padding-top:1rem"><h2>Related articles</h2><ul><li><a href="mcc-panel-testing-checklist.html">MCC Panel Testing Checklist</a> — Four tests that catch most faults before energization day</li><li><a href="plc-scada-interlock-testing.html">PLC/SCADA Interlock Testing</a> — Proving 700+ signals before the plant trusts them</li><li><a href="11kv-substation-commissioning.html">11kV Substation Commissioning Checklist</a> — Before first energization: checks that prevent costly faults</li><li><a href="transformer-avr-voltage-regulation.html">Transformer AVR Voltage Regulation</a> — Keeping 415V steady under load</li></ul></section>
+
+<footer>
+<p>Shipan Barua is a Senior Electrical Engineer and Resident Engineer (Electrical) at the Chattogram Steel Silo Project, Bangladesh. <a href="../">Read more about his work</a> · <a href="https://www.linkedin.com/in/shipan-barua">LinkedIn</a> · <a href="../privacy.html">Privacy</a></p>
+</footer>
+</div>
+</body>
+</html>

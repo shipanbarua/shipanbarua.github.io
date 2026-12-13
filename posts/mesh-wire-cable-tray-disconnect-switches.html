@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mesh Wire Cable Tray and Disconnect Switches at the Bagging Loading House — Shipan Barua</title>
+<meta name="description" content="Field notes from the bagging loading house: mesh wire cable tray routing to conveyor drives, local control and disconnect switches for safe isolation, and the installation checks that keep a conveyor line maintainable." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Mesh Wire Cable Tray and Disconnect Switches at the Bagging Loading House" />
+<meta property="og:description" content="Good cable tray work is invisible; bad tray work is a maintenance trap for twenty years. Installation notes from the wheat bagging and truck-loading house of a 114,300 MT silo plant." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/bagging-conveyor-loading-house.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/mesh-wire-cable-tray-disconnect-switches.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Mesh Wire Cable Tray and Disconnect Switches at the Bagging Loading House","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-13","image":"https://shipanbarua.github.io/posts/bagging-conveyor-loading-house.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div class="wrap">
+<h1>Mesh Wire Cable Tray and Disconnect Switches at the Bagging Loading House</h1>
+<p class="meta">By Shipan Barua · Published: 13 December 2026 · Installation &amp; Safety</p>
+<img class="hero" src="bagging-conveyor-loading-house.webp" alt="Bagging conveyor line with mesh wire cable tray drops and local control boxes inside the loading house at the Chattogram Steel Silo Project" />
+<p><em>Real project photo: the bagging conveyor line in the loading house — mesh tray drops feeding each drive and control point.</em></p>
+
+<p>The bagging loading house is where stored wheat becomes dispatched wheat: grain is weighed, bagged, stitched and conveyed to waiting trucks. It is also one of the most maintenance-intensive corners of the plant — conveyors, gear motors, brush cleaners, weighing and bagging machines, all in a dusty hall where fitters will spend decades reaching motors and junction boxes. As Resident Engineer (Electrical), the two installation systems I watch most closely here are the mesh wire cable tray that carries every cable, and the disconnect switches that let a fitter isolate a machine safely. Neither is glamorous. Both decide whether the loading house is maintainable or miserable for the next twenty years.</p>
+
+<h2>Why mesh wire tray suits a conveyor hall</h2>
+<p>Mesh wire tray — the welded steel-wire basket tray in the photos — earns its place in conveyor areas for practical reasons. It is light, so overhead runs need simpler supports; it is open, so dust falls through instead of settling into a solid trough and cooking cables; cables can drop out at any point along the run without cutting tray, which matters when a hall has dozens of motors and field devices; and bends, tees and level changes are formed on site with a cutter and joining clips, so the route can follow the building instead of fighting it. In the loading house, overhead mesh tray runs the length of the hall and drops vertically to each conveyor drive and control box, keeping cables off the floor, out of the truck path, and reachable from a ladder rather than a scaffold.</p>
+<img class="hero" src="mesh-wire-cable-tray.webp" alt="Overhead mesh wire cable tray run with a formed bend and vertical drop to the bagging conveyor at the Chattogram Steel Silo Project" />
+<p><em>Real project photo: overhead mesh tray with a site-formed bend dropping to the conveyor line.</em></p>
+<p>Good mesh tray work still has rules. Tray fill stays within limits so cables are not crushed at bends; power and control cables are segregated so a motor feeder does not share its run with PLC signal wiring; every cut wire end is dressed so it cannot saw into cable insulation over years of vibration; drops are supported, not left hanging from the cables they carry; and the tray itself is bonded into the earthing system, because a long steel tray is a conductor whether we planned it or not. The vertical drops in these photos land exactly at the equipment they serve — that alignment is planned on the drawing, not improvised with a cable tie.</p>
+
+<h2>The conveyor drive: where tray, power and control meet</h2>
+<p>The close-up below shows a typical drive point: gear motor mounted at the conveyor head, brush cleaner keeping the belt face clean, local control box and junction boxes on the support steel, and mesh tray arriving from above and below. Each motor gets its power from the MCC through this tray network, its control signals through segregated wiring, and its local devices — start/stop station, safety switches, sensors — wired through the sub-junction boxes visible on the legs. Commissioning here is repetitive by design: rotation check, running current against nameplate, every safety device proven to stop the drive, and the local/remote control changeover tested from both ends. A conveyor line is a chain of interlocked machines; one unproven safety switch is a gap in the chain.</p>
+<img class="hero" src="bagging-conveyor-drive.webp" alt="Conveyor gear motor, brush cleaner, local control box and disconnect switch enclosure at the bagging loading house" />
+<p><em>Real project photo: conveyor drive point — gear motor, brush cleaner, local control and isolation enclosures.</em></p>
+
+<h2>Disconnect switches: isolation you can see</h2>
+<div class="note"><p><strong>Key lesson: a disconnect switch is a safety device, not a convenience.</strong> Its job is to give the person with a spanner visible, lockable proof that the machine cannot start — at the machine, not three rooms away in an MCC.</p></div>
+<p>Our project carries 114 disconnect switches across the plant, and the loading house shows why the number is that high. Each conveyor drive and machine gets a local disconnect switch within sight of the equipment it isolates, so maintenance can lock out the exact motor being worked on and verify dead at the point of work. The switch must break all live conductors, be lockable in the open position, carry a durable label identifying its equipment, and be positioned where it can be reached without climbing over the conveyor it protects. During commissioning I check each one the same way: operate it, prove the motor cannot start from local or remote, prove the lock fits, and prove the label matches the MCC feeder schedule — because a mislabeled disconnect switch is worse than none; it gives confidence without safety.</p>
+<img class="hero" src="conveyor-junction-boxes.webp" alt="Sub-junction boxes and mesh tray drops serving conveyor field devices at the bagging loading house" />
+<p><em>Real project photo: sub-junction boxes on the conveyor legs — field devices wired back through the mesh tray network.</em></p>
+
+<h2>My loading-house installation checks</h2>
+<ul>
+<li><strong>Tray:</strong> routes per drawing, fill within limits, power/control segregation maintained, cut ends dressed, supports at proper spacing, tray bonded to earth, drops aligned to equipment.</li>
+<li><strong>Cables:</strong> correct type and size per feeder schedule, glanding and identification at both ends, insulation resistance proven before termination, spare cores terminated and recorded, not abandoned.</li>
+<li><strong>Drives:</strong> rotation, current, overload settings, local/remote operation, every safety device proven to stop the machine.</li>
+<li><strong>Isolation:</strong> disconnect switch at each machine — lockable, labeled, within sight, proven to prevent starting from every control source.</li>
+<li><strong>Records:</strong> feeder schedules, cable test results and as-built tray routes handed over, so the next engineer can find any cable without opening every box in the hall.</li>
+</ul>
+<p>Cable tray and disconnect switches will never headline a project brochure. But walk any plant that has run for fifteen years and you can read its installation quality in exactly these details: trays that still route cleanly, switches that still match their labels, junction boxes a fitter can open without a fight. The loading house is where our silo meets the road, truck after truck, bag after bag — and the electrical installation underneath it is built to be maintained by people who were not born when it was installed. That is the standard I inspect to.</p>
+
+<p>If you install conveyor or materials-handling electrical systems and want to compare tray and isolation practice, connect with me on <a href="https://www.linkedin.com/in/shipan-barua">LinkedIn</a> or through the <a href="../">homepage</a>. I write these field notes from real conveyor, MCC and PLC/SCADA work in Chattogram, Bangladesh.</p>
+
+<section style="margin-top:2rem;border-top:1px solid #d7e3ee;padding-top:1rem"><h2>Related articles</h2><ul><li><a href="mcc-panel-testing-checklist.html">MCC Panel Testing Before Energization</a> — A field checklist from real panel rooms</li><li><a href="plc-scada-interlock-testing.html">PLC/SCADA Interlock Testing</a> — Test the whole chain, not one machine</li><li><a href="jetty-wheat-unloading-system.html">Jetty Wheat Unloading System</a> — Commissioning the ship-to-silo chain</li><li><a href="bsti-calibration-verification-silo.html">Calibration Day: BSTI Verification</a> — Proving the weighing system</li></ul></section>
+
+<footer>
+<p>Shipan Barua is a Senior Electrical Engineer and Resident Engineer (Electrical) at the Chattogram Steel Silo Project, Bangladesh. <a href="../">Read more about his work</a> · <a href="https://www.linkedin.com/in/shipan-barua">LinkedIn</a> · <a href="../privacy.html">Privacy</a></p>
+</footer>
+</div>
+</body>
+</html>

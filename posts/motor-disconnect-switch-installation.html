@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Motor Disconnect Switch Installation: Isolation at the Machine — Shipan Barua</title>
+<meta name="description" content="Installing a motor disconnect switch at the machine: enclosure mounting, cable entry and bend radius, RYB termination, lockable isolation, labelling and the proving tests before the motor is handed to operations." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Motor Disconnect Switch Installation: Isolation at the Machine" />
+<meta property="og:description" content="The disconnect switch is where lockout becomes real. Installation notes from a silo plant — mounting, termination, cable dressing and proving isolation before handover." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/motor-disconnect-switch.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/motor-disconnect-switch-installation.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Motor Disconnect Switch Installation: Isolation at the Machine","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-13","image":"https://shipanbarua.github.io/posts/motor-disconnect-switch.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div class="wrap">
+<h1>Motor Disconnect Switch Installation: Isolation at the Machine</h1>
+<p class="meta">By Shipan Barua · Published: 13 December 2026 · Installation &amp; Safety</p>
+<img class="hero" src="motor-disconnect-switch.webp" alt="Technician installing a motor disconnect switch enclosure with RYB cable terminations at the Chattogram Steel Silo Project" />
+<p><em>Real project photo: motor disconnect switch installation — enclosure mounted, phases terminated, cables dressed from the mesh tray.</em></p>
+
+<p>Ask any maintenance electrician what device they trust most and the answer is rarely a relay or a PLC. It is the disconnect switch at the machine — the one device that lets them see, with their own eyes and their own padlock, that the motor they are about to open cannot start. Our project installs 114 disconnect switches across the plant, and every one of them passes through the same installation discipline. These notes walk through a typical motor disconnect switch installation, from mounting the enclosure to proving isolation, with photos from the work itself.</p>
+
+<h2>Position first: within sight, within reach</h2>
+<p>A disconnect switch earns its keep only if the person maintaining the motor can see it and reach it. The governing rule is simple: the switch must be within sight of the motor it isolates, mounted at a working height a person can operate from the floor or platform without climbing over the machine, and clear of the conveyor path, the belt line and the forklift route. In the photo the enclosure is mounted on the structure beside the drive, fed from the overhead mesh tray — visible from the motor, reachable from the grating, and out of harm's way. Position is agreed before a single hole is drilled, because moving a mounted, terminated switch later means re-doing cable work that was already right.</p>
+
+<h2>Mounting and cable entry</h2>
+<p>The enclosure is fixed to its support steel with proper fasteners, level, with the door swing unobstructed and the operating handle free through its full travel. Cables enter through the bottom wherever possible — bottom entry keeps rain and wash-down water out by gravity instead of asking a gland to defeat it forever — with correct-size glands sealing each entry and the cable's armour or screen terminated as the earthing design requires. Inside, the incoming feeder from the MCC and the outgoing motor cable land on the switch terminals with lugs crimped to the conductor size, phase colours identified red-yellow-blue, and every terminal torqued and marked. The generous cable loops you can see in the photo are deliberate: bend radius respected, spare length for future re-termination, and no tension transmitted to the terminals when the door opens or the tray moves.</p>
+<img class="hero" src="motor-disconnect-cable-tray.webp" alt="Cable routing in mesh tray above the motor disconnect switch installation at the Chattogram Steel Silo Project" />
+<p><em>Real project photo: tray routing above the switch — cables dressed and supported before they drop to the enclosure.</em></p>
+
+<h2>Selection and wiring details</h2>
+<div class="note"><p><strong>Key lesson: a disconnect switch must be rated for the duty it will actually see</strong> — motor full-load current, starting duty where it may be operated under load, and fault level of the feeder — not merely for the cable size that happens to arrive.</p></div>
+<p>The switch itself is selected for the motor's full-load current with margin, utilization category suitable for motor duty, and a short-circuit withstand matching the feeder protection upstream. It breaks all live conductors, its handle indicates ON and OFF unambiguously, and it accepts a padlock in the OFF position — a switch that cannot be locked is a suggestion, not an isolation device. Auxiliary contacts, where the design requires them, report switch status to the control system so the PLC knows the drive is locally isolated and does not raise a misleading fault or attempt a remote start against an open switch. The earth conductor passes through with its own termination to the enclosure earth bar, bonded to the structure and the plant grid; the motor frame earth is never left to chance through a cable gland alone.</p>
+
+<h2>Proving the installation</h2>
+<ul>
+<li><strong>Dead checks:</strong> insulation resistance of the motor cable and windings through the switch, earth continuity from motor frame to the grid, terminal torque verified, phase identification confirmed against the MCC feeder.</li>
+<li><strong>Function:</strong> switch operated through its travel, motor started and stopped, rotation confirmed, then the switch opened and locked — and start attempted from local station, from the MCC and from SCADA. All three must fail.</li>
+<li><strong>Indication:</strong> handle position, any status feedback to the control system, and the motor's own behaviour all agree; no source of control can defeat the local isolation.</li>
+<li><strong>Labelling:</strong> durable label naming the equipment and feeder, matching the MCC schedule and the motor nameplate tag exactly — checked character by character, because a mislabelled isolator is a trap.</li>
+<li><strong>Records:</strong> test results, switch rating and feeder reference entered in the commissioning file, so the isolation point is traceable in the plant's lockout register from day one.</li>
+</ul>
+<p>Installed and proven this way, the disconnect switch becomes the anchor of every future lockout on that machine. Fitters will trust it for decades, in the rain, at 2 a.m., with production waiting — and that trust is built entirely in the hour of installation and testing. It is a small enclosure on a steel column, but in safety terms it is the most important device on the motor circuit.</p>
+
+<p>If you install motor isolation devices and want to compare lockout practice, connect with me on <a href="https://www.linkedin.com/in/shipan-barua">LinkedIn</a> or through the <a href="../">homepage</a>. I write these field notes from real motor, MCC and conveyor electrical work in Chattogram, Bangladesh.</p>
+
+<section style="margin-top:2rem;border-top:1px solid #d7e3ee;padding-top:1rem"><h2>Related articles</h2><ul><li><a href="mesh-wire-cable-tray-disconnect-switches.html">Mesh Wire Cable Tray and Disconnect Switches</a> — At the bagging loading house</li><li><a href="mcc-panel-installation-commissioning.html">MCC Panel Installation and Commissioning</a> — In the control room</li><li><a href="motor-current-measurement.html">Measuring Motor Current</a> — What the clamp meter tells you</li><li><a href="mcc-panel-testing-checklist.html">MCC Panel Testing Before Energization</a> — A field checklist from real panel rooms</li></ul></section>
+
+<footer>
+<p>Shipan Barua is a Senior Electrical Engineer and Resident Engineer (Electrical) at the Chattogram Steel Silo Project, Bangladesh. <a href="../">Read more about his work</a> · <a href="https://www.linkedin.com/in/shipan-barua">LinkedIn</a> · <a href="../privacy.html">Privacy</a></p>
+</footer>
+</div>
+</body>
+</html>

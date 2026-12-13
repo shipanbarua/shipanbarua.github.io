@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Calibration Day: BSTI Verification at the Silo Plant — Shipan Barua</title>
+<meta name="description" content="What happens when BSTI representatives verify weighing calibration at a 114,300 MT grain silo: load cells, test weights, zero and span checks, and the electrical preparation that makes verification day uneventful." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Calibration Day: BSTI Verification at the Silo Plant" />
+<meta property="og:description" content="A silo's weighing system is its cash register. Field notes on BSTI calibration verification — load-cell integrity, test-weight checks and documentation — at the Chattogram Steel Silo Project." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/bsti-calibration-team.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/bsti-calibration-verification-silo.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Calibration Day: BSTI Verification at the Silo Plant","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-13","image":"https://shipanbarua.github.io/posts/bsti-calibration-team.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div class="wrap">
+<h1>Calibration Day: BSTI Verification at the Silo Plant</h1>
+<p class="meta">By Shipan Barua · Published: 13 December 2026 · Instrumentation &amp; Compliance</p>
+<img class="hero" src="bsti-calibration-team.webp" alt="Shipan Barua with BSTI representatives and the site team at the Chattogram Steel Silo Project during calibration verification" />
+<p><em>Real project photo: with the BSTI representatives and site team at the silo structure during the calibration verification visit.</em></p>
+
+<p>A grain silo's weighing system is its cash register. Every tonne of wheat that enters from a ship and every tonne dispatched to a mill is counted by load cells and weigh indicators — and if those instruments drift, the inventory, the accounts and eventually the trust between buyer, seller and the state all drift with them. That is why the Bangladesh Standards and Testing Institution (BSTI), the national standards body, periodically verifies weighing instruments used in trade and public storage. When BSTI representatives visited our site at the Chattogram Steel Silo Project for calibration verification, my job as Resident Engineer (Electrical) was to make sure the electrical and instrumentation side gave them nothing to find. These notes describe what calibration verification actually involves, and the preparation that makes the day uneventful.</p>
+
+<h2>What BSTI verification checks</h2>
+<p>Legal metrology verification is not a courtesy visit. The inspectors examine the weighing instrument as a measuring system: the load cells and their mounting, the junction boxes and signal cabling, the weigh indicator and its sealing against unauthorized adjustment, and the displayed weight against certified test weights applied in known increments. Typical checks include zero return after loading and unloading, repeatability of the same load placed several times, eccentricity — the same weight at different positions on the platform or hopper should read the same — and span accuracy across the working range, not just at one convenient point. The instrument either meets its accuracy class tolerances or it does not get verified, and an unverified weighbridge or hopper scale in a public food-storage facility is not a paperwork problem; it is a stop-work problem.</p>
+<img class="hero" src="bsti-calibration-inspection.webp" alt="BSTI representatives and site engineers inspecting the weighing installation on the silo platform at the Chattogram Steel Silo Project" />
+<p><em>Real project photo: inspection discussion on the platform — checking the weighing installation point by point.</em></p>
+
+<h2>The electrical preparation nobody sees</h2>
+<div class="note"><p><strong>Key lesson: calibration is won or lost before the inspectors arrive.</strong> Verification day only confirms what maintenance already achieved — clean load-cell signals, honest zero, and documentation that matches the instrument in front of them.</p></div>
+<p>Most weighing errors in industrial plants are electrical before they are mechanical. A load cell signal is a few millivolts; it travels through junction boxes and long cable runs to the indicator, and everything along that path can corrupt it — moisture in a junction box, a corroded terminal, a cable shield earthed at both ends picking up noise, a damaged cable crushed by a forklift route. My pre-verification routine therefore starts weeks ahead: inspect every load cell mounting for debris buildup and mechanical binding, open and check junction boxes for moisture and terminal tightness, verify shield earthing practice on signal cables, confirm the indicator's power supply is clean and stable, and run our own test-weight checks across the range so we know the instrument's behaviour before anyone official watches it. Zero drift over a working day, corner-to-corner consistency, repeatability — if our own numbers are not comfortably inside tolerance, we fix the cause, not the reading.</p>
+
+<h2>Documentation is half the instrument</h2>
+<p>The second half of verification is paper. The inspectors want to see that the instrument in front of them is the instrument on record: previous verification certificates, calibration and maintenance history, load cell and indicator identification matching the approved type, and seals intact where the law requires them. In a project environment this discipline matters double, because instruments pass from contractor to consultant to owner, and every handover is a chance for records to scatter. Keeping one continuous instrument file — installation records, commissioning test results, every calibration since — turns verification from an interrogation into a formality.</p>
+
+<h2>My calibration-verification checklist</h2>
+<ul>
+<li><strong>Mechanical:</strong> load cell mountings clean and free, no debris bridging the live and dead structure, platform or hopper movement unobstructed, drainage clear so water never pools around cells.</li>
+<li><strong>Electrical:</strong> junction boxes dry and tight, signal cable shields correctly earthed, excitation and signal voltages measured at the indicator, power supply stable, no intermittent readings when cables are disturbed.</li>
+<li><strong>Metrological:</strong> zero return, repeatability, eccentricity and span checked with test weights across the range; results recorded and compared with the previous calibration to catch drift trends early.</li>
+<li><strong>Documentation:</strong> type approval and previous certificates in one file, instrument IDs matching records, seals verified, maintenance log current.</li>
+<li><strong>On the day:</strong> test weights and handling arranged, operators briefed, readings witnessed and recorded jointly, and any observation closed with a dated action — not a promise.</li>
+</ul>
+<p>Calibration day went the way good calibration days should: methodically, with questions answered by records and readings rather than by explanations. That is the real product of the electrical and instrumentation work behind a weighing system — not just an accurate number on a display, but a number that a national standards body can stand behind, in a facility storing food for millions of people. Accuracy you cannot prove is only an opinion; verification is where the plant proves it.</p>
+
+<p>If you maintain weighing or instrumentation systems and want to compare calibration preparation practice, connect with me on <a href="https://www.linkedin.com/in/shipan-barua">LinkedIn</a> or through the <a href="../">homepage</a>. I write these field notes from real substation, MCC and instrumentation work in Chattogram, Bangladesh.</p>
+
+<section style="margin-top:2rem;border-top:1px solid #d7e3ee;padding-top:1rem"><h2>Related articles</h2><ul><li><a href="plc-scada-interlock-testing.html">PLC/SCADA Interlock Testing</a> — Test the whole chain, not one machine</li><li><a href="fat-vs-sat-electrical-testing.html">FAT vs SAT</a> — What to actually check before you sign</li><li><a href="jetty-wheat-unloading-system.html">Jetty Wheat Unloading System</a> — Commissioning the ship-to-silo chain</li><li><a href="mcc-panel-testing-checklist.html">MCC Panel Testing Before Energization</a> — A field checklist from real panel rooms</li></ul></section>
+
+<footer>
+<p>Shipan Barua is a Senior Electrical Engineer and Resident Engineer (Electrical) at the Chattogram Steel Silo Project, Bangladesh. <a href="../">Read more about his work</a> · <a href="https://www.linkedin.com/in/shipan-barua">LinkedIn</a> · <a href="../privacy.html">Privacy</a></p>
+</footer>
+</div>
+</body>
+</html>

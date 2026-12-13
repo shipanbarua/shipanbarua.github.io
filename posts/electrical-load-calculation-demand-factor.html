@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Electrical Load Calculation: Demand Factor Honesty for a 4,500 kW Plant — Shipan Barua</title>
+<meta name="description" content="Electrical load calculation from real plant experience: connected load vs maximum demand, demand factor and diversity, and how a 4,500 kW sanctioned load was planned around 7,000 kVA of transformer capacity." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Electrical Load Calculation: Demand Factor Honesty for a 4,500 kW Plant" />
+<meta property="og:description" content="Connected load is not demand. How demand factor, diversity and motor starting shape transformer, switchgear and cable decisions in a real industrial plant." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/electrical-load-calculation-demand-factor.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/electrical-load-calculation-demand-factor.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Electrical Load Calculation: Demand Factor Honesty for a 4,500 kW Plant","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-13","image":"https://shipanbarua.github.io/posts/electrical-load-calculation-demand-factor.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div class="wrap">
+<h1>Electrical Load Calculation: Demand Factor Honesty for a 4,500 kW Plant</h1>
+<p class="meta">By Shipan Barua · Published: 13 December 2026 · Load Calculation</p>
+<img class="hero" src="electrical-load-calculation-demand-factor.webp" alt="MCC-71A panel at the Chattogram Steel Silo Project showing live digital meter readings and indicator lamps after energization" />
+<p><em>Real project photo: MCC-71A live metering at the Chattogram Steel Silo Project — the point where a load calculation stops being a spreadsheet and becomes a reading on a meter.</em></p>
+
+<p>Electrical load calculation is where a plant's electrical design either stays honest or quietly becomes expensive. I have seen both sides of this: in my design and estimation years at Automation Engineering &amp; Controls Ltd. in Chattogram, where I prepared single-line diagrams, load calculations and BOQs, and now as Resident Engineer (Electrical) on the World Bank-funded Chattogram Steel Silo Project, where the facility runs on a 4,500 kW HT connection with 2×2,500 kVA and 1×2,000 kVA dry-type transformers — 7,000 kVA of installed capacity feeding three LVDBs, five MCC panels, PFI banks and hundreds of motors. The gap between those two numbers, 4,500 kW of sanctioned demand and 7,000 kVA of transformer capacity, is exactly where load calculation discipline lives. This article explains how I approach it.</p>
+
+<h2>Connected load is not maximum demand</h2>
+<p>The first mistake is adding every motor nameplate on the plant and calling the total the load. Connected load is simply the sum of everything that could theoretically draw power. Maximum demand is what the plant actually draws at its busiest realistic moment. Between the two sit two factors that decide your transformer size, your switchgear rating and your electricity bill.</p>
+<p><strong>Demand factor</strong> is the ratio of a load group's maximum demand to its connected load. A group of standby pumps that run one at a time has a low demand factor; a conveyor line that runs as one interlocked chain has a high one. <strong>Diversity factor</strong> accounts for the fact that different groups peak at different times — the jetty unloader, the silo filling system and the aeration fans rarely hit their individual peaks in the same minute. Apply these factors carelessly, with one blanket 0.8 copied across the whole schedule, and you either oversize everything (capital wasted, transformers running inefficiently at light load) or undersize the one feeder that matters.</p>
+
+<h2>How I build a load schedule</h2>
+<p>My load schedule starts from the process, not from the motor list. For the silo project, the operating modes matter: ship unloading at the jetty, silo filling, discharge and weighing, aeration, and general services like lighting and compressed air. Each mode is a different combination of running drives, and the interlocks in the PLC/SCADA system — 700+ I/O signals across the plant — define which combinations are even possible. A load that cannot run simultaneously with another because of an interlock should not be added to it at full value. That single discipline removes a lot of phantom load.</p>
+<p>For each load group I record: connected kW, efficiency and power factor at expected loading (not just nameplate), starting method, demand factor with a written reason, and whether the load is essential for generator backup. The written reason matters. Six months later, when someone asks why a feeder is sized the way it is, "0.7 because the two drives are interlocked duty/standby" is an answer; a bare number is not.</p>
+
+<h2>Motor starting: the load nobody puts in the schedule</h2>
+<div class="note"><p><strong>Key lesson: a load calculation that ignores motor starting current is only half a calculation.</strong> The plant may run comfortably at 60% of transformer rating and still dip the voltage badly every time a large drive starts.</p></div>
+<p>Running current sizes cables and breakers for continuous duty. Starting current decides voltage dip, and voltage dip decides whether contactors drop out, drives trip and operators lose trust in the system. On a plant with conveyor drives, fans and a Vigan ship unloader, the starting sequence is a design decision: direct-on-line where the system can absorb it, star-delta or soft starting where it cannot, and staggered starts enforced by the control system so two large drives never start in the same second. When I review a load calculation, I check the largest motor start against the transformer impedance and the AVR response — our transformers have AVRs precisely because voltage regulation under changing load is a daily reality, not a theory.</p>
+
+<h2>From demand to transformer and switchgear sizing</h2>
+<p>Once maximum demand in kW is established, power factor converts it to kVA, and that kVA — with a sensible margin for future load and one transformer out of service where the process demands it — sets transformer capacity. Our 7,000 kVA across three transformers against a 4,500 kW connection is not oversizing for its own sake: it reflects N-1 thinking, motor starting, spare capacity for the plant's operating modes, and the fact that a grain facility cannot simply stop mid-unloading because a transformer is down. The PFI system — 3×1,000 kVAr of capacitor panels — then keeps power factor where the utility wants it, which protects both the demand charge and the effective capacity of every cable and busbar downstream.</p>
+<p>Switchgear follows the same logic per feeder: each MCC and LVDB incomer is sized from its own group's demand, not from a share of the plant total. That is why the MCC-71A meter in the photo above matters to me. During commissioning, comparing live readings against the load schedule group by group is how you find the feeder that was underestimated — while it is still a settings change, not a shutdown.</p>
+
+<h2>Checking the calculation against reality</h2>
+<ul>
+<li><strong>Meter every group:</strong> incomer metering on each LVDB and MCC lets you compare actual demand against the schedule, mode by mode.</li>
+<li><strong>Log the peaks:</strong> maximum demand over weeks of operation, including ship-unloading days, tells you if your diversity assumptions were honest.</li>
+<li><strong>Watch power factor at light load:</strong> an oversized PFI step can push a lightly loaded plant leading; step sizing should follow the real load profile.</li>
+<li><strong>Revisit after process changes:</strong> a new drive or a changed operating mode invalidates old factors silently — update the schedule, not just the cable.</li>
+</ul>
+<p>A load calculation is a promise about how a plant will behave. Commissioning is where the plant tells you whether you kept it. I would rather find a wrong demand factor on a meter during testing than on a tripped incomer during a ship unloading.</p>
+
+<p>If you size industrial electrical systems — or argue with load schedules that someone else sized — I would be glad to compare notes on demand and diversity practice. Connect with me on <a href="https://www.linkedin.com/in/shipan-barua">LinkedIn</a> or through the <a href="../">homepage</a>. I write these field notes from real substation and MCC commissioning work in Chattogram, Bangladesh.</p>
+
+<section style="margin-top:2rem;border-top:1px solid #d7e3ee;padding-top:1rem"><h2>Related articles</h2><ul><li><a href="11kv-substation-commissioning.html">11kV Substation Commissioning Checklist</a> — Before first energization: checks that prevent costly faults</li><li><a href="transformer-avr-voltage-regulation.html">Transformer AVR Voltage Regulation</a> — Keeping 415V steady under load</li><li><a href="power-factor-correction-pfi-panel.html">Power Factor Correction &amp; PFI Panel Sizing</a> — Size the PFI bank right and stop paying penalty charges</li><li><a href="mcc-panel-testing-checklist.html">MCC Panel Testing Before Energization</a> — A field checklist from real panel rooms</li></ul></section>
+
+<footer>
+<p>Shipan Barua is a Senior Electrical Engineer and Resident Engineer (Electrical) at the Chattogram Steel Silo Project, Bangladesh. <a href="../">Read more about his work</a> · <a href="https://www.linkedin.com/in/shipan-barua">LinkedIn</a> · <a href="../privacy.html">Privacy</a></p>
+</footer>
+</div>
+</body>
+</html>

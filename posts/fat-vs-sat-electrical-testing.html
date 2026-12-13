@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>FAT vs SAT: What to Actually Check in Electrical Testing Before You Sign — Shipan Barua</title>
+<meta name="description" content="FAT vs SAT explained from commissioning experience: what factory acceptance testing proves, what only site acceptance testing can prove, and the punch-list discipline that protects a project at handover." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="FAT vs SAT: What to Actually Check in Electrical Testing Before You Sign" />
+<meta property="og:description" content="A passed FAT is not a commissioned plant. Field notes on factory and site acceptance testing for switchgear, MCC panels and PLC/SCADA systems." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/fat-vs-sat-electrical-testing.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/fat-vs-sat-electrical-testing.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"FAT vs SAT: What to Actually Check in Electrical Testing Before You Sign","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-13","image":"https://shipanbarua.github.io/posts/fat-vs-sat-electrical-testing.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div class="wrap">
+<h1>FAT vs SAT: What to Actually Check in Electrical Testing Before You Sign</h1>
+<p class="meta">By Shipan Barua · Published: 13 December 2026 · Testing &amp; Commissioning</p>
+<img class="hero" src="fat-vs-sat-electrical-testing.webp" alt="PLC and remote I/O marshalling panel interior at the Chattogram Steel Silo Project with dense terminal rows and cable ducts during wiring checks" />
+<p><em>Real project photo: a PLC/Remote I/O marshalling panel during site wiring at the Chattogram Steel Silo Project — the kind of field reality no factory test can simulate.</em></p>
+
+<p>FAT vs SAT is a distinction that sounds administrative until the day it costs a project real money. Factory Acceptance Testing and Site Acceptance Testing answer two different questions. FAT asks: did the manufacturer build what the specification ordered? SAT asks: does the installed system, in this plant, with these cables, these motors and this process, actually work? I have sat on both sides of that table — witnessing factory tests for generator packages during the HSIA Terminal-3 work with Cross World Power Ltd., and running site acceptance on switchgear, MCC panels and PLC/SCADA systems as Resident Engineer (Electrical) on the Chattogram Steel Silo Project. This article is about what to actually check at each stage, and why a clean FAT certificate should never make anyone relax about SAT.</p>
+
+<h2>What FAT is really for</h2>
+<p>FAT happens at the manufacturer's works, before dispatch, and its job is to catch build errors while they are still cheap to fix. For switchgear and MCC panels, my FAT checklist covers: general arrangement against approved drawings — panel dimensions, cable entry, busbar rating; component verification — breaker frames, CT ratios, relay types against the approved submittal, not just the purchase order; wiring checks — ferrule numbers against the wiring diagram on a sampled but serious basis; insulation resistance and dielectric tests; functional tests — breaker closing and tripping, interlocks, metering and protection relay secondary injection; and for PLC panels, I/O simulation, program version confirmation and HMI screen checks against the functional design specification.</p>
+<p>Two FAT habits have saved me repeatedly. First, test the protection, not just the presence of protection: a relay that has never been injected is a decoration. Second, record every deviation on the spot, however small, with a category — must fix before dispatch, or fix on site with a defined method. A FAT report that says "tested OK" with no punch list is usually a report nobody tested hard enough to write.</p>
+
+<h2>What FAT cannot prove</h2>
+<p>Here is the honest limit of factory testing: the factory has clean power, short test cables, simulated loads and the manufacturer's own technicians. It cannot prove that field cables are landed on the right terminals, that a motor rotates the right way, that an interlock behaves correctly when a real limit switch on a conveyor gallery changes state, or that the earthing system the panel depends on actually measures what the drawing promised. On the silo project, with 235 local control boxes, 114 disconnect switches, 9 remote I/O panels and 700+ PLC/SCADA signals spread from the jetty to the silo top, the majority of commissioning risk lives outside the panel doors — in field wiring, loop integrity and process behaviour. No FAT reaches any of that.</p>
+
+<h2>SAT: where the plant tells the truth</h2>
+<div class="note"><p><strong>Key lesson: SAT is not a repeat of FAT on site — it is a different test of a different thing.</strong> FAT proves the equipment. SAT proves the installation and the process. Signing SAT on FAT evidence is how projects inherit faults they already paid to find.</p></div>
+<p>My SAT sequence for electrical and automation systems runs in layers. First, installation verification: panels level, anchored and earthed; cable glanding, bending radius and segregation of power and control cables; ferrules and terminal tightness sampled properly, not glanced at. Second, dead tests: insulation resistance of every field cable, continuity and loop checks point to point from field device to marshalling terminal to I/O card — the photo above is exactly that world, hundreds of terminals where one swapped pair becomes a wrong motor starting. Third, energization in stages: control power first, then power circuits feeder by feeder, phase sequence and rotation checks on every motor. Fourth, functional and process tests: start/stop from local and remote stations, every interlock proven by creating the real condition or a faithful simulation, alarms on the SCADA screen matched against field states, and finally integrated runs — in our case the full ship-to-silo chain, jetty unloader to silo top, tested together.</p>
+
+<h2>The punch list is the real deliverable</h2>
+<p>Both FAT and SAT produce one document that matters more than the certificates: the punch list. My rules for it are simple. Every item gets a number, a location, a responsible party and a category — Category A items block energization or handover; Category B items are closed within an agreed period. Closure means re-test evidence, not a verbal assurance: a photograph, a test record, a witnessed re-check. And the punch list from FAT travels with the equipment — open FAT items are the first things I verify at SAT, because "we will fix it on site" is a promise that needs checking, not filing.</p>
+<p>Documentation closes the loop: as-built drawings marked up during SAT, test records signed per feeder and per loop, relay setting files archived with version numbers, and the PLC program backup taken from the running system, not from the laptop that programmed it months earlier. PSI and PLI inspections — pre-shipment and post-landing — feed the same discipline: verify at each stage, write it down, and never let a later stage inherit an earlier stage's unverified assumption.</p>
+
+<h2>My FAT vs SAT checklist, in one view</h2>
+<ul>
+<li><strong>At FAT:</strong> build vs approved drawings, component and setting verification, relay injection, I/O simulation, dielectric tests, categorized punch list before dispatch.</li>
+<li><strong>Between:</strong> transport and storage checks, post-landing inspection for damage and moisture, FAT punch items tracked to site.</li>
+<li><strong>At SAT:</strong> installation verification, cable and loop tests, staged energization, rotation and interlock proof, integrated process runs, as-built and backup closure.</li>
+<li><strong>At signing:</strong> Category A items zero, evidence attached, and a handover file the maintenance team can actually use.</li>
+</ul>
+<p>Testing is not a ceremony at the end of a project. It is the project, done in the order that finds faults while they are still cheap. FAT finds the factory's mistakes; SAT finds everyone's — including, occasionally, my own assumptions. Both earn their place, and neither substitutes for the other.</p>
+
+<p>If you run acceptance testing on industrial electrical or automation packages, I would be glad to compare FAT and SAT checklists. Connect with me on <a href="https://www.linkedin.com/in/shipan-barua">LinkedIn</a> or through the <a href="../">homepage</a>. I write these field notes from real substation and MCC commissioning work in Chattogram, Bangladesh.</p>
+
+<section style="margin-top:2rem;border-top:1px solid #d7e3ee;padding-top:1rem"><h2>Related articles</h2><ul><li><a href="plc-scada-interlock-testing.html">PLC/SCADA Interlock Testing</a> — Test the whole chain, not one machine</li><li><a href="mcc-panel-testing-checklist.html">MCC Panel Testing Before Energization</a> — A field checklist from real panel rooms</li><li><a href="11kv-substation-commissioning.html">11kV Substation Commissioning Checklist</a> — Before first energization: checks that prevent costly faults</li><li><a href="jetty-wheat-unloading-system.html">Jetty Wheat Unloading System</a> — Commissioning the ship-to-silo chain</li></ul></section>
+
+<footer>
+<p>Shipan Barua is a Senior Electrical Engineer and Resident Engineer (Electrical) at the Chattogram Steel Silo Project, Bangladesh. <a href="../">Read more about his work</a> · <a href="https://www.linkedin.com/in/shipan-barua">LinkedIn</a> · <a href="../privacy.html">Privacy</a></p>
+</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Nitrogen Generation for Grain Storage: The Electrical Side of a PSA System — Shipan Barua</title>
+<meta name="description" content="How a containerized PSA nitrogen generator protects stored wheat at the Chattogram Steel Silo Project — and the electrical supply, control panels, instruments and commissioning checks that make it reliable." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Nitrogen Generation for Grain Storage: The Electrical Side of a PSA System" />
+<meta property="og:description" content="Nitrogen displaces oxygen so insects cannot survive in stored grain. Field notes on the power, controls and instruments behind a containerized PSA nitrogen plant at a 114,300 MT silo facility." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/nitrogen-generator-containers.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/nitrogen-generation-grain-storage-psa.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Nitrogen Generation for Grain Storage: The Electrical Side of a PSA System","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-13","image":"https://shipanbarua.github.io/posts/nitrogen-generator-containers.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div class="wrap">
+<h1>Nitrogen Generation for Grain Storage: The Electrical Side of a PSA System</h1>
+<p class="meta">By Shipan Barua · Published: 13 December 2026 · Utilities &amp; Automation</p>
+<img class="hero" src="nitrogen-generator-containers.webp" alt="Containerized nitrogen generation plant in stacked containers in front of the steel silos at the Chattogram Steel Silo Project" />
+<p><em>Real project photo: the containerized nitrogen generation plant at the Chattogram Steel Silo Project, with the 114,300 MT steel silos behind it.</em></p>
+
+<p>Stored wheat has two quiet enemies: moisture and insects. Aeration handles the first; for the second, modern silo facilities increasingly use nitrogen. Pump nitrogen into a sealed silo and the oxygen level falls to a point where insects and their eggs cannot survive — pest control without chemical fumigant residue on food grain. At the Chattogram Steel Silo Project, that job belongs to the containerized nitrogen generation plant in the photo above: a complete PSA (pressure swing adsorption) system delivered in stacked containers beside the silos. As Resident Engineer (Electrical), my responsibility is the power, control and instrumentation that make this plant run reliably — and that electrical side is what these notes cover.</p>
+
+<h2>How PSA nitrogen generation works, briefly</h2>
+<p>A PSA generator makes nitrogen from ordinary compressed air. Clean, dry air from the compressor system passes through filtration into twin adsorption towers filled with carbon molecular sieve. Under pressure, the sieve adsorbs oxygen (and other gases) far more readily than nitrogen, so nitrogen-rich gas passes through to the product receiver; when one tower saturates, the cycle switches — the second tower takes over while the first depressurizes and purges. The green twin towers and filter train in the photo below are that cycle made visible: air receiver, pre-filters, adsorption vessels, product buffer and the pipework tying them together, all inside the container.</p>
+<img class="hero" src="nitrogen-psa-towers.webp" alt="Twin green PSA adsorption towers with filter vessels and pipework inside the nitrogen generator container at the Chattogram Steel Silo Project" />
+<p><em>Real project photo: inside the nitrogen container — PSA adsorption towers, filtration and product pipework.</em></p>
+<p>Electrically, the beauty of PSA is that the separation itself is pneumatic — but everything that makes it <em>controlled</em> is electrical: solenoid valves switching the towers on a timed cycle, pressure and flow transmitters watching the process, an oxygen analyzer proving product purity, and a control system deciding when to run, when to alarm and when to stop. A PSA plant with weak electrical commissioning produces gas of unknown purity; a well-commissioned one produces a documented, alarmed, repeatable process.</p>
+
+<h2>The electrical supply: treated like the process it feeds</h2>
+<p>The nitrogen plant is fed from its own distribution arrangement, and the main switch panel in the photo below shows the standard I expect: a lockable 1000A knife-switch incomer with a clear "operating with load is prohibited" warning, colour-coded busbar links with bolted joints torqued and marked, MCCB feeders to the air compressor and auxiliaries, and separate MCB ways for drainage devices and lighting. Containerized packages arrive with their internal wiring largely complete, which tempts people to treat energization as a formality. It is not. Every termination still gets checked, every feeder's protection still gets verified against the actual load, and the earthing of a steel container full of pressure vessels gets proven, not assumed — a container is a large conductive structure, and its earth bond is a safety system, not a detail.</p>
+<img class="hero" src="nitrogen-main-switch-panel.webp" alt="Nitrogen plant main switch panel with red 1000A knife switch, colour-coded busbar links and MCCB feeders at the Chattogram Steel Silo Project" />
+<p><em>Real project photo: the nitrogen plant's main switch panel — lockable incomer, busbar links and feeder MCCBs.</em></p>
+
+<h2>Controls and instruments: where purity is proven</h2>
+<p>Inside the package, the control panel in the photo below carries the working parts of the process: contactors for the compressor and dryer motors, a motor protection relay watching current and phase health, MCBs for control circuits, and terminal rows where every field signal lands. From an electrical commissioning view, three instrument groups matter most. First, the solenoid valve manifold that switches the PSA cycle — each valve proven individually, because one stuck valve quietly ruins purity while the plant looks healthy. Second, the pressure and flow transmitters on the product line — loop-checked from sensor to PLC input so the SCADA screen shows the plant's real state. Third, the oxygen analyzer: the single instrument that turns "we believe the nitrogen is good" into a number, trended and alarmed. Its calibration and its low-purity alarm interlock are commissioning items I never sign off on paperwork alone.</p>
+<img class="hero" src="nitrogen-control-panel.webp" alt="Nitrogen generator control panel interior with Schneider contactors, motor protection relay and MCBs at the Chattogram Steel Silo Project" />
+<p><em>Real project photo: control panel internals — contactors, motor protection and control-circuit MCBs for the nitrogen package.</em></p>
+
+<h2>My nitrogen-plant commissioning checks</h2>
+<div class="note"><p><strong>Key lesson: in a PSA plant, purity is an electrical commissioning result.</strong> The sieve does the chemistry, but valves, instruments and interlocks decide whether the chemistry is controlled — and whether anyone finds out when it is not.</p></div>
+<ul>
+<li><strong>Supply:</strong> feeder protection verified against compressor and package loads, insulation tests on site-laid cables, container earthing continuity proven, phase sequence confirmed before first motor start.</li>
+<li><strong>Motors:</strong> rotation, running current against nameplate, motor protection relay settings recorded, auto restart behaviour after a power dip defined and tested — a nitrogen plant that needs manual revival after every grid blink will be found stopped when it matters.</li>
+<li><strong>Cycle proof:</strong> each solenoid valve operated and observed, tower changeover timed, pressure build and purge behaviour watched over several full cycles, not one.</li>
+<li><strong>Instruments:</strong> pressure, flow and oxygen loops checked end to end to the PLC/SCADA screen; analyzer calibrated; low-purity and low-pressure alarms proven by simulation and by condition where possible.</li>
+<li><strong>Integration:</strong> run/stop and alarm signals exchanged with the plant control system, silo inerting sequence tested with the process team, and a sustained production run at rated flow before handover signatures.</li>
+</ul>
+<p>Nitrogen generation is a good example of where electrical engineering quietly protects food security. Nobody sees the gas, nobody hears the sieve working — but the difference between grain stored safely for a season and grain lost to infestation can be a solenoid valve, an analyzer loop, or an alarm that somebody commissioned properly. That is the part of the plant I sign for, and I sign it the same way I sign a substation: tested, recorded, and proven under load.</p>
+
+<p>If you work on utility packages — compressed air, nitrogen, water treatment — and want to compare commissioning checklists, connect with me on <a href="https://www.linkedin.com/in/shipan-barua">LinkedIn</a> or through the <a href="../">homepage</a>. I write these field notes from real substation, MCC and utilities commissioning work in Chattogram, Bangladesh.</p>
+
+<section style="margin-top:2rem;border-top:1px solid #d7e3ee;padding-top:1rem"><h2>Related articles</h2><ul><li><a href="compressed-air-vsd-compressor-commissioning.html">Compressed Air Commissioning</a> — Powering VSD screw compressors without electrical surprises</li><li><a href="plc-scada-interlock-testing.html">PLC/SCADA Interlock Testing</a> — Test the whole chain, not one machine</li><li><a href="fat-vs-sat-electrical-testing.html">FAT vs SAT</a> — What to actually check in electrical testing before you sign</li><li><a href="jetty-wheat-unloading-system.html">Jetty Wheat Unloading System</a> — Commissioning the ship-to-silo chain</li></ul></section>
+
+<footer>
+<p>Shipan Barua is a Senior Electrical Engineer and Resident Engineer (Electrical) at the Chattogram Steel Silo Project, Bangladesh. <a href="../">Read more about his work</a> · <a href="https://www.linkedin.com/in/shipan-barua">LinkedIn</a> · <a href="../privacy.html">Privacy</a></p>
+</footer>
+</div>
+</body>
+</html>

@@ -214,6 +214,14 @@
   .skill-card p a{font-weight:700}
 
   /* Gallery */
+  .scenic{background:var(--navy); padding:44px 0 48px}
+  .scenic h2{color:#fff; margin:0 0 6px}
+  .scenic p{color:#cfe0ee; margin:0 0 20px; max-width:70ch}
+  .scenic-grid{display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:16px}
+  .scenic-grid figure{margin:0}
+  .scenic-grid img{width:100%; height:100%; object-fit:cover; border-radius:var(--radius); display:block}
+  .scenic-grid figcaption{color:#a9c2d6; font-size:.85rem; margin-top:8px}
+  @media (max-width:900px){ .scenic-grid{grid-template-columns:1fr} .scenic-grid img{aspect-ratio:16/10} }
   .gallery-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
   @media (max-width:900px){ .gallery-grid{grid-template-columns:repeat(2,1fr)} }
   @media (max-width:600px){
@@ -315,6 +323,28 @@
       <img src="gallery/shipan-site-profile.webp" alt="Shipan Barua on site during a jetty inspection at the Chattogram Steel Silo Project" / width="900" height="1200">
       <figcaption>Shipan Barua on site — Chattogram Steel Silo Project.</figcaption>
     </figure>
+  </div>
+</section>
+
+<section class="scenic" aria-labelledby="scenic-h">
+  <div class="wrap">
+    <p class="sec-kicker" style="color:#7fd1d9">From the Jetty</p>
+    <h2 id="scenic-h">Where the River Meets the Plant</h2>
+    <p>The Chattogram Steel Silo Project sits on the Karnaphuli riverfront — a working waterfront of grain ships, port cranes and industrial skyline. These are real photographs from the project jetty, where wheat arrives by ship and the electrical systems I supervise keep it moving.</p>
+    <div class="scenic-grid">
+      <figure>
+        <img src="gallery/jetty-unloader-river.webp" alt="Yellow Vigan grain unloader on the project jetty with the Karnaphuli river and Chattogram port cranes behind" loading="lazy" width="1400" height="1050">
+        <figcaption>The jetty grain unloader, port cranes on the horizon.</figcaption>
+      </figure>
+      <figure>
+        <img src="gallery/river-barge-refinery.webp" alt="Cargo barge on the Karnaphuli river with the refinery and storage tanks of the Chattogram industrial waterfront behind" loading="lazy" width="1400" height="1050">
+        <figcaption>River traffic past the industrial waterfront.</figcaption>
+      </figure>
+      <figure>
+        <img src="gallery/port-cranes-river.webp" alt="Chattogram port gantry cranes and berthed ships across the Karnaphuli river at golden hour" loading="lazy" width="1400" height="1050">
+        <figcaption>Chattogram port at golden hour, from the project jetty.</figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 
@@ -626,6 +656,36 @@
       <div class="skill-grid">
         <article class="skill-card">
           <p class="date-tag"><time datetime="2026-12-13">13 Dec 2026</time></p>
+          <h3><a href="posts/online-psi-remote-inspection.html">Online PSI: Witnessing Factory Tests Over a Video Call</a></h3>
+          <p>Remote pre-shipment inspection done honestly: relay trip tests, power-quality data and nameplate checks witnessed live — and what a camera cannot prove.</p>
+          <p><a href="posts/online-psi-remote-inspection.html">Read the article →</a></p>
+        </article>
+        <article class="skill-card">
+          <p class="date-tag"><time datetime="2026-12-13">13 Dec 2026</time></p>
+          <h3><a href="posts/11kv-connection-energized.html">Energized: The New 11kV Connection Goes Live</a></h3>
+          <p>Energization day at the substation: final checks, AVR units settling, LVDB live and CT/PT metering in service — with real photos from the close.</p>
+          <p><a href="posts/11kv-connection-energized.html">Read the article →</a></p>
+        </article>
+        <article class="skill-card">
+          <p class="date-tag"><time datetime="2026-12-13">13 Dec 2026</time></p>
+          <h3><a href="posts/grain-unloading-ship-to-silo.html">Grain Unloading in Action: From Ship Hold to Silo</a></h3>
+          <p>Vigan unloader working the hold, conveyor gallery to the silos — videos and notes on the drives, interlocks and safety systems behind a ship discharge.</p>
+          <p><a href="posts/grain-unloading-ship-to-silo.html">Read the article →</a></p>
+        </article>
+        <article class="skill-card">
+          <p class="date-tag"><time datetime="2026-12-13">13 Dec 2026</time></p>
+          <h3><a href="posts/new-11kv-line-connection.html">New 11kV Line Connection: From Pole to Substation</a></h3>
+          <p>DP structure, HT cable trench, heat-shrink terminations and pre-energization testing — ongoing 11kV connection works with real site photos.</p>
+          <p><a href="posts/new-11kv-line-connection.html">Read the article →</a></p>
+        </article>
+        <article class="skill-card">
+          <p class="date-tag"><time datetime="2026-12-13">13 Dec 2026</time></p>
+          <h3><a href="posts/world-bank-supervision-visit.html">Hosting a World Bank Mission: What a Supervision Visit Looks Like</a></h3>
+          <p>Progress reviews, site walkthroughs and agreed actions — presenting electrical works to a donor supervision mission at the silo project, with real visit photos.</p>
+          <p><a href="posts/world-bank-supervision-visit.html">Read the article →</a></p>
+        </article>
+        <article class="skill-card">
+          <p class="date-tag"><time datetime="2026-12-13">13 Dec 2026</time></p>
           <h3><a href="posts/storm-water-waste-water-drainage.html">Storm Water and Waste Water: The Drainage That Protects the Plant</a></h3>
           <p>RCC pipe laying on saddle supports, gradient discipline, and the electrical interfaces drainage quietly protects — cable trenches, substation yards and earthing zones.</p>
           <p><a href="posts/storm-water-waste-water-drainage.html">Read the article →</a></p>
@@ -768,6 +828,18 @@
         <p>Real photographs from Shipan's work as Resident Engineer (Electrical) on the World Bank-funded Chattogram Steel Silo Project — substation, switchgear, PFI, jetty and control systems during installation and commissioning.</p>
       </div>
       <div class="gallery-grid">
+        <figure class="g-item">
+          <img src="gallery/jetty-unloader-river.webp" alt="Yellow Vigan grain unloader standing on the project jetty rails beside the Karnaphuli river" loading="lazy" width="1400" height="1050">
+          <figcaption><span class="g-tag">Jetty Systems</span><h3>Unloader on the Jetty</h3><p>The rail-mounted grain unloader waiting for the next ship — Chattogram port cranes across the water.</p></figcaption>
+        </figure>
+        <figure class="g-item">
+          <img src="gallery/port-cranes-river.webp" alt="Chattogram port gantry cranes and ships seen across the Karnaphuli river from the project jetty" loading="lazy" width="1400" height="1050">
+          <figcaption><span class="g-tag">Jetty Systems</span><h3>The Port Across the River</h3><p>Golden hour over the Karnaphuli — the working waterfront our wheat ships arrive through.</p></figcaption>
+        </figure>
+        <figure class="g-item">
+          <img src="gallery/river-barge-refinery.webp" alt="River barge passing the refinery towers and tank farm on the Chattogram waterfront" loading="lazy" width="1400" height="1050">
+          <figcaption><span class="g-tag">Jetty Systems</span><h3>River Traffic</h3><p>A barge on the Karnaphuli with the refinery skyline behind — daily life at the project jetty.</p></figcaption>
+        </figure>
         <figure class="g-item">
           <img src="gallery/switchgear-room.webp" alt="Shipan Barua standing with a colleague in the switchgear room between rows of LV panels at the Chattogram Steel Silo Project" loading="lazy" width="1200" height="1600">
           <figcaption><span class="g-tag">Switchgear Room</span><h3>In the Switchgear Room</h3><p>Shipan between the LV panel rows he supervised through installation and testing — LVDB and MCC lineups for a 4,500 kW facility.</p></figcaption>

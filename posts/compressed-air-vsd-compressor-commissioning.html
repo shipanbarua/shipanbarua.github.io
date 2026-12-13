@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Compressed Air Commissioning: Powering VSD Screw Compressors Without Electrical Surprises — Shipan Barua</title>
+<meta name="description" content="Field notes on the electrical side of compressed-air commissioning: dedicated feeders, MCCB and fuse protection, VSD harmonics, rotation checks and PLC interlocks for Atlas Copco GA VSD+ screw compressors at a 4,500 kW silo plant." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Compressed Air Commissioning: Powering VSD Screw Compressors Without Electrical Surprises" />
+<meta property="og:description" content="Compressed air is the fourth utility — and its electrical supply decides whether it behaves. Commissioning notes from the compressor room of the Chattogram Steel Silo Project." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/compressor-ga110-vsd.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/compressed-air-vsd-compressor-commissioning.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Compressed Air Commissioning: Powering VSD Screw Compressors Without Electrical Surprises","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-13","image":"https://shipanbarua.github.io/posts/compressor-ga110-vsd.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div class="wrap">
+<h1>Compressed Air Commissioning: Powering VSD Screw Compressors Without Electrical Surprises</h1>
+<p class="meta">By Shipan Barua · Published: 13 December 2026 · Utilities &amp; Commissioning</p>
+<img class="hero" src="compressor-ga110-vsd.webp" alt="Atlas Copco GA110 VSD+ screw compressor beside its wall-mounted distribution board and wire-mesh cable tray in the compressor room at the Chattogram Steel Silo Project" />
+<p><em>Real project photo: an Atlas Copco GA110 VSD+ compressor and its dedicated distribution board during installation at the Chattogram Steel Silo Project.</em></p>
+
+<p>Compressed air is often called the fourth utility, after electricity, water and gas — and in a grain silo plant it quietly runs half the process. Pneumatic valves on the weighing and discharge systems, instrument air for field devices, dust-control and cleaning air: when the compressors stop, the plant does not stop dramatically, it stops confusingly, one stuck valve at a time. As Resident Engineer (Electrical) on the Chattogram Steel Silo Project, my part of the compressor room is the electrical supply and its commissioning — and with modern VSD screw compressors, that part deserves more respect than it usually gets. These notes come from installing and energizing the project's Atlas Copco GA110 VSD+ machines.</p>
+
+<h2>Start with the supply: a dedicated board, honest protection</h2>
+<p>Each compressor gets its own feeder from a dedicated distribution board, not a spare way borrowed from a lighting panel. In the photo below you can see the arrangement I supervised: two 250A-frame MCCB feeders with NH fuse protection below, colour-coded single-core cables — red, yellow, blue — landed with proper lugs and heat-shrink identification, and the neutral and earth bars where they belong. Single-core cables in parallel runs demand discipline: equal lengths per phase so current shares evenly, phase identification that survives the next ten years of maintenance, and glanding and tray routing that respect bending radius. The wire-mesh tray in the hero photo carries the runs up and over to the machines — routed on the drawing, proven on the wall.</p>
+<img class="hero" src="compressor-db-feeders.webp" alt="Compressor distribution board interior with two Siemens MCCB feeders, Eaton NH fuse links and colour-coded single-core cables at the Chattogram Steel Silo Project" />
+<p><em>Real project photo: the compressor DB — MCCB feeders, NH fuses and phase-coloured single-core cables, ready for insulation testing before energization.</em></p>
+<p>Protection coordination matters here as much as anywhere in the plant. The MCCB protects the cable; the fuses give fast, current-limiting backup for the drive electronics; and the settings must be checked against the compressor's actual starting and running profile — which, with a VSD, is gentler than a direct-on-line motor but not zero. A compressor that trips its feeder on a hot afternoon because nobody checked the trip curve against the drive's demand is a commissioning failure, not bad luck.</p>
+
+<h2>VSD changes the electrical conversation</h2>
+<div class="note"><p><strong>Key lesson: a VSD compressor is a power-electronics load wearing a motor's clothes.</strong> Treat its supply like a drive installation — harmonics, earthing and cable practice included — not like a simple motor feeder.</p></div>
+<p>The variable-speed drive earns its place: the compressor matches output to demand instead of running load/unload cycles, starting current is controlled, and pressure stays steadier for the process. Electrically, three things follow. First, harmonics: drives draw non-sinusoidal current, and in a plant with PFI capacitor banks that means the detuned reactors in our PFI panels are doing real protective work — one more reason power-factor correction and drive loads must be designed together, not by different people in different months. Second, earthing and screening: drive cables and control wiring need correct segregation and earth continuity, because a noisy earth finds its way into pressure transmitters and PLC analog inputs. Third, voltage quality: the drive will faithfully report every dip and imbalance on its supply, so the LV system behind it — in our case the 11kV substation, transformers and AVR-regulated 415V — has to be as steady as the compressor expects.</p>
+
+<h2>The air side, seen through electrical eyes</h2>
+<p>Downstream of the compressors sit the galvanized air receiver, the refrigerated dryer and the line filters in the photo below. My interest in them is mostly signals: pressure switches and transmitters that tell the PLC the header pressure, dryer and filter alarms that must reach the SCADA screen before wet air reaches a pneumatic valve, and auto start/stop logic that sequences the machines on pressure demand without hunting. A compressor room that runs perfectly but reports nothing to the control system is only half commissioned. Every alarm gets proven by creating the condition — or a faithful simulation — and watching it arrive on the screen with the right tag and the right priority.</p>
+<img class="hero" src="compressor-air-receiver.webp" alt="Galvanized compressed-air receiver tank with refrigerated dryer and line filter in the compressor room at the Chattogram Steel Silo Project" />
+<p><em>Real project photo: air receiver, dryer and filtration — the utility train whose pressure and alarm signals feed the plant PLC/SCADA system.</em></p>
+
+<h2>My compressor commissioning checks</h2>
+<ul>
+<li><strong>Before energization:</strong> insulation resistance of every feeder cable, terminal torque and ferrule checks in the DB, earth continuity to each machine frame, phase identification verified end to end.</li>
+<li><strong>Rotation first:</strong> a screw compressor is rotation-critical — phase sequence is proven before the first start, not discovered by it.</li>
+<li><strong>First start under observation:</strong> voltage balance at the terminals, VSD ramp behaviour, running current against nameplate at working pressure, and any abnormal vibration or noise reported the same hour, not the same week.</li>
+<li><strong>Protection proof:</strong> MCCB and fuse ratings against the drive demand, overload and earth-fault settings recorded, emergency stop function tested from the machine and from the control system.</li>
+<li><strong>Automation proof:</strong> auto start/stop on pressure, duty/standby changeover between machines, dryer and filter alarms on SCADA, and a full-load run while the process draws air — because a compressor tested against a closed valve has not been tested.</li>
+</ul>
+<p>Utilities rarely get the attention that substations and MCC rooms get, but the plant feels them every minute. A compressor installation that is electrically honest — protected properly, earthed properly, and talking to the control system — disappears into the background, which is exactly what a utility should do. The failures I have seen in compressor rooms were almost never compressor failures; they were supply, protection and signal failures that a careful commissioning would have caught in an afternoon.</p>
+
+<p>If you commission compressor or utility packages and want to compare feeder protection and VSD commissioning checklists, connect with me on <a href="https://www.linkedin.com/in/shipan-barua">LinkedIn</a> or through the <a href="../">homepage</a>. I write these field notes from real substation, MCC and utilities commissioning work in Chattogram, Bangladesh.</p>
+
+<section style="margin-top:2rem;border-top:1px solid #d7e3ee;padding-top:1rem"><h2>Related articles</h2><ul><li><a href="power-factor-correction-pfi-panel.html">Power Factor Correction PFI Panel Sizing</a> — Mistakes that cost you every month</li><li><a href="transformer-avr-voltage-regulation.html">Transformer AVR Voltage Regulation</a> — Keeping 415V steady under load</li><li><a href="mcc-panel-testing-checklist.html">MCC Panel Testing Before Energization</a> — A field checklist from real panel rooms</li><li><a href="electrical-load-calculation-demand-factor.html">Electrical Load Calculation</a> — Demand factor honesty for a 4,500 kW plant</li></ul></section>
+
+<footer>
+<p>Shipan Barua is a Senior Electrical Engineer and Resident Engineer (Electrical) at the Chattogram Steel Silo Project, Bangladesh. <a href="../">Read more about his work</a> · <a href="https://www.linkedin.com/in/shipan-barua">LinkedIn</a> · <a href="../privacy.html">Privacy</a></p>
+</footer>
+</div>
+</body>
+</html>

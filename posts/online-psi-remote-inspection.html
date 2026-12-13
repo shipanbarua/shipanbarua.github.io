@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Online PSI: Witnessing Factory Tests Over a Video Call — Shipan Barua</title>
+<meta name="description" content="Remote pre-shipment inspection (PSI) of substation equipment over a video call: witnessing relay trip tests, reviewing power-quality and THD data, verifying transformer nameplates — and knowing what a camera cannot prove." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Online PSI: Witnessing Factory Tests Over a Video Call" />
+<meta property="og:description" content="When the factory is far and the programme is tight, inspection goes online. Field notes on remote PSI with a switchgear manufacturer — what works, what doesn't, and how to keep it honest." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/online-psi-relay-test.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/online-psi-remote-inspection.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  img.mid{display:block;max-width:340px;width:100%;border-radius:12px;margin:12px auto}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Online PSI: Witnessing Factory Tests Over a Video Call","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-13","image":"https://shipanbarua.github.io/posts/online-psi-relay-test.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div class="wrap">
+<h1>Online PSI: Witnessing Factory Tests Over a Video Call</h1>
+<p class="meta">By Shipan Barua · Published: 13 December 2026 · Inspection &amp; Testing</p>
+<img class="mid" src="online-psi-relay-test.webp" alt="Protection relay display during online PSI showing OC1 trip at 257.5A, witnessed over a video call" />
+<p style="text-align:center"><em>Real inspection screenshot (cropped): the relay display at the moment of an overcurrent trip test — OC1 trip, I = 257.5A — witnessed live over the call.</em></p>
+
+<p>Pre-shipment inspection — PSI — is the last chance to catch a factory mistake while it is still the factory's problem. Traditionally it means travel: engineers fly to the manufacturer's works, witness tests at the test bench, and sign the release note with their own eyes on the equipment. But programmes are tight, factories are far, and sometimes the inspection happens the modern way — over a video call, with the manufacturer's engineers at the bench and the project team watching from site. The screenshots in this article are from such an online PSI for substation equipment on the Chattogram Steel Silo Project, conducted with the switchgear manufacturer's team. Remote inspection can work well, but only if everyone is honest about what a camera can and cannot prove.</p>
+
+<h2>What we witnessed</h2>
+<p>The session followed the approved inspection and test plan, item by item. The relay photograph above shows the protection relay's display frozen at a trip event — an overcurrent (OC1) trip at 257.5A, with the event time recorded on the relay's own clock. Witnessing a trip test remotely means watching the injected current rise, the relay respond at its set threshold, and the event record agree with the test sheet — all through a camera pointed at a small blue screen. It works, provided the camera work is disciplined: steady shots, readings read aloud, and the test engineer announcing each step before performing it.</p>
+<img class="mid" src="online-psi-power-quality.webp" alt="Power quality monitoring screen shared during online PSI showing voltage, current and THD values" />
+<p style="text-align:center"><em>Real inspection screenshot (cropped): power-quality monitoring data reviewed on screen — RMS values, THD and crest factors per phase.</em></p>
+<p>Power-quality data was reviewed the same way: the monitoring screen shared over the call, showing per-phase RMS voltages and currents, total harmonic distortion, crest factors and deviation figures. Data screens are actually where remote inspection shines — numbers on a shared screen are as legible from another city as from across the bench, and screenshots create an instant record. Transformer nameplate verification was the third element: the camera held on the rating plate while serial number, standard, ratings and manufacturing details were read against the approved datasheet, line by line.</p>
+<img class="mid" src="online-psi-nameplate.webp" alt="Distribution transformer nameplate being verified against the datasheet during online PSI" />
+<p style="text-align:center"><em>Real inspection screenshot (cropped): nameplate verification — the least glamorous and most important minute of any PSI.</em></p>
+
+<h2>Making remote inspection honest</h2>
+<div class="note"><p><strong>Key lesson: a remote PSI is only as good as its discipline.</strong> The camera must be directed by the inspector, not the inspected — ask for the angle, the repeat, and the close-up, every time.</p></div>
+<ul>
+<li><strong>Direct the camera:</strong> the witness asks for specific views — the relay display during injection, the nameplate, the wiring behind the door — rather than accepting a guided tour.</li>
+<li><strong>Readings aloud:</strong> every value announced and repeated back, so the audio record and the test sheet cannot drift apart.</li>
+<li><strong>Unscripted checks:</strong> ask for one or two tests to be repeated at a different value than the sheet proposes; a system that only works at rehearsed points is telling you something.</li>
+<li><strong>Identity proof:</strong> serial numbers photographed and matched to the equipment in frame, so the tested unit is provably the shipped unit.</li>
+<li><strong>Record everything:</strong> screenshots at each test point, the signed test sheets scanned the same day, and any deviation logged as a punch item with the same rigour as a physical inspection.</li>
+</ul>
+<p>And the limits must be stated plainly. A camera cannot feel a loose terminal, smell overheated insulation, hear a bearing, or judge paint thickness and mechanical finish the way a hand and eye on site can. Dimensional checks, torque verification, internal inspection of compartments the camera cannot reach — these remain physical-inspection territory, and a responsible PSI plan reserves them for either a site visit or a trusted third-party inspector at the factory. The honest structure is: remote witnessing for functional and electrical tests that present themselves on screens and displays, physical presence for everything that needs touch, and no shipment released on the strength of a video call alone where the equipment's risk demands more.</p>
+<p>Used that way, online PSI is a genuinely useful tool: it saves weeks of travel logistics, lets more specialists join the witness team than could ever fly, and creates a photographic record as it goes. The relay trip at 257.5A in the first screenshot was witnessed by a full team across two locations, recorded, and filed — exactly as it would have been at the bench. Inspection is not about being in the room; it is about refusing to sign for anything you have not actually seen proven. A camera, directed firmly, can prove a great deal — as long as you remember what it cannot.</p>
+
+<p>If you conduct remote inspections and want to compare witness protocols, connect with me on <a href="https://www.linkedin.com/in/shipan-barua">LinkedIn</a> or through the <a href="../">homepage</a>. I write these field notes from real substation inspection and commissioning work in Chattogram, Bangladesh.</p>
+
+<section style="margin-top:2rem;border-top:1px solid #d7e3ee;padding-top:1rem"><h2>Related articles</h2><ul><li><a href="fat-vs-sat-electrical-testing.html">FAT vs SAT</a> — What to actually check before you sign</li><li><a href="11kv-substation-commissioning.html">11kV Substation Commissioning Checklist</a> — Before first energization</li><li><a href="bsti-calibration-verification-silo.html">Calibration Day: BSTI Verification</a> — Proving the weighing system</li><li><a href="mcc-panel-testing-checklist.html">MCC Panel Testing Before Energization</a> — A field checklist from real panel rooms</li></ul></section>
+
+<footer>
+<p>Shipan Barua is a Senior Electrical Engineer and Resident Engineer (Electrical) at the Chattogram Steel Silo Project, Bangladesh. <a href="../">Read more about his work</a> · <a href="https://www.linkedin.com/in/shipan-barua">LinkedIn</a> · <a href="../privacy.html">Privacy</a></p>
+</footer>
+</div>
+</body>
+</html>

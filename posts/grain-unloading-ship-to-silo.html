@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Grain Unloading in Action: From Ship Hold to Silo — Shipan Barua</title>
+<meta name="description" content="The jetty grain unloading system at work: Vigan unloader nozzle in the ship's hold, conveyor gallery to the silos, and the electrical drives, interlocks and safety systems behind a ship-to-silo wheat transfer." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Grain Unloading in Action: From Ship Hold to Silo" />
+<meta property="og:description" content="A ship full of wheat meets a machine built to empty it. Videos and field notes from the jetty unloading system of the Chattogram Steel Silo Project." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/grain-unloading-hold.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/grain-unloading-ship-to-silo.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  video.hero{width:100%;border-radius:12px;margin:12px 0;background:#000}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Grain Unloading in Action: From Ship Hold to Silo","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-13","image":"https://shipanbarua.github.io/posts/grain-unloading-hold.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div class="wrap">
+<h1>Grain Unloading in Action: From Ship Hold to Silo</h1>
+<p class="meta">By Shipan Barua · Published: 13 December 2026 · Jetty Operations</p>
+<img class="hero" src="grain-unloading-hold.webp" alt="Vigan unloader nozzle discharging wheat from a ship's hold at the Chattogram Steel Silo Project jetty" />
+<p><em>Real project photo: the unloader nozzle at work in a wheat-filled hold, river and port behind.</em></p>
+
+<p>This is the moment the whole project exists for: a ship berthed at the jetty, its holds full of wheat, and the yellow Vigan unloader reaching down into the grain. The Chattogram Steel Silo Project stores 114,300 tonnes of wheat for national food security, and every tonne of it arrives through this chain — ship hold, jetty unloader, conveyor gallery, receiving system, silo. As Resident Engineer (Electrical), my responsibility is the electrical life of that chain: the drives that move the machine, the motors that run the conveyors, the interlocks that keep the sequence safe, and the control system that lets one operator run a ship discharge from a cabin. These videos and notes are from unloading operations at our jetty.</p>
+
+<h2>Watch the unloader work</h2>
+<video class="hero" controls preload="metadata" poster="grain-unloading-hold.webp">
+<source src="grain-unloading-jetty.mp4" type="video/mp4" />
+</video>
+<p><em>Real site video: the unloader nozzle working the hold, then the camera rises to the machine — boom, operator cabin and conveyor structure against the sky.</em></p>
+<p>The unloader is a rail-mounted machine that travels along the jetty to position over each hold. Its vertical pipe and nozzle descend into the grain; a chain-conveyor system inside lifts the wheat up through the boom and discharges it onto the jetty conveyor. The operator in the cabin controls boom luffing, slewing, travelling and the digging motion, working the nozzle across the hold so the grain flows evenly and the ship stays trimmed. Electrically, this is a small power station on rails: multiple drives for the chain conveyor, boom motions and travel, fed through a cable-reeling system that pays out and retrieves the supply cable as the machine moves along the jetty — a detail that must work flawlessly, because a snagged or damaged trailing cable stops a ship discharge and endangers people.</p>
+<img class="hero" src="grain-unloader-machine.webp" alt="The yellow Vigan grain unloader machine with boom, operator cabin and lattice structure at the Chattogram Steel Silo Project jetty" />
+<p><em>Real project photo: the unloader machine — boom, cabin and structure that carry the grain chain.</em></p>
+
+<h2>The conveyor chain to the silos</h2>
+<video class="hero" controls preload="metadata">
+<source src="grain-conveyor-gallery.mp4" type="video/mp4" />
+</video>
+<p><em>Real site video: the enclosed conveyor gallery carrying grain from jetty toward the silo receiving system.</em></p>
+<p>From the unloader, wheat travels on enclosed belt conveyors through the gallery to the receiving and cleaning system and up into the silos. Enclosed galleries keep the grain dry in monsoon rain and keep dust contained — both food-safety and housekeeping requirements. Each conveyor drive is a supervised electrical load: motor protection, belt misalignment and speed switches, pull-cord emergency stops along the gallery walkway, and blocked-chute detection at transfer points. The sequence is interlocked in the PLC so conveyors start downstream-first and stop upstream-first, and a trip anywhere stops the chain in an order that never buries a transfer point in grain. When a ship is discharging, this chain runs for days; its electrical reliability is measured in demurrage avoided.</p>
+
+<h2>The electrical systems behind the discharge</h2>
+<div class="note"><p><strong>Key lesson: a ship discharge is an electrical endurance test.</strong> Drives, trailing cables and interlocks that survive commissioning must then survive days of continuous operation in dust, heat and river air.</p></div>
+<ul>
+<li><strong>Machine drives:</strong> chain conveyor, boom luff/slew and travel drives with their protection and limit switches; slew and luff limits proven before the first ship, not during it.</li>
+<li><strong>Trailing cable system:</strong> cable reel operation checked over the full travel range, cable condition inspected, earth continuity through the reeling system verified.</li>
+<li><strong>Safety chain:</strong> emergency stops at cabin, gallery and local panels; anti-collision and travel limits; wind-speed alarm behaviour agreed with operations, because a tall machine on a river jetty answers to the weather.</li>
+<li><strong>Control integration:</strong> unloader and conveyor status, alarms and running hours visible on SCADA; ship-discharge sequences and interlocks tested end to end, including what happens on a power dip mid-discharge.</li>
+<li><strong>Lighting and auxiliaries:</strong> jetty and gallery lighting for night discharge, local control boxes at each drive for maintenance isolation, and communication between cabin, jetty and control room proven before the ship arrives.</li>
+</ul>
+<p>A silo full of wheat is national insurance, but it is filled one ship at a time by a chain of machines that must all work together, continuously, in a harsh riverside environment. The electrical engineering inside that chain is mostly invisible in these videos — yet every second of smooth discharge is drives turning, interlocks holding and a control system keeping the sequence honest. That is the quiet work behind the grain flowing up out of the hold.</p>
+
+<p>If you work on bulk-handling or jetty systems and want to compare drive, interlock and trailing-cable practice, connect with me on <a href="https://www.linkedin.com/in/shipan-barua">LinkedIn</a> or through the <a href="../">homepage</a>. I write these field notes from real jetty and silo electrical work in Chattogram, Bangladesh.</p>
+
+<section style="margin-top:2rem;border-top:1px solid #d7e3ee;padding-top:1rem"><h2>Related articles</h2><ul><li><a href="jetty-wheat-unloading-system.html">Jetty Wheat Unloading System</a> — Commissioning the ship-to-silo chain</li><li><a href="mesh-wire-cable-tray-disconnect-switches.html">Mesh Wire Cable Tray and Disconnect Switches</a> — Conveyor drive points in the bagging house</li><li><a href="bsti-calibration-verification-silo.html">Calibration Day: BSTI Verification</a> — Proving the weighing system</li><li><a href="plc-scada-interlock-testing.html">PLC/SCADA Interlock Testing</a> — Proving the sequence before the process does</li></ul></section>
+
+<footer>
+<p>Shipan Barua is a Senior Electrical Engineer and Resident Engineer (Electrical) at the Chattogram Steel Silo Project, Bangladesh. <a href="../">Read more about his work</a> · <a href="https://www.linkedin.com/in/shipan-barua">LinkedIn</a> · <a href="../privacy.html">Privacy</a></p>
+</footer>
+</div>
+</body>
+</html>

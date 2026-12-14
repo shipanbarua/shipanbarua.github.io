@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Cable Sizing in Hot and Dusty Industrial Plants: Derating Lessons From Site — Shipan Barua</title>
+<meta name="description" content="Cable sizing in hot, dusty industrial plants fails when catalogue ratings are used without derating. Ambient temperature, grouping, tray fill, voltage drop and termination quality — field lessons from a Chattogram silo project." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Cable Sizing in Hot and Dusty Industrial Plants: Derating Lessons From Site" />
+<meta property="og:description" content="The cable table assumes a clean 30°C world. Real plants run hotter, dustier and more crowded — here is how I size cables for the plant I actually have." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/cable-sizing-hot-dusty-industrial-plants.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/cable-sizing-hot-dusty-industrial-plants.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  .caption{color:#5a6b7a;font-size:.9rem;margin-top:-6px}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Cable Sizing in Hot and Dusty Industrial Plants: Derating Lessons From Site","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-14","image":"https://shipanbarua.github.io/posts/cable-sizing-hot-dusty-industrial-plants.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div style="max-width:760px;margin:0 auto;padding:8px 20px 0;text-align:right"><span style="font-size:.8rem;color:#5a6b7a">Read in your language: </span><div id="google_translate_element" style="display:inline-block;vertical-align:middle"></div></div>
+<div class="wrap">
+<h1>Cable Sizing in Hot and Dusty Industrial Plants: Derating Lessons From Site</h1>
+<p class="meta">By Shipan Barua · Published: 14 December 2026 · Cable Systems &amp; Installation</p>
+<img class="hero" src="cable-sizing-hot-dusty-industrial-plants.webp" alt="Team pulling a large power cable into an LV switchgear panel under supervision at the Chattogram Steel Silo Project" />
+<p class="caption">Pulling a main cable into the LV panel — sizing decisions made months earlier are tested at this moment.</p>
+
+<p>Cable sizing tables are written for a tidy world: a standard ambient temperature, a single cable in free air, clean insulation and a short, straight run. The plants I work in are not tidy. At the Chattogram Steel Silo Project — a 114,300 MT wheat facility with a 4,500 kW electrical load, conveyor galleries, a bagging house and a river jetty — cables run through hot roof spaces, dusty galleries and crowded trays, then rise into MCC panels feeding hundreds of motors. A cable chosen straight from the catalogue column can be technically “correct” and still run hot for twenty years.</p>
+<p>Here is how I approach cable sizing for real industrial conditions.</p>
+
+<h2>1. Start with the real ambient temperature, not the catalogue one</h2>
+<p>Current-carrying capacity falls as ambient temperature rises. A tray under a steel roof in Chattogram summer does not live at 30°C; neither does a cable gallery above operating conveyors. I size for the hottest point on the route, not the average. If one ten-metre section passes through a hot zone, that section decides the cable size for the whole run — heat does not average out along the copper.</p>
+
+<h2>2. Grouping and tray fill quietly eat your margin</h2>
+<p>Cables laid side by side heat each other. A tray that starts with six cables in the design often ends with ten after late additions, and every added cable derates its neighbours. With 235 Local Control Boxes, nine Remote I/O panels and long conveyor routes, our tray runs are naturally busy. My practice: apply grouping derating for the final expected fill, keep power and control cables separated, and leave tray space for the cable nobody has requested yet — because someone always does.</p>
+
+<h2>3. Dust is insulation you did not ask for</h2>
+<p>In grain handling, fine dust settles on everything, including cable trays and panel tops. A dust layer slows heat escape and, in damp conditions, holds moisture against terminations. It does not change the cable table, but it changes the cable's life. Neat tray covers where the design allows, sensible routing away from dust sources, and cleaning access in the maintenance plan are part of cable sizing in my book — a cable that cannot shed heat or be inspected is undersized in practice.</p>
+
+<h2>4. Voltage drop decides long runs, not ampacity</h2>
+<p>On long conveyor and jetty routes, voltage drop — not current rating — often sets the size. A motor at the far end of a gallery must start reliably, and starting current through a long cable pulls voltage down exactly when torque is needed. I check running drop and starting drop separately, and I am honest about route length: risers, bends and termination tails all count. Upsizing one step for voltage drop is cheaper than a conveyor that trips on every start.</p>
+
+<h2>5. Terminations are where sized cables succeed or fail</h2>
+<p>A correctly sized cable still fails at a poor termination. Correct lug size, proper crimping, clean contact surfaces, correct torque, phase identification and bend radius at the panel entry — these decide whether the cable's rating survives contact with reality. During our panel cable pulling, supervision focused on exactly this: gland plates drilled cleanly, bend radius respected, cores dressed so the next engineer can trace them. I would rather spend an hour on termination discipline than discover a hot lug with a thermal camera two years later.</p>
+
+<div class="note"><p><strong>Key lesson: size the cable for the plant you have — its hottest tray, its fullest route, its dustiest gallery and its longest start — not for the catalogue's clean test bench. Derating is not pessimism; it is the difference between a cable that lasts and one that merely passes inspection.</strong></p></div>
+
+<p>Cable sizing sits between design and maintenance: every derating factor I apply today is a fault somebody does not have to find at midnight later. That is the standard I try to hold on every route I approve.</p>
+<p>How do you handle derating in hot, dusty plants — full correction factors on every run, or a standard margin your team trusts? I would value your approach; connect with me on LinkedIn and share it.</p>
+
+<footer>
+<p><a href="../">← Back to portfolio</a> · <a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">Connect on LinkedIn</a> · <a href="../privacy.html">Privacy Policy</a></p>
+<p>Shipan Barua is a Resident Engineer (Electrical) with 11+ years of experience in 11kV substations, MCC/LVDB panels, PLC/SCADA integration, and testing &amp; commissioning, currently at the World Bank-funded Chattogram Steel Silo Project in Bangladesh.</p>
+</footer>
+</div>
+<section style="margin-top:2rem;border-top:1px solid #d7e3ee;padding-top:1rem"><h2>Related articles</h2><ul><li><a href="electrical-load-calculation-demand-factor.html">Electrical Load Calculation &amp; Demand Factor</a> — Honest numbers behind a 4,500 kW plant</li><li><a href="busbar-trunking-installation.html">Busbar Trunking Installation</a> — Getting joints, supports and clearances right</li><li><a href="mcc-panel-testing-checklist.html">MCC Panel Testing Before Energization</a> — A field checklist from real panel rooms</li><li><a href="electrical-boq-estimation-mistakes.html">Electrical BOQ Estimation Mistakes</a> — The small items that become variation claims</li></ul></section><script>
+function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,bn,ar,de,fr,hi,ur,es,pt,zh-CN,ja,ko,ru,tr,id,ms,th,vi,fa,it,nl',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'google_translate_element');}
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<style>body{top:0!important}.goog-te-banner-frame{display:none!important}#google_translate_element{display:inline-block!important;line-height:0!important}.goog-te-gadget{font-family:inherit!important;font-size:0!important;line-height:0!important}.goog-te-gadget img{display:none!important}.goog-te-gadget .goog-te-combo{margin:0!important;padding:1px 6px!important;height:26px!important;width:168px!important;border-radius:6px!important;border:1px solid #c9d6e2!important;font-size:12.5px!important;background:#fff!important;color:#1c2733!important;vertical-align:middle!important}</style>
+</body>
+</html>

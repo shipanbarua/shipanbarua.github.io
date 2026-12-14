@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Electrical Testing and Commissioning Checklist: Lessons from MRT Line-6 CP-05 — Shipan Barua</title>
+<meta name="description" content="An electrical testing and commissioning checklist from MRT Line-6 CP-05 station work in Dhaka: layered dead tests, protection checks and staged energization that prevent costly faults." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Electrical Testing and Commissioning Checklist: Lessons from MRT Line-6 CP-05" />
+<meta property="og:description" content="On a metro project, one wrong phase sequence can hold up a whole station. Field notes on testing in layers, from three elevated MRT stations to a 4,500 kW silo plant." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/mrt-line6-testing-commissioning-checklist.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/mrt-line6-testing-commissioning-checklist.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Electrical Testing and Commissioning Checklist: Lessons from MRT Line-6 CP-05","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-14","image":"https://shipanbarua.github.io/posts/mrt-line6-testing-commissioning-checklist.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div style="max-width:760px;margin:0 auto;padding:8px 20px 0;text-align:right"><span style="font-size:.8rem;color:#5a6b7a">Read in your language: </span><div id="google_translate_element" style="display:inline-block;vertical-align:middle"></div></div>
+<div class="wrap">
+<h1>Electrical Testing and Commissioning Checklist: Lessons from MRT Line-6 CP-05</h1>
+<p class="meta">By Shipan Barua · Published: 14 December 2026 · Testing &amp; Commissioning</p>
+<img class="hero" src="mrt-line6-testing-commissioning-checklist.webp" alt="Shipan Barua checking an outdoor electrical panel before energization at the Chattogram Steel Silo Project, with a conveyor gallery behind" />
+<p><em>Real project photo: a pre-energization check on an outdoor panel at the Chattogram Steel Silo Project. The checklist habit behind it was built years earlier, on metro station work in Dhaka.</em></p>
+
+<p>An electrical testing and commissioning checklist sounds like paperwork until the day it saves a programme. I learned that on MRT Line-6 CP-05 in Dhaka, where Cross World Power Ltd. carried out the MEP subcontract works for three elevated stations — Bijoy Sarani, Farmgate and Karwan Bazar — under the Tekken-AML-Abenikko JV. Station electrical work is unforgiving: systems interface with each other, shutdown windows are short, and a fault found late does not just cost repair time. It costs the window itself. This article is the checklist discipline I built there, and still use today as Resident Engineer (Electrical) on the World Bank-funded Chattogram Steel Silo Project.</p>
+
+<h2>Why metro station commissioning is different</h2>
+<p>A metro station is not one electrical system. It is many systems sharing one building: power distribution, lighting, pumps, ventilation interfaces, fire alarm interfaces, and control signals passing between packages installed by different teams. Each package can pass its own tests and the station can still fail as a whole, because the fault lives at the boundary — a signal landed on the wrong terminal, a phase sequence that disagrees between two boards, a protection setting copied from a similar feeder that was not actually similar.</p>
+<p>That is why, on CP-05, testing and commissioning was never treated as the last step. It started with the first cable. The moment installation began, test records began with it. By energization day, most of the truth about the installation was already on paper.</p>
+
+<h2>The checklist, in layers</h2>
+<p>My commissioning sequence has stayed the same since those station days. It works in layers, and no layer is skipped because the previous one looked fine.</p>
+<p><strong>Layer 1 — Installation verification.</strong> Panels level, anchored and earthed. Glanding and bending radius correct, power and control cables segregated, ferrules matching the approved diagram, terminal tightness checked with a tool — not with optimism.</p>
+<p><strong>Layer 2 — Dead tests.</strong> Insulation resistance on every field cable, continuity and loop checks point to point, earth continuity proven. Boring, repetitive — and absolutely where the faults are.</p>
+<p><strong>Layer 3 — Protection and settings.</strong> Relay settings against the approved schedule and the actual CT ratios installed, overloads against the real motor nameplate, trip circuits proven by injection or simulation. A relay that has never tripped anything is a decoration.</p>
+<p><strong>Layer 4 — Staged energization.</strong> Control power first, then feeder by feeder. Phase sequence verified, rotation checked on every motor. One wrong sequence can hold up everything connected to it.</p>
+<p><strong>Layer 5 — Functional and interface tests.</strong> Start/stop from every control station, every interlock proven under real conditions where possible, interface signals checked at both ends with both teams watching.</p>
+
+<h2>Small faults, big cost</h2>
+<div class="note"><p><strong>Key lesson: most commissioning faults are small — a swapped control pair, a loose terminal, a copied setting. Found on the test sheet they cost minutes. Found after energization, they cost the shutdown window you may not get back.</strong></p></div>
+<p>The faults I remember from station work were almost never dramatic equipment failures. They were small things: two control cores landed in reverse, a ferrule that disagreed with the diagram, a relay setting carried over from a feeder with a different CT ratio. None of them would survive ten minutes of honest testing. All of them would survive a visual inspection, because a panel with a swapped pair looks exactly like a correct panel.</p>
+<p>That is the real argument for a written checklist. Memory is a poor test instrument. Under schedule pressure, everyone — including me — starts remembering the checks they meant to do. A signed test record per feeder and per loop does not have that problem. It also protects the team: when a fault appears months later, the record shows what was proven, when, and by whom.</p>
+
+<h2>What I carried from the metro to the silo</h2>
+<p>The Chattogram Steel Silo Project is a different world — a 114,300 MT wheat storage facility with a 4,500 kW connected load, an 11kV substation, MCC and LVDB panels, PFI banks, 235 local control boxes, 9 remote I/O panels and PLC/SCADA systems running from the jetty ship unloader to the silo top. But the commissioning problem is identical: many packages, many interfaces, and faults that hide at boundaries.</p>
+<p>So the same layers apply. Insulation and loop tests before energization. Protection settings verified against approved schedules. Energization staged feeder by feeder, rotation proven motor by motor. Then integrated runs — the full ship-to-silo chain tested together, because a jetty unloader that passes alone can still trip against the silo filling system. The photo at the top of this article is that habit in practice: one outdoor panel, checked properly, before it ever sees load.</p>
+
+<h2>My testing and commissioning checklist, in one view</h2>
+<ul>
+<li><strong>Before energization:</strong> installation verification, insulation resistance, continuity and loop checks, earth continuity, ferrule and terminal discipline.</li>
+<li><strong>Protection:</strong> settings vs approved schedule and actual CT ratios, overload vs motor nameplate, trip circuits proven.</li>
+<li><strong>Energization:</strong> control power first, feeder by feeder, phase sequence and motor rotation verified.</li>
+<li><strong>Functional:</strong> local and remote control proven, every interlock tested, interface signals checked at both ends.</li>
+<li><strong>Records:</strong> signed test sheet per feeder and per loop, punch items categorized, closure by re-test evidence — never by verbal assurance.</li>
+</ul>
+<p>Testing is not a ceremony at the end of a project. It is the project, done in the order that finds faults while they are still cheap. MRT Line-6 taught me that under real schedule pressure, and every project since has confirmed it.</p>
+
+<p>What is the one commissioning check you refuse to skip, even when the programme is pushing hard? I would be glad to compare checklists — connect with me on <a href="https://www.linkedin.com/in/shipan-barua">LinkedIn</a> or through the <a href="../">homepage</a>. I write these field notes from real substation, MCC and PLC/SCADA commissioning work in Chattogram, Bangladesh.</p>
+
+<section style="margin-top:2rem;border-top:1px solid #d7e3ee;padding-top:1rem"><h2>Related articles</h2><ul><li><a href="mcc-panel-testing-checklist.html">MCC Panel Testing Before Energization</a> — A field checklist from real panel rooms</li><li><a href="fat-vs-sat-electrical-testing.html">FAT vs SAT: What to Actually Check</a> — Factory and site acceptance testing</li><li><a href="plc-scada-interlock-testing.html">PLC/SCADA Interlock Testing</a> — Test the whole chain, not one machine</li><li><a href="11kv-substation-commissioning.html">11kV Substation Commissioning Checklist</a> — Before first energization</li></ul></section>
+
+<footer>
+<p>Shipan Barua is a Senior Electrical Engineer and Resident Engineer (Electrical) at the Chattogram Steel Silo Project, Bangladesh. <a href="../">Read more about his work</a> · <a href="https://www.linkedin.com/in/shipan-barua">LinkedIn</a> · <a href="../privacy.html">Privacy</a></p>
+</footer>
+</div>
+<script>
+function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,bn,ar,de,fr,hi,ur,es,pt,zh-CN,ja,ko,ru,tr,id,ms,th,vi,fa,it,nl',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'google_translate_element');}
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<style>body{top:0!important}.goog-te-banner-frame{display:none!important}#google_translate_element{display:inline-block!important;line-height:0!important}.goog-te-gadget{font-family:inherit!important;font-size:0!important;line-height:0!important}.goog-te-gadget img{display:none!important}.goog-te-gadget .goog-te-combo{margin:0!important;padding:1px 6px!important;height:26px!important;width:168px!important;border-radius:6px!important;border:1px solid #c9d6e2!important;font-size:12.5px!important;background:#fff!important;color:#1c2733!important;vertical-align:middle!important}</style>
+</body>
+</html>

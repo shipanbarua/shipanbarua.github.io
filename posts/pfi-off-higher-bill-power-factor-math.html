@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>PFI Off = Higher Bill: The 21% Current Math Behind Power Factor — Shipan Barua</title>
+<meta name="description" content="PFI off means the same kilowatts draw about 21% more current. The verified math: 1,000 kW at PF 0.75 vs 0.95, 1,333 vs 1,053 kVA, cable loss down about 38%, roughly 553 kVAr needed — with a real 4,500 kW plant example." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="PFI Off = Higher Bill: The 21% Current Math Behind Power Factor" />
+<meta property="og:description" content="Low power factor does not change your kilowatts — it changes the current your cables, transformers and meter must carry. Here is the 21% current math, checked step by step." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/pfi-off-higher-bill-power-factor-math.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/pfi-off-higher-bill-power-factor-math.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  .caption{color:#5a6b7a;font-size:.9rem;margin-top:-6px}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  .video{position:relative;padding-bottom:56.25%;height:0;margin:16px 0}
+  .video iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0;border-radius:12px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"PFI Off = Higher Bill: The 21% Current Math Behind Power Factor","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-15","image":"https://shipanbarua.github.io/posts/pfi-off-higher-bill-power-factor-math.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div style="max-width:760px;margin:0 auto;padding:8px 20px 0;text-align:right"><span style="font-size:.8rem;color:#5a6b7a">Read in your language: </span><div id="google_translate_element" style="display:inline-block;vertical-align:middle"></div></div>
+<div class="wrap">
+<h1>PFI Off = Higher Bill: The 21% Current Math Behind Power Factor</h1>
+<p class="meta">By Shipan Barua · Published: 15 December 2026 · Power Factor &amp; PFI Panels</p>
+<img class="hero" src="pfi-off-higher-bill-power-factor-math.webp" alt="Real PFI panel capacitor cans and detuned reactor at the Chattogram Steel Silo Project" />
+<p class="caption">Real site photo: capacitor cans and detuned reactor inside a PFI panel at the Chattogram Steel Silo Project. These cans are what keep the current — and the bill — down.</p>
+
+<p>When a PFI panel trips or is switched off, the plant keeps running. Motors still turn, conveyors still carry grain, lights still burn. Nothing looks different — except the current. The same useful work suddenly needs about a fifth more current to deliver, and that extra current heats cables, loads transformers and shows up in the demand your meter records. Here is the math, checked the same way I check it on site.</p>
+
+<h2>1. The power triangle in one minute</h2>
+<p>Every AC load draws two kinds of power. Real power (kW) does the work. Reactive power (kVAr) does no work, but motors need it to build their magnetic fields. Together they form apparent power (kVA): the hypotenuse of the power triangle, with kW one side and kVAr the other. Power factor is kW divided by kVA. At PF 0.75, only three quarters of the apparent power you pull is doing useful work; the rest is reactive current travelling back and forth through your cables and transformer.</p>
+
+<h2>2. The verified calculation: 1,000 kW, PF 0.75 to 0.95</h2>
+<p>Take a plant doing 1,000 kW of real work. At PF 0.75, the supply must deliver 1,000 ÷ 0.75 = 1,333 kVA. Correct the power factor to 0.95 with a capacitor bank and the same 1,000 kW needs only 1,000 ÷ 0.95 = 1,053 kVA. Current follows kVA, so the current falls by about 21% — for exactly the same production. Cable and transformer losses grow with the square of current (I²R), so a 21% current cut means roughly 38% less I²R loss in every cable and winding between the supply and the load. The capacitor bank required is Qc = P × (tanφ₁ − tanφ₂) = 1,000 × (0.882 − 0.329) ≈ 553 kVAr. That formula is the one to remember for interviews and for sizing: real power times the difference of the two tangents.</p>
+
+<h2>3. Why low PF costs money three ways</h2>
+<p>First, capacity: a transformer carrying 1,333 kVA for 1,000 kW of work has less room left for real load. Second, losses: the extra 21% current heats every conductor it passes through — energy you paid for but never used — and voltage drop grows with it, so distant motors draw still more current. Third, billing: many industrial tariffs record maximum demand in kVA or apply a power-factor condition. I am not quoting a specific penalty rate here — tariffs differ by utility and consumer category, so check your own utility tariff and your last bill's demand and PF figures. The physics is the same everywhere: low PF means more current for the same work.</p>
+
+<h2>4. How a step-switched PFI panel fixes it</h2>
+<p>A PFI (Power Factor Improvement) panel does not connect one fixed capacitor. A controller watches the power factor continuously and switches capacitor steps in and out through contactors as the load changes. The idea is simple: supply the reactive power locally, at the panel, instead of pulling it from the grid through the transformer and cables. At the Chattogram Steel Silo Project, a 4,500 kW plant, we run 3×1,000 kVAr of PFI capacity — more steps as jetty unloading and conveying loads rise, fewer as the plant idles. For step sizes, controller settings and common sizing mistakes, see my companion article, <a href="power-factor-correction-pfi-panel.html">Power Factor Correction PFI Panel Sizing</a>.</p>
+
+<h2>5. Two cautions from site experience</h2>
+<p>First, more is not always better. Over-correcting into leading power factor can raise bus voltage at light load, and some utilities treat leading PF as unfavourably as lagging. Set the controller's target band and step sizes so the plant stays near, but not past, unity. Second, harmonics. Plants full of VSDs and soft starters distort the current waveform; a plain capacitor can resonate with the supply inductance at a harmonic frequency and overheat. That is why our panels use detuned reactors in series with the capacitors — the reactor shifts the resonance away from the harmful harmonics and protects the cans. In a VSD-heavy plant, the reactor is not an optional extra.</p>
+
+<div class="video"><iframe src="https://www.youtube.com/embed/IlrQOg1FTl8" title="PFI Panel Bangla | Power Factor কম থাকলে Bill কেন বাড়ে? | Capacitor Bank কীভাবে কাজ করে" allowfullscreen loading="lazy"></iframe></div>
+<p class="caption">Watch the Bangla video on Power Pathshala: <a href="https://youtu.be/IlrQOg1FTl8">PFI Panel Bangla — why the bill rises when power factor falls</a>, with the same calculation worked through on screen.</p>
+
+<div class="note"><p><strong>Key lesson: PFI off does not change your kilowatts — it changes the current. On a 1,000 kW load, correcting PF from 0.75 to 0.95 cuts current by about 21% and I²R loss by about 38%, with roughly 553 kVAr of capacitors. Supply reactive power locally, in steps, with detuned reactors where harmonics live — and check your own tariff before quoting savings.</strong></p></div>
+
+<p>Power factor is one of the few places where a small panel quietly pays for itself every month. The math takes five minutes; ignoring it costs current, capacity and heat every hour the plant runs.</p>
+<p>What power factor does your plant usually run at — and is your PFI controller's target set from the tariff, or from habit? Connect with me on LinkedIn and share your figure. For the wider substation picture around these panels, see <a href="inside-11kv-substation-rmu-transformers-mcc-pfi-scada.html">Inside an 11kV Substation: RMU, Transformers, MCC, PFI and SCADA</a>.</p>
+
+<footer>
+<p><a href="../">← Back to portfolio</a> · <a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">Connect on LinkedIn</a> · <a href="../privacy.html">Privacy Policy</a></p>
+<p>Shipan Barua is a Resident Engineer (Electrical) with 11+ years of experience in 11kV substations, MCC/LVDB panels, PLC/SCADA integration, and testing &amp; commissioning, currently at the World Bank-funded Chattogram Steel Silo Project in Bangladesh.</p>
+</footer>
+</div>
+<section style="margin-top:2rem;border-top:1px solid #d7e3ee;padding-top:1rem"><h2>Related articles</h2><ul><li><a href="power-factor-correction-pfi-panel.html">Power Factor Correction PFI Panel Sizing</a> — Mistakes that cost you every month</li><li><a href="inside-11kv-substation-rmu-transformers-mcc-pfi-scada.html">Inside an 11kV Substation: RMU, Transformers, MCC, PFI and SCADA</a> — The full substation walk-through with video</li><li><a href="electrical-load-calculation-demand-factor.html">Electrical Load Calculation &amp; Demand Factor</a> — Honest numbers behind a 4,500 kW plant</li><li><a href="11kv-substation-commissioning.html">11kV Substation Commissioning Checklist</a> — Before first energization: checks that prevent costly faults</li></ul></section><script>
+function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,bn,ar,de,fr,hi,ur,es,pt,zh-CN,ja,ko,ru,tr,id,ms,th,vi,fa,it,nl',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'google_translate_element');}
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<style>body{top:0!important}.goog-te-banner-frame{display:none!important}#google_translate_element{display:inline-block!important;line-height:0!important}.goog-te-gadget{font-family:inherit!important;font-size:0!important;line-height:0!important}.goog-te-gadget img{display:none!important}.goog-te-gadget .goog-te-combo{margin:0!important;padding:1px 6px!important;height:26px!important;width:168px!important;border-radius:6px!important;border:1px solid #c9d6e2!important;font-size:12.5px!important;background:#fff!important;color:#1c2733!important;vertical-align:middle!important}</style>
+</body>
+</html>

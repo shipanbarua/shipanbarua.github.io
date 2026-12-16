@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MCC Motor Fault Finding: The Checks Before You Blame the PLC — Shipan Barua</title>
+<meta name="description" content="When a motor will not start, the PLC is rarely the first fault. A field fault-finding order for MCC feeders — supply, protection, control circuit and interlocks — from commissioning work at the Chattogram Steel Silo Project." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="MCC Motor Fault Finding: The Checks Before You Blame the PLC" />
+<meta property="og:description" content="A motor that will not start is usually stopped by something simple and physical. Work from the feeder outward, and let the PLC be the last suspect, not the first." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/mcc-motor-fault-finding-checks.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/mcc-motor-fault-finding-checks.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  .caption{color:#5a6b7a;font-size:.9rem;margin-top:-6px}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"MCC Motor Fault Finding: The Checks Before You Blame the PLC","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-16","image":"https://shipanbarua.github.io/posts/mcc-motor-fault-finding-checks.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div style="max-width:760px;margin:0 auto;padding:8px 20px 0;text-align:right"><span style="font-size:.8rem;color:#5a6b7a">Read in your language: </span><div id="google_translate_element" style="display:inline-block;vertical-align:middle"></div></div>
+<div class="wrap">
+<h1>MCC Motor Fault Finding: The Checks Before You Blame the PLC</h1>
+<p class="meta">By Shipan Barua · Published: 16 December 2026 · MCC &amp; Commissioning</p>
+<img class="hero" src="mcc-motor-fault-finding-checks.webp" alt="Motor starter panel at the Chattogram Steel Silo Project showing contactors, MCBs, a motor protection relay and ferruled control wiring" />
+<p class="caption">A motor starter panel at the Chattogram Steel Silo Project — contactors, MCBs, motor protection relay and ferruled control wiring. Most “PLC faults” are found in panels like this one.</p>
+
+<p>The motor did not start, and the first suspect in the room was the PLC program. It usually is. On a modern plant the screen is the most visible part of the control system, so it collects the blame for everything downstream of it. But in eleven years of substation, MCC and automation work — most recently supervising five MCC panels, nine Remote I/O panels and more than 700 PLC/SCADA signals at the Chattogram Steel Silo Project — I have learned that the program is the last place a no-start fault lives, not the first. The fault is almost always physical, simple, and findable with a meter and a methodical order of checks.</p>
+
+<h2>1. Start at the feeder, not at the screen</h2>
+<p>My order never changes. First, prove the power side: is the MCC feeder actually live? Check the incoming voltage at the starter, confirm the MCB or fuse-switch is closed and healthy, and look for a tripped device before touching anything else. A feeder left open after maintenance, or an MCB tripped on a previous start attempt, produces exactly the symptom everyone calls a control fault. Two minutes with a meter at the panel saves an hour of arguing with a laptop.</p>
+
+<h2>2. Read the protection before you reset it</h2>
+<p>Next, the protection devices — and read them before resetting anything. An overload relay that has tripped is information, not an inconvenience. Compare its setting against the motor nameplate current, not against the setting on the neighbouring feeder. During commissioning I repeatedly find relays set from a copied schedule rather than the installed motor, or left at a factory default. Resetting without reading just earns you a second trip, and sometimes a damaged motor. The same applies to motor protection relays: check what it recorded — overload, phase loss, unbalance — because the device usually already knows why the motor stopped.</p>
+
+<h2>3. Prove the control circuit with voltage, not hope</h2>
+<p>With power and protection proven, follow the control circuit. Is control voltage present at the contactor coil circuit? Is the local/remote selector actually in the mode the control room believes it is in? With 235 local control boxes on this project, a selector left in Local after field work is one of the most common “automation faults” I meet. Then walk the stop chain: field stop buttons, emergency stops, disconnect switch position. Every one of those devices sits in series with the start command, and any one of them can silently veto a perfectly good PLC output. I check each point with a meter, in order, rather than guessing which one is open.</p>
+
+<h2>4. Check the field devices the interlock depends on</h2>
+<p>Only after the starter itself is proven do I look at the interlock inputs — and I check them at the terminals, not on the mimic. A limit switch with a bent lever, a level sensor reading high because of material build-up, a pressure switch that has not reset: each one tells the PLC a true story about a field device, and the PLC correctly refuses to start. Measuring the input signal at the Remote I/O terminal separates a wiring or device fault from a logic fault in one step. If the signal is absent at the terminal, the program is innocent. If the signal is present and correct, then — and only then — the logic deserves a look.</p>
+
+<h2>5. Terminals, ferrules and the faults that hide</h2>
+<p>The faults that survive the first four checks are usually mechanical: a control terminal that was never fully tightened, a ferrule crimped over insulation, a wire landed on the wrong terminal during a late-night modification. This is why I insist on ferruled, labelled control wiring and terminal discipline during installation — the panel in the photo above is wired that way, and it makes fault-finding a reading exercise instead of a guessing game. A gentle pull test and a continuity check on the suspect loop find in minutes what software debugging cannot find at all.</p>
+
+<div class="note"><p><strong>Key lesson: fault-finding is an order, not an instinct. Prove power, read protection, walk the control chain, verify interlock inputs at the terminals — and let the PLC program be the last suspect. Nine times out of ten, the fault is physical, and the panel already knows where it is.</strong></p></div>
+
+<p>None of this is advanced engineering. It is discipline: the same sequence, every time, written down as you go. During commissioning pressure, the temptation is to jump straight to the screen because the screen is where the alarm appeared. Resist it. The alarm is only the messenger.</p>
+<p>What is the first check on your list when a motor refuses to start — and what is the strangest “PLC fault” that turned out to be something physical? I would value your experience; connect with me on LinkedIn and share it.</p>
+
+<footer>
+<p><a href="../">← Back to portfolio</a> · <a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">Connect on LinkedIn</a> · <a href="../privacy.html">Privacy Policy</a></p>
+<p>Shipan Barua is a Resident Engineer (Electrical) with 11+ years of experience in 11kV substations, MCC/LVDB panels, PLC/SCADA integration, and testing &amp; commissioning, currently at the World Bank-funded Chattogram Steel Silo Project in Bangladesh.</p>
+</footer>
+</div>
+<section style="margin-top:2rem;border-top:1px solid #d7e3ee;padding-top:1rem"><h2>Related articles</h2><ul><li><a href="mcc-panel-testing-checklist.html">MCC Panel Testing Before Energization</a> — A field checklist from real panel rooms</li><li><a href="plc-scada-interlock-testing.html">PLC/SCADA Interlock Testing</a> — Test the whole chain, not one machine</li><li><a href="local-vs-remote-control-stations-plc-scada.html">Local vs Remote Control Stations</a> — When operators trust each one</li><li><a href="motor-disconnect-switch-installation.html">Motor Disconnect Switch Installation</a> — Isolation you can see at the machine</li></ul></section><script>
+function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,bn,ar,de,fr,hi,ur,es,pt,zh-CN,ja,ko,ru,tr,id,ms,th,vi,fa,it,nl',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'google_translate_element');}
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<style>body{top:0!important}.goog-te-banner-frame{display:none!important}#google_translate_element{display:inline-block!important;line-height:0!important}.goog-te-gadget{font-family:inherit!important;font-size:0!important;line-height:0!important}.goog-te-gadget img{display:none!important}.goog-te-gadget .goog-te-combo{margin:0!important;padding:1px 6px!important;height:26px!important;width:168px!important;border-radius:6px!important;border:1px solid #c9d6e2!important;font-size:12.5px!important;background:#fff!important;color:#1c2733!important;vertical-align:middle!important}</style>
+</body>
+</html>

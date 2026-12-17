@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>How to Read a Single-Line Diagram: An 11kV Substation Walkthrough — Shipan Barua</title>
+<meta name="description" content="How to read a single-line diagram like a story: incomings, busbars, feeders, protection and metering, walked through on a real 11kV RMU lineup with AH4 to AH6 outgoing feeders." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="How to Read a Single-Line Diagram: An 11kV Substation Walkthrough" />
+<meta property="og:description" content="Start at the source, follow the power, read the protection. A field engineer's method for reading an SLD, using a real 11kV substation lineup." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/how-to-read-single-line-diagram.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/how-to-read-single-line-diagram.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  .caption{color:#5a6b7a;font-size:.9rem;margin-top:-6px}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"How to Read a Single-Line Diagram: An 11kV Substation Walkthrough","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-17","image":"https://shipanbarua.github.io/posts/how-to-read-single-line-diagram.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div style="max-width:760px;margin:0 auto;padding:8px 20px 0;text-align:right"><span style="font-size:.8rem;color:#5a6b7a">Read in your language: </span><div id="google_translate_element" style="display:inline-block;vertical-align:middle"></div></div>
+<div class="wrap">
+<h1>How to Read a Single-Line Diagram: An 11kV Substation Walkthrough</h1>
+<p class="meta">By Shipan Barua · Published: 17 December 2026 · Substation Engineering</p>
+<img class="hero" src="how-to-read-single-line-diagram.webp" alt="Westinghouse RMU 12kV outgoing feeder panels AH4, AH5 and AH6 with protection relays and red mimic diagrams at the Chattogram Steel Silo Project substation" />
+<p class="caption">RMU outgoing feeders AH4–AH6 at the Chattogram Steel Silo Project — the red mimic lines on these doors are the single-line diagram, drawn on steel. They must match the approved SLD before energization.</p>
+
+<p>Every electrical engineer is handed a single-line diagram on the first day of a project, and most of us were never taught how to read one — we were expected to absorb it. After 11+ years across metro stations, an airport terminal and the 11kV substation at the Chattogram Steel Silo Project, my view is simple: a single-line diagram is a story about where power comes from, where it goes, and what protects it on the way. Read it in that order and it stops being a drawing full of symbols. It becomes a map you can walk. This article shows the method I use, on the real lineup in the photo above.</p>
+
+<h2>Start at the Source, Always</h2>
+<p>Every SLD has a beginning: the utility incomings. At the silo substation, power arrives on a 4,500 kW HT connection and lands on two incoming feeders of the SF6 RMU lineup, with a metering panel beside them. On the diagram, find the incomings first and note three things: the voltage (11kV here), the fault level the switchgear must withstand, and how metering is arranged. Everything downstream of that point is a decision someone made about dividing this power safely. If you start reading in the middle of the diagram, you will understand the feeders but not the plant.</p>
+
+<h2>Follow the Busbar Like a Main Road</h2>
+<p>From the incomings, power reaches the busbar — the horizontal line that everything hangs from. Read the busbar arrangement next: is it a single bus, a split bus with a coupler, and which feeders sit on which section? In our lineup, the outgoing feeders AH4, AH5 and AH6 in the photo each feed a transformer — 2×2,500 kVA and 1×2,000 kVA dry-type units with AVRs. On the SLD, each of those feeders is one vertical line with a breaker symbol, a CT symbol and a destination label. Standing in front of the panels, the red mimic diagram on each door draws exactly that line: isolator below, breaker above, earth switch beside. When the mimic and the SLD disagree, the SLD wins — and the mimic gets corrected before anyone energizes anything.</p>
+
+<h2>Read the Protection on Every Feeder</h2>
+<p>Now read each feeder top to bottom and ask: what trips this, and for what? The blue relay units on AH4–AH6 are the answer for these feeders — overcurrent and earth-fault protection watching through current transformers. On the diagram, the CT symbol with its ratio (for example 200/5A) tells you what the relay actually sees; the relay function numbers tell you what it does with that information. A feeder whose protection you cannot explain is a feeder you do not understand yet. This is also where SLD reading becomes commissioning: relay settings are checked against the CT ratios printed on this diagram, and a ratio copied from a neighbouring feeder is exactly the kind of error that survives until a fault exposes it.</p>
+
+<div class="note"><strong>Key lesson:</strong> Read an SLD in three passes — source, busbar, then feeders with their protection. Then walk the physical lineup with the diagram in your hand and confirm every symbol exists in steel. A diagram that has never been walked is a hypothesis, not a document.</div>
+
+<h2>Trace One Load All the Way to the Motor</h2>
+<p>The final pass is the one that builds real understanding: pick one load and trace it end to end. Take a conveyor motor at the silo. Its power story reads: 11kV incoming, RMU feeder AH5, a 2,500 kVA transformer with AVR, an LVDB incomer, an MCC feeder with its starter, a local control box at the motor, and a PLC input watching its status. Every element of that chain appears somewhere on the plant's SLDs — HT SLD, LV SLD, MCC schedules, control schematics. Tracing one load teaches you more about a plant than an hour of symbol memorization, and it is how I check a new project's drawings during design review: if I cannot trace a load from source to motor without hitting a dead end, the drawing set has a gap.</p>
+
+<h2>What the SLD Will Not Tell You</h2>
+<p>Respect the diagram's limits, too. An SLD will not show cable routes, earthing details, control wiring or interlock logic — those live on other drawings, and pretending otherwise causes real site errors. What the SLD gives you is the plant's power logic: sources, divisions, protection and destinations. Learn to read that logic fluently and every other drawing becomes easier, because you always know where its subject sits in the story.</p>
+
+<p>I am Shipan Barua, an electrical engineer in Chattogram with 11+ years across 11kV substations, MCC systems and PLC/SCADA commissioning. If you are learning to read substation drawings, reviewing an SLD set, or hiring an engineer who walks diagrams before energizing them, connect with me on <a href="https://www.linkedin.com/in/shipan-barua/">LinkedIn</a> — I am glad to compare notes.</p>
+
+<footer>
+<p><strong>Shipan Barua</strong> — Electrical Engineer (MIEB M-40142, ABC Licence), Chattogram, Bangladesh. Resident Engineer (Electrical), Chattogram Steel Silo Project. <a href="https://www.linkedin.com/in/shipan-barua/">LinkedIn</a> · <a href="../privacy.html">Privacy</a></p>
+</footer>
+</div>
+<script type="text/javascript">function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'bn,hi,ar,ur,es,fr,de,pt,it,nl,pl,tr,ru,ja,ko,zh-CN,ms,id,th,vi,fa',layout:google.translate.TranslateElement.InlineLayout.SIMPLE},'google_translate_element');}</script>
+<script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>

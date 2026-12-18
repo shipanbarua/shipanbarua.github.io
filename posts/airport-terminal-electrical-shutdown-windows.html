@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Electrical Shutdown Planning in a Live Airport Terminal: Lessons from Dhaka Airport T-3 — Shipan Barua</title>
+<meta name="description" content="Electrical shutdown planning in live facilities: isolation, testing sequence, rollback points and hand-back discipline, from Dhaka Airport Terminal 3 experience by an electrical engineer in Bangladesh." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Electrical Shutdown Planning in a Live Airport Terminal: Lessons from Dhaka Airport T-3" />
+<meta property="og:description" content="An airport never switches off, so every electrical job is planned backwards from hand-back. Isolation, testing sequence and rollback discipline from live-terminal work." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/airport-terminal-electrical-shutdown-windows.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/airport-terminal-electrical-shutdown-windows.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  .caption{color:#5a6b7a;font-size:.9rem;margin-top:-6px}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Electrical Shutdown Planning in a Live Airport Terminal: Lessons from Dhaka Airport T-3","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-18","image":"https://shipanbarua.github.io/posts/airport-terminal-electrical-shutdown-windows.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div style="max-width:760px;margin:0 auto;padding:8px 20px 0;text-align:right"><span style="font-size:.8rem;color:#5a6b7a">Read in your language: </span><div id="google_translate_element" style="display:inline-block;vertical-align:middle"></div></div>
+<div class="wrap">
+<h1>Electrical Shutdown Planning in a Live Airport Terminal: Lessons from Dhaka Airport T-3</h1>
+<p class="meta">By Shipan Barua · Published: 18 December 2026 · Commissioning &amp; Shutdown Planning</p>
+<img class="hero" src="airport-terminal-electrical-shutdown-windows.webp" alt="AI illustration of engineers testing LV switchgear panels during a planned night shutdown window in an airport terminal electrical room, with safety barriers, a checklist board and runway lights outside the windows" />
+<p class="caption">AI illustration (not a site photo): a planned shutdown window in a live terminal — panels isolated, testing under way, checklist in hand, and a fixed hand-back time waiting.</p>
+
+<p>Most electrical work allows a simple luxury: if a job runs long, you finish it tomorrow. A live airport terminal does not offer that luxury. During my years with Cross World Power Ltd., including work connected with Dhaka Airport Terminal 3, I learned that electrical shutdown planning in live facilities is a different discipline from ordinary installation work. The cable, the panel and the test set are the same as anywhere else. What changes is the clock. Every task has to fit inside an agreed window, around operations that cannot simply stop, and the area has to be handed back safe and working at a fixed time. This article is about how that constraint changed the way I plan, and why I still plan every shutdown the same way today.</p>
+
+<h2>The Window Is the Real Constraint</h2>
+<p>On a greenfield site, the schedule bends around the work. In a live terminal, the work bends around the schedule. A shutdown window is negotiated, not assumed: which feeders can go off, which essential services must stay alive on an alternative supply, who gives permission, and exactly when the area returns to normal operation. That means the first engineering question is never "how long will this take?" in isolation. It is "what can be completed, tested and proven inside this window, with margin?" Work that cannot be proven inside the window does not belong in the window, however convenient it would be to start it. Splitting a job across two windows is not a failure of planning. Forcing it into one window and handing back an unproven system is.</p>
+
+<h2>Plan Backwards from Hand-Back</h2>
+<p>The habit that made these windows work was planning backwards. Start from the hand-back time and walk the job in reverse: re-energization and functional checks, then dead testing, then the installation work itself, then isolation and safety setup at the front. Each step gets its time, and the testing steps are protected first, not fitted in with whatever time remains. Tools, test instruments, spare fuses, lugs, ferrules and the small materials that always seem to be missing are counted and staged before the window opens, because a shutdown window is the worst possible place to discover a missing item. Drawings are printed and marked up in advance, the sequence is written down, and every person in the team knows which step is theirs. When the window opens, nobody should be deciding anything that could have been decided the day before.</p>
+
+<h2>Isolation and Proof Before Work Starts</h2>
+<p>Working around live operations also sharpens isolation discipline. Adjacent equipment stays energized, so the boundary between "our work" and "the live plant" has to be physical and visible: correct isolation points agreed with the operator, locks and tags applied, absence of voltage proven with a tested instrument, earthing applied where required, and barriers that make the boundary obvious to anyone walking past. The proof step matters as much as the isolation itself. In a live facility, assuming a feeder is dead because it was switched off is not a method. Proving it dead, every time, with an instrument you have just checked on a known source, is the method. That discipline costs minutes and protects everything that follows.</p>
+
+<div class="note"><strong>Key lesson:</strong> In a live facility, a shutdown is mostly decided before it starts. Plan backwards from hand-back, protect the testing time, stage every tool and spare in advance, and agree the rollback point before the window opens — so a surprise during testing becomes a managed decision, not a crisis.</div>
+
+<h2>Testing Sequence and the Rollback Point</h2>
+<p>Testing inside a window follows a fixed order for a reason: insulation and continuity checks before anything is energized, protection settings verified against the approved values, then staged energization with functional checks at each step. The order is what keeps a fault small and findable while time remains to fix it. Just as important is the rollback point — the moment, agreed in advance, by which the team decides: if the new work has not proven itself by this time, we restore the previous safe arrangement and hand back on time. Agreeing that point calmly, before the window, removes the worst pressure in shutdown work: the temptation to keep pushing a half-proven system because the clock is running. Handing back the old, proven arrangement on time is professional. Handing back a rushed, unproven one is not, whatever the schedule pressure says.</p>
+
+<h2>What I Carry into Every Project Now</h2>
+<p>I use the same backwards planning today as Resident Engineer (Electrical) at the Chattogram Steel Silo Project. A silo plant is not an airport, but it has its own live constraints: a jetty receiving ships, conveyors that the whole chain depends on, MCC lineups whose energization affects commissioning of everything downstream. Before an energization or a planned outage, the questions are the T-3 questions. What is the hand-back condition? What must be proven, in what order? What is staged and counted? Where is the rollback point? Projects differ, but the cost of discovering a problem with no time left to respond is the same everywhere. Good shutdown planning is simply deciding, in advance and in writing, how the job will absorb its surprises.</p>
+
+<p>I am Shipan Barua, an electrical engineer in Chattogram, Bangladesh, with 11+ years across 11kV substations, MCC systems, metro and airport projects, and PLC/SCADA commissioning. If you plan shutdowns in live facilities, work around operations that cannot stop, or are hiring an engineer who plans backwards from hand-back, connect with me on <a href="https://www.linkedin.com/in/shipan-barua/">LinkedIn</a> — I would like to hear how your team protects a tight window when testing finds a surprise.</p>
+
+<footer>
+<p><strong>Shipan Barua</strong> — Electrical Engineer (MIEB M-40142, ABC Licence), Chattogram, Bangladesh. Resident Engineer (Electrical), Chattogram Steel Silo Project. <a href="https://www.linkedin.com/in/shipan-barua/">LinkedIn</a> · <a href="../privacy.html">Privacy</a></p>
+</footer>
+</div>
+<script type="text/javascript">function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'bn,hi,ar,ur,es,fr,de,pt,it,nl,pl,tr,ru,ja,ko,zh-CN,ms,id,th,vi,fa',layout:google.translate.TranslateElement.InlineLayout.SIMPLE},'google_translate_element');}</script>
+<script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>

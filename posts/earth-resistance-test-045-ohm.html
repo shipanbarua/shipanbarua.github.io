@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Earth Resistance Test: How We Measured 0.45 Ohm at a Steel Silo Substation — Shipan Barua</title>
+<meta name="description" content="Earth resistance test by the 3-pole fall-of-potential method: how our site measured 0.45 Ohm with a Victor 4105A tester, why the flat zone gives the true value, and the mistakes that spoil readings." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Earth Resistance Test: How We Measured 0.45 Ohm" />
+<meta property="og:description" content="A real 3-pole earth resistance test at a steel silo substation: rod driving, probe spacing, the flat zone, and a measured 0.45 Ohm." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/earth-resistance-test-045-ohm.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/earth-resistance-test-045-ohm.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  .caption{color:#5a6b7a;font-size:.9rem;margin-top:-6px}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  .video{position:relative;padding-bottom:56.25%;height:0;margin:16px 0}
+  .video iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0;border-radius:12px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Earth Resistance Test: How We Measured 0.45 Ohm","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-18","image":"https://shipanbarua.github.io/posts/earth-resistance-test-045-ohm.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div style="max-width:760px;margin:0 auto;padding:8px 20px 0;text-align:right"><span style="font-size:.8rem;color:#5a6b7a">Read in your language: </span><div id="google_translate_element" style="display:inline-block;vertical-align:middle"></div></div>
+<div class="wrap">
+<h1>Earth Resistance Test: How We Measured 0.45 Ohm at a Steel Silo Substation</h1>
+<p class="meta">By Shipan Barua · Published: 18 December 2026 · Earthing &amp; Testing</p>
+<img class="hero" src="earth-resistance-test-045-ohm.webp" alt="Victor 4105A digital earth tester showing 00.45 ohm during a 3-pole earth resistance test at the Chattogram Steel Silo Project" />
+<p class="caption">Real site photo: our Victor 4105A earth tester reading 00.45 ohm during the 3-pole test. That flat-zone value is the number the whole earthing system stands on.</p>
+
+<p>Every substation safety claim rests on one quiet measurement: how easily fault current can get into the ground. At our Chattogram Steel Silo Project test, the earth tester settled at 0.45 ohm. That number did not come from one quick reading — it came from the 3-pole fall-of-potential method, done properly, probe by probe. Here is how the test works, why the flat zone matters, and the three mistakes I see most often on site.</p>
+
+<h2>1. What earth resistance actually is</h2>
+<p>Earth resistance is the resistance the soil offers to current flowing from your earth electrode into the ground. When a fault occurs, fault current returns through the earthing system. The lower the earth resistance, the faster protection can operate and the lower the touch voltage and step voltage rise during the fault. A high earth resistance is not a paperwork problem — it is a people problem, because the voltage a person can touch during a fault grows with it.</p>
+
+<h2>2. First the rods: depth and material</h2>
+<p>Before any test, the electrode has to be right. At our site, copper rods were driven deep into water-filled pits beside the steel columns. Deeper rods contact more soil and reach moister layers, so resistance falls. Copper is used because it resists corrosion in soil and lasts for years. Our Steel Silo earthing uses a mesh arrangement with Cadweld exothermic welded joints and 15 copper rods — a mesh spreads fault current over many paths instead of trusting a single rod.</p>
+
+<h2>3. The 3-pole fall-of-potential method</h2>
+<p>The tester uses three points. E is the earth electrode under test. C is the current probe, driven far away. P is the potential probe, placed between them. The tester pushes current from E through the soil to C, and measures the voltage between E and P. Then P is moved step by step along the line, and a reading is taken at each position. Plot those readings against distance and a pattern appears: the curve rises, flattens in the middle, then rises again near C. That flat middle section — the flat zone — is the true earth resistance. In our test the flat zone read 0.45 ohm. A single reading at one P position can mislead; the flat zone is what makes the result trustworthy. Probe spacing matters too: if C is too close to E, the flat zone never forms properly and the reading cannot be trusted.</p>
+
+<h2>4. What value is "acceptable"? It depends</h2>
+<p>There is no single pass mark that fits every installation. The acceptable earth resistance depends on the system design, the fault level, the protection settings and the applicable standard for that installation. What I can say from site practice: a substation earthing system should be designed, installed with proper joints and clamps, and then verified by test — and retested periodically, because soil moisture changes between the rainy season and the dry season, and readings move with it.</p>
+
+<h2>5. Three mistakes that spoil readings</h2>
+<p>First, testing in very dry soil and treating the high reading as the final word — dry soil raises resistance, so note the season and retest. Second, loose or corroded clamps at the rod connection: a poor joint adds resistance that has nothing to do with the soil. Clean, tight connections are small work with large consequences. Third, assuming one rod is enough for a substation. Substation fault currents need a designed earthing system — mesh, multiple rods, proper joints — not a single rod and hope.</p>
+
+<div class="video"><iframe src="https://www.youtube.com/embed/87yX_tw4aS8" title="Earth Resistance Test Bangla | মাত্র 0.45 Ohm পেলাম কীভাবে?" allowfullscreen loading="lazy"></iframe></div>
+<p class="caption">Watch the Bangla video on Power Pathshala: <a href="https://youtu.be/87yX_tw4aS8">Earth Resistance Test Bangla — how we measured 0.45 Ohm</a>, with the 3-pole method shown step by step.</p>
+
+<div class="note"><p><strong>Key lesson: the flat zone is the truth. Move the potential probe step by step, plot the curve, and read the flat middle section — that is your earth resistance. Ours read 0.45 ohm on a mesh system with Cadweld joints and 15 copper rods. Design the system, make clean tight joints, test properly, and retest with the seasons.</strong></p></div>
+
+<p>Earth resistance testing is one of those jobs that looks simple until someone asks you to prove the number. The method takes minutes; the confidence it gives the whole protection system lasts until the next test.</p>
+<p>What earth resistance have you measured at your site, and in which season? Connect with me on LinkedIn and share your reading. For the wider substation picture, see <a href="inside-11kv-substation-rmu-transformers-mcc-pfi-scada.html">Inside an 11kV Substation: RMU, Transformers, MCC, PFI and SCADA</a>.</p>
+
+<footer>
+<p><a href="../">← Back to portfolio</a> · <a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">Connect on LinkedIn</a> · <a href="../privacy.html">Privacy Policy</a></p>
+<p>Shipan Barua is a Resident Engineer (Electrical) with 11+ years of experience in 11kV substations, MCC/LVDB panels, PLC/SCADA integration, and testing &amp; commissioning, currently at the World Bank-funded Chattogram Steel Silo Project in Bangladesh.</p>
+</footer>
+</div>
+<section style="margin-top:2rem;border-top:1px solid #d7e3ee;padding-top:1rem"><h2>Related articles</h2><ul><li><a href="inside-11kv-substation-rmu-transformers-mcc-pfi-scada.html">Inside an 11kV Substation: RMU, Transformers, MCC, PFI and SCADA</a> — The full substation walk-through with video</li><li><a href="11kv-substation-commissioning.html">11kV Substation Commissioning Checklist</a> — Before first energization: checks that prevent costly faults</li><li><a href="ht-cable-termination-sf6-switchgear.html">HT Cable Termination for SF6 Switchgear: Step by Step</a> — Including screen earthing and the megger test</li></ul></section><script>
+function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,bn,ar,de,fr,hi,ur,es,pt,zh-CN,ja,ko,ru,tr,id,ms,th,vi,fa,it,nl',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'google_translate_element');}
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<style>body{top:0!important}.goog-te-banner-frame{display:none!important}#google_translate_element{display:inline-block!important;line-height:0!important}.goog-te-gadget{font-family:inherit!important;font-size:0!important;line-height:0!important}.goog-te-gadget img{display:none!important}.goog-te-gadget .goog-te-combo{margin:0!important;padding:1px 6px!important;height:26px!important;width:168px!important;border-radius:6px!important;border:1px solid #c9d6e2!important;font-size:12.5px!important;background:#fff!important;color:#1c2733!important;vertical-align:middle!important}</style>
+</body>
+</html>

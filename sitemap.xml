@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://shipanbarua.github.io/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -195,4 +195,6 @@
 <url><loc>https://shipanbarua.github.io/posts/earth-resistance-test-045-ohm.html</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://shipanbarua.github.io/posts/11kv-line-overhead-to-underground-relocation.html</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://shipanbarua.github.io/posts/psi-pli-inspection-electrical-equipment.html</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://shipanbarua.github.io/posts/11kv-ht-connection-procedure-bangladesh.html</loc><lastmod>2026-12-20</lastmod></url>
+<url><loc>https://shipanbarua.github.io/posts/ct-ratio-selection-lv-protection.html</loc><lastmod>2026-12-20</lastmod></url>
 </urlset>

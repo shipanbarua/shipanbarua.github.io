@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CT Ratio Selection and LV Protection Coordination: Fuses, CTs and Honest Numbers — Shipan Barua</title>
+<meta name="description" content="How to select a CT ratio and coordinate LV protection: metering versus protection CT classes, burden, NH fuse sizing and discrimination, and the site mistakes — open CT secondaries, wrong meter multipliers, oversized fuses — that quietly defeat protection. Field notes from MCC and LVDB panels at a steel silo substation." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="CT Ratio Selection and LV Protection Coordination: Fuses, CTs and Honest Numbers" />
+<meta property="og:description" content="A 1600/5 CT and a row of 160A NH fuses tell the whole protection story of an LV panel — if the numbers were chosen honestly. Ratio, class, burden and discrimination explained from the panel floor." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/ct-ratio-selection-lv-protection.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/ct-ratio-selection-lv-protection.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  img.inline{width:100%;border-radius:12px;margin:12px 0}
+  figcaption{color:#5a6b7a;font-size:.9rem;margin:-6px 0 16px}
+  video{width:100%;border-radius:12px;margin:12px 0;background:#000}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"CT Ratio Selection and LV Protection Coordination: Fuses, CTs and Honest Numbers","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-20","image":"https://shipanbarua.github.io/posts/ct-ratio-selection-lv-protection.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div style="max-width:760px;margin:0 auto;padding:8px 20px 0;text-align:right"><span style="font-size:.8rem;color:#5a6b7a">Read in your language: </span><div id="google_translate_element" style="display:inline-block;vertical-align:middle"></div></div>
+<div class="wrap">
+<h1>CT Ratio Selection and LV Protection Coordination: Fuses, CTs and Honest Numbers</h1>
+<p class="meta">By Shipan Barua · Published: 20 December 2026 · Protection &amp; Metering</p>
+<img class="hero" src="ct-ratio-selection-lv-protection.webp" alt="Three 160A NH00 fuse links with bolted cable lugs and a 1600/5A current transformer inside an LV panel at the Chattogram Steel Silo Project" />
+<p>Open one of our LV panels at the Chattogram Steel Silo Project and the protection story is written in hardware: three 160A NH00 fuse links with bolted lugs, and below them a current transformer marked 1600/5A. Those two numbers — the fuse rating and the CT ratio — decide whether the panel protects the plant or merely decorates it. Across our three LVDBs and five MCC panels I have seen the same few selection mistakes repeat, and they are all avoidable with honest arithmetic.</p>
+
+<h2>1. What a CT ratio really decides</h2>
+<p>A current transformer does one job: it turns a primary current too large to measure into a standard 5A (or 1A) secondary that meters and relays can handle. A 1600/5A CT delivers 5A when the primary carries 1,600A. Ratio selection starts from the actual load current of the feeder, not the busbar rating and not the breaker frame size. Choose the ratio so normal load sits in the upper half of the CT's range — metering accuracy is specified around rated current, and a CT running at 5% of its ratio reads poorly and protects worse. Our 1600/5A units sit on heavy LV feeders where currents genuinely run into four figures; the same CT on a 100A feeder would be a expensive way to measure nothing accurately.</p>
+
+<h2>2. Metering cores and protection cores are different animals</h2>
+<p>A CT nameplate carries more than its ratio. Accuracy class tells you the job it was built for: metering classes such as 0.5 or 1.0 are accurate near rated current and deliberately saturate early to protect instruments during faults. Protection classes such as 5P or 10P stay faithful at many times rated current so the relay sees the fault clearly — the "P" number with its accuracy limit factor, for example 5P20, means the CT holds its accuracy up to twenty times rated current. Burden matters just as much: the CT must drive its own secondary wiring plus every meter and relay connected to it. Long secondary runs with thin wire eat burden quickly, and an overloaded CT saturates early and lies to the relay exactly when the truth matters. I check burden the boring way — VA rating on the nameplate against the actual connected load and cable length — because nobody else will.</p>
+
+<h2>3. Fuse sizing and discrimination: the quiet half of coordination</h2>
+<p>Fuses look old-fashioned next to electronic trip units, but in PFI panels and motor feeders they still earn their place. The 160A NH00 links in the photograph are gG type, rated 500V with a 120kA breaking capacity — printed right on the body. Sizing follows the cable and the load, not habit: the fuse must carry normal load and motor starting current without ageing, yet clear a fault before the cable insulation is damaged. Discrimination is the coordination half: for a fault on one feeder, that feeder's fuse should clear while the upstream device stays closed. With fuses this is achieved by rating steps — as a working rule, an upstream gG fuse at least 1.6 times the downstream rating discriminates reliably. Skip the step, and a single motor fault blacks out the whole MCC lineup, which is exactly the kind of event that makes operators distrust protection and start defeating it.</p>
+
+<h2>4. The site mistakes I actually find</h2>
+<p>Three mistakes account for most of what I catch during panel checks. First, the open CT secondary: a CT secondary must never be open-circuited while the primary is live, because the CT will drive its voltage up trying to push current into nothing — dangerous to people and fatal to the CT. Shorting links and test blocks exist for this reason; use them. Second, the meter multiplier: the energy meter must be programmed with the same ratio as the installed CT. A panel rebuilt with 1600/5A CTs but a meter still set for 1000/5A will bill 37.5% low forever, and nobody notices until the energy audit. Third, the oversized replacement fuse: a 160A link blows, the store issues a 250A because that is what is on the shelf, and the cable it was protecting is now unprotected. Fuse replacement is a protection decision, not a storekeeping decision — I keep the correct ratings listed inside the panel door.</p>
+
+<h2>5. My checks before energization</h2>
+<p>Before any LV feeder goes live I verify the CT ratio, class and polarity marks against the drawing, confirm the secondary is earthed at one point only, measure the secondary loop burden where runs are long, check every fuse rating and type against the coordination schedule, and confirm the meter multiplier in the meter's own menu — not on the test certificate. Then, after energization, I compare the panel meter against a clamp meter on the same feeder. Two instruments agreeing is the cheapest commissioning test there is, and it has caught more wiring errors for me than any single instrument test.</p>
+<div class="note"><p><strong>Key lesson: protection coordination is arithmetic with consequences. The CT ratio, the burden, the fuse step and the meter multiplier must all tell the same story — if one number lies, the panel protects the drawing instead of the plant.</strong></p></div>
+<p>Engineers who maintain MCC and LVDB panels: what is the most common CT or fuse mistake you find on site? I would like to compare lists.</p>
+
+<footer>
+<p><a href="../">← Back to portfolio</a> · <a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">Connect on LinkedIn</a> · <a href="../privacy.html">Privacy Policy</a></p>
+<p>Shipan Barua is a Resident Engineer (Electrical) with 11+ years of experience in 11kV substations, MCC/LVDB panels, PLC/SCADA integration, and testing &amp; commissioning, currently at the World Bank-funded Chattogram Steel Silo Project in Bangladesh.</p>
+</footer>
+</div>
+<section style="margin-top:2rem;border-top:1px solid #d7e3ee;padding-top:1rem"><h2>Related articles</h2><ul><li><a href="mcc-panel-testing-checklist.html">MCC Panel Testing Before Energization</a> — Four tests that catch most faults before energization day</li><li><a href="mcc-motor-fault-finding-checks.html">MCC Motor Fault Finding</a> — The checks to run before blaming the PLC</li><li><a href="panel-energisation-safety-permit-to-work.html">Panel Energisation Safety</a> — Permit-to-work discipline on live panels</li><li><a href="power-factor-correction-pfi-panel.html">Power Factor Correction &amp; PFI Panel Sizing</a> — Where those NH fuses protect capacitor steps</li></ul></section><script>
+function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,bn,ar,de,fr,hi,ur,es,pt,zh-CN,ja,ko,ru,tr,id,ms,th,vi,fa,it,nl',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'google_translate_element');}
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<style>body{top:0!important}.goog-te-banner-frame{display:none!important}#google_translate_element{display:inline-block!important;line-height:0!important}.goog-te-gadget{font-family:inherit!important;font-size:0!important;line-height:0!important}.goog-te-gadget img{display:none!important}.goog-te-gadget .goog-te-combo{margin:0!important;padding:1px 6px!important;height:26px!important;width:168px!important;border-radius:6px!important;border:1px solid #c9d6e2!important;font-size:12.5px!important;background:#fff!important;color:#1c2733!important;vertical-align:middle!important}</style>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Silo Aeration Fan Commissioning: Electrical Checks Before Grain Conditioning — Shipan Barua</title>
+<meta name="description" content="Silo aeration fan commissioning is an electrical job as much as a process job: MCC feeder checks, rotation proof, starter settings, local/remote control and PLC status — field notes from the Chattogram Steel Silo Project in Bangladesh." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Silo Aeration Fan Commissioning: Electrical Checks Before Grain Conditioning" />
+<meta property="og:description" content="A fan running backwards still sounds busy. Prove rotation, current and PLC status before handover — aeration commissioning checks from a steel silo project." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/silo-aeration-fan-commissioning-checks.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/silo-aeration-fan-commissioning-checks.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  .caption{color:#5a6b7a;font-size:.9rem;margin-top:-6px}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Silo Aeration Fan Commissioning: Electrical Checks Before Grain Conditioning","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-21","image":"https://shipanbarua.github.io/posts/silo-aeration-fan-commissioning-checks.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div style="max-width:760px;margin:0 auto;padding:8px 20px 0;text-align:right"><span style="font-size:.8rem;color:#5a6b7a">Read in your language: </span><div id="google_translate_element" style="display:inline-block;vertical-align:middle"></div></div>
+<div class="wrap">
+<h1>Silo Aeration Fan Commissioning: Electrical Checks Before Grain Conditioning</h1>
+<p class="meta">By Shipan Barua · Published: 21 December 2026 · Utilities &amp; Commissioning</p>
+<img class="hero" src="silo-aeration-fan-commissioning-checks.webp" alt="Blue silo aeration units with a large air duct in the foreground and a four-fan unit beside a steel silo at the Chattogram Steel Silo Project" />
+<p class="caption">Real project photo: silo aeration units at the Chattogram Steel Silo Project — a large air duct in the foreground, a four-fan unit on the right, and the steel silo behind. Aeration looks like process equipment. Commissioning it well is electrical work.</p>
+
+<p>Stored wheat does not stay safe by itself. Grain in a steel silo needs moving air to control temperature and moisture, and that air comes from aeration fans driven by electric motors. As Resident Engineer (Electrical) at the Chattogram Steel Silo Project — a World Bank-funded food storage facility with 11kV substation, MCC panels and PLC/SCADA control — I supervise the electrical side of these utility systems. Aeration fans sit in an interesting place: process engineers own the airflow, mechanical teams own the ducting, but if the motor, starter or control signal is wrong, no air moves at all. These notes are the electrical checks I insist on before an aeration fan is handed over for grain conditioning.</p>
+
+<h2>1. Start at the MCC feeder, not at the fan</h2>
+<p>Every aeration fan begins at an MCC feeder. Before anyone presses start at the fan, I want the feeder proven: correct feeder for that fan, protection device healthy, cable insulation tested, terminations tight and ferruled, and the motor cable identified at both ends. On a project with five MCC panels and hundreds of field devices, a feeder landed on the wrong starter is not a rare event — it is a normal commissioning risk. Proving the feeder first, with the drawing in hand, prevents the classic embarrassment of starting Fan A from the control room and watching Fan B turn.</p>
+<p>The starter deserves the same discipline. The overload relay setting must come from the installed motor's nameplate current, not from a schedule copied from another feeder. I read the setting, compare it with the nameplate, and record both. A fan motor that trips on a hot afternoon because its overload was set for a smaller motor will be blamed on the process. It is an electrical setting error, and it is avoidable in two minutes.</p>
+
+<h2>2. Prove rotation before the duct hides the evidence</h2>
+<p>The most important aeration check is also the simplest: rotation. A three-phase fan motor connected with two phases swapped runs backwards. It still makes noise. It still draws current. From a distance, it sounds like a working fan — but it moves little or no air in the right direction. Once ducting is closed and the silo is loaded, proving direction becomes much harder, and the failure only shows itself later as a temperature trend that refuses to settle.</p>
+<p>So rotation is proven early, while the fan and its airflow path are still visible: bump-start the motor, confirm direction against the rotation arrow, and where possible feel or measure the airflow at the outlet. I also record the running current in each phase and compare it with the nameplate. Balanced currents near the expected value tell me the motor, supply and mechanical load agree with each other. One phase high, or current far below expectation, is a question to answer before handover, not after.</p>
+
+<h2>3. Local, remote and PLC status must tell the same story</h2>
+<p>On this project, field motors are controlled through local control boxes and from the PLC/SCADA system, with Remote I/O panels carrying status back to the control room. For an aeration fan, I test the full control chain: start and stop locally, start and stop remotely, and confirm that every status the operator sees — running, stopped, tripped, selector position — matches the field at that moment. A SCADA screen showing "running" for a fan that is standing still is worse than no screen at all, because operators will trust it during a night shift.</p>
+<p>This is also where interlocks are proven, not assumed. If a damper must be open before the fan runs, or a temperature signal must be healthy before automatic aeration starts, each condition is forced and observed: the fan must refuse to start when the condition is absent, and run when it is present. Testing the refusal is as important as testing the start. An interlock that has never been seen to block anything is only a drawing.</p>
+
+<h2>4. Utilities deserve the same rigour as switchgear</h2>
+<p>Aeration is sometimes treated as a minor utility — small motors, simple starters, nothing like an 11kV RMU. I disagree with that ranking. The substation protects the plant electrically, but aeration protects the stored food itself, day after day, for months. A fan that fails silently in week three of storage does more damage than a feeder trip that everyone notices in minute one. That is why utility motors get the same written checks as main drives on my commissioning sheets: insulation resistance, protection setting, rotation, current balance, control mode tests and status verification, each signed as it is proven.</p>
+<p>Housekeeping around the unit matters too. In the photo above, the aeration units sit outdoors beside the silo, with cable routes and ducting exposed to weather and site traffic. Terminal boxes must be sealed, cable entries glanded, and drainage kept clear so water never pools around electrical enclosures. Most utility failures I meet are not design failures. They are water, dust and loose terminals — all preventable during installation supervision.</p>
+
+<h2>5. My aeration handover checklist</h2>
+<ul>
+<li><strong>Feeder:</strong> MCC feeder identified against the drawing, protection healthy, cable insulation and continuity tested, terminations tight and labelled.</li>
+<li><strong>Starter:</strong> overload setting read and matched to the motor nameplate current; setting recorded, not remembered.</li>
+<li><strong>Rotation:</strong> direction proven by bump-start against the arrow, airflow confirmed at the outlet before ducting hides it.</li>
+<li><strong>Current:</strong> running current measured in all phases, balanced and consistent with the nameplate and the mechanical load.</li>
+<li><strong>Control:</strong> local and remote start/stop proven; SCADA status compared with the field; every interlock forced and seen to block and to permit.</li>
+<li><strong>Records:</strong> test results written down per fan, so a later fault can be compared with a known-good baseline.</li>
+</ul>
+
+<div class="note"><p><strong>Key lesson: never accept a utility motor on sound alone. A fan running backwards sounds busy and does nothing. Prove rotation, current and control status while the evidence is still visible — the grain will not complain on day one, but the temperature trend will, weeks later.</strong></p></div>
+
+<p>Aeration commissioning is not glamorous work. It is a meter, a checklist and the patience to prove simple things in the right order. But in a food storage plant, those simple things guard the whole purpose of the project. The silos, conveyors and substation exist so that grain arrives safely and stays safe — and staying safe is, in large part, moving air at the right time, with motors that were proven before they were trusted.</p>
+<p>How do you prove a fan is really moving air in the right direction before handover — rotation arrow, airflow measurement, current signature, or all three? I would value your practice; connect with me on LinkedIn and share it.</p>
+
+<footer>
+<p><a href="../">← Back to portfolio</a> · <a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">Connect on LinkedIn</a> · <a href="../privacy.html">Privacy Policy</a></p>
+<p>Shipan Barua is a Resident Engineer (Electrical) with 11+ years of experience in 11kV substations, MCC/LVDB panels, PLC/SCADA integration, and testing &amp; commissioning, currently at the World Bank-funded Chattogram Steel Silo Project in Bangladesh.</p>
+</footer>
+</div>
+<section style="max-width:760px;margin:2rem auto 0;border-top:1px solid #d7e3ee;padding:1rem 20px 3rem"><h2>Related articles</h2><ul><li><a href="mcc-motor-fault-finding-checks.html">MCC Motor Fault Finding</a> — The checks before you blame the PLC</li><li><a href="local-vs-remote-control-stations-plc-scada.html">Local vs Remote Control Stations</a> — When operators trust each one</li><li><a href="plc-scada-interlock-testing.html">PLC/SCADA Interlock Testing</a> — Test the whole chain, not one machine</li><li><a href="preventive-maintenance-mcc-substation-equipment.html">Preventive Maintenance for MCC and Substation Equipment</a> — Keeping proven systems proven</li></ul></section><script>
+function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,bn,ar,de,fr,hi,ur,es,pt,zh-CN,ja,ko,ru,tr,id,ms,th,vi,fa,it,nl',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'google_translate_element');}
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<style>body{top:0!important}.goog-te-banner-frame{display:none!important}#google_translate_element{display:inline-block!important;line-height:0!important}.goog-te-gadget{font-family:inherit!important;font-size:0!important;line-height:0!important}.goog-te-gadget img{display:none!important}.goog-te-gadget .goog-te-combo{margin:0!important;padding:1px 6px!important;height:26px!important;width:168px!important;border-radius:6px!important;border:1px solid #c9d6e2!important;font-size:12.5px!important;background:#fff!important;color:#1c2733!important;vertical-align:middle!important}</style>
+</body>
+</html>

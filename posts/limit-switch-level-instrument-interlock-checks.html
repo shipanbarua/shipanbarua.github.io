@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Limit Switch and Level Instrument Checks for Conveyor and Silo Interlocks — Shipan Barua</title>
+<meta name="description" content="PLC interlocks are only as trustworthy as the field devices feeding them. Limit switch mounting and contact checks, level instrument installation checks, and conveyor sequence refusal tests from the Chattogram Steel Silo Project in Bangladesh." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Limit Switch and Level Instrument Checks for Conveyor and Silo Interlocks" />
+<meta property="og:description" content="The PLC can only believe what the field tells it. How limit switches and level instruments are mounted, wired and proven before interlock testing means anything." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/limit-switch-level-instrument-interlock-checks.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/limit-switch-level-instrument-interlock-checks.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  img.inline{width:100%;border-radius:12px;margin:12px 0}
+  .caption{color:#5a6b7a;font-size:.9rem;margin-top:-6px}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Limit Switch and Level Instrument Checks for Conveyor and Silo Interlocks","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-21","image":"https://shipanbarua.github.io/posts/limit-switch-level-instrument-interlock-checks.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div style="max-width:760px;margin:0 auto;padding:8px 20px 0;text-align:right"><span style="font-size:.8rem;color:#5a6b7a">Read in your language: </span><div id="google_translate_element" style="display:inline-block;vertical-align:middle"></div></div>
+<div class="wrap">
+<h1>Limit Switch and Level Instrument Checks for Conveyor and Silo Interlocks</h1>
+<p class="meta">By Shipan Barua · Published: 21 December 2026 · Instrumentation &amp; PLC/SCADA</p>
+<img class="hero" src="limit-switch-level-instrument-interlock-checks.webp" alt="A micro limit switch with flexible conduit mounted on conveyor steelwork at height at the Chattogram Steel Silo Project" />
+<p class="caption">Real project photo: a micro limit switch and its flexible conduit mounted on conveyor steelwork high above the yard. Small device, hard interlock — if this switch lies, the PLC sequence built on it lies too.</p>
+
+<p>Every PLC interlock begins with a physical fact: a gate is closed, a chute is clear, a silo is not yet full. Field devices — limit switches, level instruments and their cables — are what turn those facts into signals. As Resident Engineer (Electrical) at the Chattogram Steel Silo Project, where more than 700 PLC I/O signals connect conveyors, silos, the jetty unloading chain and the MCC panels, I have learned that interlock testing in the control room means little until the field devices have been proven at the steel. These notes cover the limit switch and level instrument checks I insist on before a conveyor or silo interlock is called tested.</p>
+
+<h2>1. The field device is the interlock's witness</h2>
+<p>PLC logic can be perfect and still fail the plant if its witness is unreliable. A limit switch with a loose bracket reports whatever vibration tells it to report. A level instrument with a kinked sensing tube reports yesterday's level. When an interlock misbehaves during commissioning, my first walk is not to the PLC cabinet — it is to the device, with a multimeter and the loop drawing. In my experience, most "PLC problems" on material-handling plants are field-device problems wearing a PLC costume: wrong contact selection, poor actuation, water in a junction box, or a cable core landed on the wrong terminal.</p>
+<p>That is why field-device proof comes before sequence testing in my commissioning order. Each device is actuated by hand or by the real process movement, its contact or signal change is observed at the field terminals, and only then is the same change confirmed at the PLC input and on the SCADA screen. Three observations, one fact.</p>
+
+<h2>2. Limit switch mounting, actuation and contact choice</h2>
+<p>The switch in the hero photo sits on conveyor steelwork at height, reached by flexible conduit. My checks for such a device start with the bracket: rigid, correctly aligned, and positioned so the moving part actuates the switch cleanly through its operating travel without smashing past it. Overtravel matters — a switch struck too hard by its actuator will fail mechanically long before its contact rating is reached, while a switch barely touched will chatter with vibration and feed the PLC a flickering input. I actuate the device repeatedly and watch for a clean, repeatable change of state.</p>
+<p>Contact selection is a safety decision, not a wiring convenience. For a stop or protective function, I prefer the normally-closed contact arranged so that a broken wire, a loose terminal or a lost supply drives the circuit to the stop state — the failure announces itself instead of hiding. The chosen contact is proven with the meter at the terminals, not assumed from the drawing, because a switch can be perfectly wired to the wrong contact and still pass a casual continuity test. Cable entries are glanded, the conduit is supported so its weight does not hang on the switch, and the device tag matches the loop drawing and the PLC input address. On a plant with 235 local control boxes and nine Remote I/O panels, tag discipline is what makes a 2 a.m. fault findable.</p>
+
+<h2>3. Level and field instrument installation checks</h2>
+<img class="inline" src="silo-field-instrument-pneumatic-tube.webp" alt="A field instrument enclosure with display and a clear pneumatic tube connected to a probe entry on silo steelwork, with a junction box above" />
+<p class="caption">Real project photo: a field instrument mounted on silo steelwork, its clear pneumatic tube running to the probe entry and a junction box above. Mounting, tube routing and sealing decide whether the reading can be trusted.</p>
+<p>Level instruments guard the silo against overfilling and the conveyor against feeding a full or blocked destination. My installation checks are physical before they are electronic. The instrument is mounted where its sensing element truly sees the material condition it claims to measure, at the elevation the drawing intends — a level switch installed a metre low is a different interlock from the one that was designed. Sensing tubes and impulse connections are routed without kinks, sharp bends or low pockets that can trap moisture and dust, and every joint is tight, because a small leak in a sensing line reads as a level that never quite arrives.</p>
+<p>Enclosures get the same discipline as any outdoor electrical equipment: cable glands matched to the cable, entries sealed against driven rain and grain dust, and the local display readable from the walkway where an operator will actually stand. Where an instrument provides both a local indication and a signal to the PLC, the two are compared during testing. A display and a SCADA value that disagree are not a minor cosmetic issue — one of them will be believed during an abnormal night, and I want to know in advance which one is telling the truth.</p>
+
+<h2>4. Proving the chain: sequence and refusal tests</h2>
+<img class="inline" src="conveyor-gallery-sequence-testing.webp" alt="A long conveyor gallery running toward the jetty with an open chain section in the foreground and a steel silo on the left at the Chattogram Steel Silo Project" />
+<p class="caption">Real project photo: the conveyor gallery running toward the jetty, chain section in the foreground. Sequence interlocks are proven along the whole line, not at one drive.</p>
+<p>With devices proven individually, the chain is proven together. Conveyor sequences normally start from the discharge end backwards, so material never runs into a stationary downstream machine, and stop in an order that leaves the line in a safe, restartable state. I test the start permissives one by one: with a downstream machine stopped, the upstream machine must refuse to start; with a high-level or blocked-chute condition simulated at its field device, the feeding conveyor must stop or refuse. Testing the refusal is the heart of interlock work. A sequence that starts correctly has proven only half its logic.</p>
+<p>Local and remote control must agree throughout. Starting a conveyor from its local control box, stopping it from the control room, and confirming that running, stopped and tripped status match the field at every step sounds basic — and it catches reversed feedback contacts and wrong I/O addresses that no software review finds. Any mechanical adjustment made after these tests, even moving a limit switch bracket by a few millimetres, sends that device back for re-proof. Interlock records are only valid for the installation as tested.</p>
+
+<h2>5. My field-device checklist before interlock sign-off</h2>
+<ul>
+<li><strong>Mounting:</strong> bracket rigid, actuator travel clean with safe overtravel, device elevation and position as drawn.</li>
+<li><strong>Contacts and signals:</strong> fail-safe contact choice proven at the terminals; broken-wire behaviour understood and correct.</li>
+<li><strong>Cabling:</strong> cores ferruled and landed to the loop drawing, glands and conduit supported, junction boxes sealed.</li>
+<li><strong>Instruments:</strong> sensing tubes kink-free and leak-tight, local display and PLC value compared, alarm levels forced and observed.</li>
+<li><strong>Chain proof:</strong> every permissive forced at its field device; start refusals and stop propagation observed; local, PLC and SCADA status in agreement.</li>
+<li><strong>Records:</strong> device tag, PLC address and test result recorded per device, so later faults compare against a known-good baseline.</li>
+</ul>
+
+<div class="note"><p><strong>Key lesson: the PLC can only believe what the field tells it. Prove each limit switch and level instrument at the steel — mounting, contact, cable and refusal behaviour — before trusting any sequence built on their signals.</strong></p></div>
+
+<p>Field devices are humble equipment: a small switch on a bracket, a tube, a display in a steel box. But on a grain-handling plant they stand between a correct sequence and a buried conveyor or an overfilled silo. Treating their installation checks with the same seriousness as switchgear testing is not extra work. It is the work that makes every interlock above them worth believing.</p>
+<p>How do you prove a conveyor interlock on your plant — device by device at the field, or sequence first and chase the faults after? I would value your practice; connect with me on LinkedIn and share it.</p>
+
+<footer>
+<p><a href="../">← Back to portfolio</a> · <a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">Connect on LinkedIn</a> · <a href="../privacy.html">Privacy Policy</a></p>
+<p>Shipan Barua is a Resident Engineer (Electrical) with 11+ years of experience in 11kV substations, MCC/LVDB panels, PLC/SCADA integration, and testing &amp; commissioning, currently at the World Bank-funded Chattogram Steel Silo Project in Bangladesh.</p>
+</footer>
+</div>
+<section style="max-width:760px;margin:2rem auto 0;border-top:1px solid #d7e3ee;padding:1rem 20px 3rem"><h2>Related articles</h2><ul><li><a href="plc-scada-interlock-testing.html">PLC/SCADA Interlock Testing</a> — Test the whole chain, not one machine</li><li><a href="local-vs-remote-control-stations-plc-scada.html">Local vs Remote Control Stations</a> — When operators trust each one</li><li><a href="grain-unloading-ship-to-silo.html">Grain Unloading Ship to Silo</a> — The jetty-to-silo chain these interlocks protect</li><li><a href="mcc-motor-fault-finding-checks.html">MCC Motor Fault Finding</a> — The checks before you blame the PLC</li></ul></section><script>
+function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,bn,ar,de,fr,hi,ur,es,pt,zh-CN,ja,ko,ru,tr,id,ms,th,vi,fa,it,nl',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'google_translate_element');}
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<style>body{top:0!important}.goog-te-banner-frame{display:none!important}#google_translate_element{display:inline-block!important;line-height:0!important}.goog-te-gadget{font-family:inherit!important;font-size:0!important;line-height:0!important}.goog-te-gadget img{display:none!important}.goog-te-gadget .goog-te-combo{margin:0!important;padding:1px 6px!important;height:26px!important;width:168px!important;border-radius:6px!important;border:1px solid #c9d6e2!important;font-size:12.5px!important;background:#fff!important;color:#1c2733!important;vertical-align:middle!important}</style>
+</body>
+</html>

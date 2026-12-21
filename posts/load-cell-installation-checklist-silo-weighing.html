@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Load Cell Installation Checklist for Silo Weighing Systems — Shipan Barua</title>
+<meta name="description" content="A practical load cell installation checklist for silo weighing systems: mechanical mounting and load path, instrument cable preparation and screen earthing, bridge and insulation checks, weighing terminal zero and span with test weights, and PLC integration — field notes from the Chattogram Steel Silo Project." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Load Cell Installation Checklist for Silo Weighing Systems" />
+<meta property="og:description" content="A weighing system is only as honest as its load path and its cable screens. The installation and commissioning checks behind reliable silo weighing." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/load-cell-installation-checklist-silo-weighing.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/load-cell-installation-checklist-silo-weighing.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  img.inline{width:100%;border-radius:12px;margin:12px 0}
+  .caption{color:#5a6b7a;font-size:.9rem;margin-top:-6px}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Load Cell Installation Checklist for Silo Weighing Systems","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-21","image":"https://shipanbarua.github.io/posts/load-cell-installation-checklist-silo-weighing.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div style="max-width:760px;margin:0 auto;padding:8px 20px 0;text-align:right"><span style="font-size:.8rem;color:#5a6b7a">Read in your language: </span><div id="google_translate_element" style="display:inline-block;vertical-align:middle"></div></div>
+<div class="wrap">
+<h1>Load Cell Installation Checklist for Silo Weighing Systems</h1>
+<p class="meta">By Shipan Barua · Published: 21 December 2026 · Instrumentation &amp; Commissioning</p>
+<img class="hero" src="load-cell-installation-checklist-silo-weighing.webp" alt="Silo discharge hoppers above blue weighing and batching units on a gallery walkway inside the silo building at the Chattogram Steel Silo Project" />
+<p class="caption">Real project photo: discharge hoppers above the weighing units inside the silo building at the Chattogram Steel Silo Project. The load cells carry the weigh hopper between these structures — and everything they report depends on how honestly that load reaches them.</p>
+
+<p>In a grain silo, weighing is money and food security at the same time. Every tonne received from a ship, stored, and later issued is accounted through weighing systems, so a load cell installation checklist is not paperwork — it is the difference between a weight the plant can trust and a number nobody believes. I am Resident Engineer (Electrical) at the World Bank-funded Chattogram Steel Silo Project, a 114,300 MT steel silo facility where weighing controllers, field instruments and the PLC/SCADA system work as one chain. These are the installation and commissioning checks I apply to silo weighing systems before anyone calls a reading final.</p>
+
+<h2>1. Mechanical mounting: give the load cell one honest load path</h2>
+<p>A load cell measures only the force that actually passes through it. If the weigh hopper also rests partly on a pipe, a cable tray, a stiff flexible connection or a misaligned support, part of the weight bypasses the cells and the reading is wrong in a way no calibration can fully repair. My first checks are mechanical: mounting surfaces clean and level, load introduction hardware fitted as the manufacturer intends, shipping and transport restraints removed, and the hopper free to move only in the direction the cells are meant to measure. Side loads and twisting loads are the quiet enemies here.</p>
+<p>One warning from our own units deserves respect: load cells are marked not to be welded on or near. Welding current through a cell, or heat from welding on its mounting, can damage the strain gauges inside permanently. Any structural welding near a weighing unit is planned before the cells are fitted, or the cells come out first. That single discipline prevents a failure that looks electrical but was decided by a welding machine.</p>
+
+<h2>2. Instrument cable preparation and screen earthing</h2>
+<img class="inline" src="load-cell-instrument-cable-cores.webp" alt="A hand holding the stripped coloured cores of a screened instrument cable ready for termination at the Chattogram Steel Silo Project" />
+<p class="caption">Real project photo: stripped cores of a screened instrument cable ready for termination. Small conductors, small signals — preparation quality decides signal quality.</p>
+<p>Load cell signals are millivolts. The cable work therefore gets the same respect as a protection circuit. I check that the correct screened instrument cable is used, that cores are identified by colour and ferrule before termination, and that excitation and signal pairs are not mixed up in the summing junction box. Where the system uses sense wires to compensate for cable resistance, they must be landed as designed — a six-wire cell wired as four-wire throws away the compensation the designer paid for.</p>
+<p>Screen earthing follows one rule: earth the screen at one end only, normally at the instrument or panel end, and insulate it at the field end so it cannot pick up a second earth path. A screen earthed at both ends becomes a conductor for circulating currents, and the weighing terminal will faithfully display the resulting noise as weight movement. Instrument cables also stay segregated from power cables in trays and ducts; a load cell cable laid against a motor feeder is an invitation to unstable readings every time the motor starts.</p>
+
+<h2>3. Electrical checks before the terminal is powered</h2>
+<p>Before power is applied, each load cell gets simple electrical proof. The bridge resistance between excitation and signal terminals is measured and compared with the value on the cell's data sheet; a cell that reads open circuit or far from its expected resistance is investigated on the bench, not discovered after the hopper is loaded. Polarity is proven core by core against the wiring diagram, because one reversed signal pair in a multi-cell summing box makes the total wrong while every individual cell looks healthy.</p>
+<p>Insulation testing needs care around electronics. A high-voltage insulation tester applied to a cable still connected to a weighing terminal or PLC analog card can damage the very input it is meant to prove. My practice is to test cable insulation with the electronics disconnected, at a voltage the cable and cell manufacturer allow, and record the result. The point of the test is confidence in the cable — not a repair bill for the terminal.</p>
+
+<h2>4. Zero, span and test weights at the weighing terminal</h2>
+<img class="inline" src="silo-weighing-terminal-test-weights.webp" alt="A silo weighing terminal showing 2822 kg with Upper Garner and Weigh Hopper status lamps and Test Weights and Mode selector switches" />
+<p class="caption">Real project photo: a weighing terminal reading 2,822 kg, with Upper Garner and Weigh Hopper status lamps and the Test Weights selector. Calibration is proven here, with known weights — not assumed from a stable-looking display.</p>
+<p>With the hopper empty and mechanically free, zero is set and then watched. A zero that drifts in still air is telling a story — mechanical binding, moisture in a junction box, or electrical noise — and I want that story explained before span calibration hides it. Span is then proven with known test weights, lowered and raised through the terminal's test-weight function where fitted, and the reading is checked for repeatability: the same weight must give the same reading, load after load. Where several cells share one hopper, a shift or corner check — placing the test load at different positions — confirms that no single cell is carrying more or less than its share.</p>
+<p>Legal verification is a separate step from commissioning calibration. On this project, silo weighing verification with the national standards authority followed its own witnessed procedure, which I have described in a separate article. Commissioning checks make the system correct; verification makes it legally trusted. Both matter, and neither substitutes for the other.</p>
+
+<h2>5. PLC integration, alarms and records</h2>
+<p>The final proof is integration. Weighing values and status signals must arrive at the PLC/SCADA system correctly scaled, with alarms for overload, underload and signal failure behaving as designed. On a plant with more than 700 PLC I/O signals, a weighing value scaled wrongly in the PLC can look perfectly reasonable on screen while being consistently wrong — so the terminal reading and the SCADA reading are compared side by side at zero, at a test weight, and during a real transfer. Trends are checked too: a weight trend that steps or wanders without material movement is a fault to chase, not a display to tolerate.</p>
+<ul>
+<li><strong>Mounting:</strong> level, clean load path; restraints removed; no welding on or near fitted cells; hopper free of side loads.</li>
+<li><strong>Cable:</strong> correct screened cable, ferruled cores, sense wires landed, screen earthed at one end only, segregation from power cables.</li>
+<li><strong>Electrical proof:</strong> bridge resistance against data sheet, polarity proven, insulation tested with electronics disconnected.</li>
+<li><strong>Calibration:</strong> stable zero explained before adjustment, span proven with test weights, repeatability and corner checks recorded.</li>
+<li><strong>Integration:</strong> terminal and SCADA readings compared at several loads; alarms forced and observed; baseline records filed per weighing unit.</li>
+</ul>
+
+<div class="note"><p><strong>Key lesson: a load cell cannot report a load that never reaches it, and cannot ignore noise that its cable invites in. Prove the mechanical load path and the screen earthing first — calibration only adjusts a system that installation has already made honest.</strong></p></div>
+
+<p>Weighing systems rarely fail loudly. They drift, they wander, they read a little low on humid mornings — and each small dishonesty compounds across thousands of tonnes. The checks above are not difficult, but they must happen in order, before grain and commercial pressure make them inconvenient. Done properly, the terminal becomes the most boring instrument in the plant: a number that simply tells the truth.</p>
+<p>How do you prove a silo weighing system before handover — test weights, material tests, corner checks, or all of them? I would value your practice; connect with me on LinkedIn and share it.</p>
+
+<footer>
+<p><a href="../">← Back to portfolio</a> · <a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">Connect on LinkedIn</a> · <a href="../privacy.html">Privacy Policy</a></p>
+<p>Shipan Barua is a Resident Engineer (Electrical) with 11+ years of experience in 11kV substations, MCC/LVDB panels, PLC/SCADA integration, and testing &amp; commissioning, currently at the World Bank-funded Chattogram Steel Silo Project in Bangladesh.</p>
+</footer>
+</div>
+<section style="max-width:760px;margin:2rem auto 0;border-top:1px solid #d7e3ee;padding:1rem 20px 3rem"><h2>Related articles</h2><ul><li><a href="bsti-calibration-verification-silo.html">BSTI Calibration Verification for Silo Weighing</a> — When commissioning meets legal metrology</li><li><a href="plc-scada-interlock-testing.html">PLC/SCADA Interlock Testing</a> — Test the whole chain, not one machine</li><li><a href="fat-vs-sat-electrical-testing.html">FAT vs SAT Electrical Testing</a> — What to actually check at acceptance</li><li><a href="grain-unloading-ship-to-silo.html">Grain Unloading Ship to Silo</a> — Where every weighed tonne begins</li></ul></section><script>
+function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,bn,ar,de,fr,hi,ur,es,pt,zh-CN,ja,ko,ru,tr,id,ms,th,vi,fa,it,nl',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'google_translate_element');}
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<style>body{top:0!important}.goog-te-banner-frame{display:none!important}#google_translate_element{display:inline-block!important;line-height:0!important}.goog-te-gadget{font-family:inherit!important;font-size:0!important;line-height:0!important}.goog-te-gadget img{display:none!important}.goog-te-gadget .goog-te-combo{margin:0!important;padding:1px 6px!important;height:26px!important;width:168px!important;border-radius:6px!important;border:1px solid #c9d6e2!important;font-size:12.5px!important;background:#fff!important;color:#1c2733!important;vertical-align:middle!important}</style>
+</body>
+</html>

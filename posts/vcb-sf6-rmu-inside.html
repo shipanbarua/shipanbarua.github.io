@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>VCB and SF6 RMU: Inside the Cable and VT Compartments — Shipan Barua</title>
+<meta name="description" content="What a VCB is, how vacuum arc quenching works, and what sits inside an SF6 RMU: 630A elbow terminations, ring CTs, CBCT, VT compartment and HV HRC fuses, with real site photos." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="VCB and SF6 RMU: Inside the Compartments" />
+<meta property="og:description" content="Real photos inside an 11kV SF6 RMU: elbow terminations, ring CTs, CBCT, VT and HRC fuses, plus the protection chain from fault to VCB trip." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/vcb-sf6-rmu-inside.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/vcb-sf6-rmu-inside.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  .caption{color:#5a6b7a;font-size:.9rem;margin-top:-6px}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  .video{position:relative;padding-bottom:56.25%;height:0;margin:16px 0}
+  .video iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0;border-radius:12px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"VCB and SF6 RMU: Inside the Compartments","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-22","image":"https://shipanbarua.github.io/posts/vcb-sf6-rmu-inside.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div style="max-width:760px;margin:0 auto;padding:8px 20px 0;text-align:right"><span style="font-size:.8rem;color:#5a6b7a">Read in your language: </span><div id="google_translate_element" style="display:inline-block;vertical-align:middle"></div></div>
+<div class="wrap">
+<h1>VCB and SF6 RMU: Inside the Cable and VT Compartments</h1>
+<p class="meta">By Shipan Barua · Published: 22 December 2026 · Switchgear &amp; Protection</p>
+<img class="hero" src="vcb-sf6-rmu-inside.webp" alt="Inside an SF6 RMU cable compartment: three plug-in elbow terminations on red HT cables with ring CTs below" />
+<p class="caption">Real site photo: the cable compartment of an SF6 RMU — three plug-in elbow terminations, ring CTs on the cables, and the CBCT below.</p>
+
+<p>If the VCB does not trip, the fault current does not stop. That one sentence is why switchgear deserves respect. In our Power Pathshala video this week I opened up an SF6 RMU with real site photos. This article walks through the same compartments in writing: what a VCB is, what sits in the cable compartment, what the VT compartment does, and how the whole protection chain works from fault to trip.</p>
+
+<h2>1. What a VCB is</h2>
+<p>VCB means Vacuum Circuit Breaker. Its contacts separate inside a sealed vacuum bottle. An arc cannot sustain itself in vacuum, so at current zero crossing the arc extinguishes quickly. That is the core strength of the VCB at 11kV: fast arc quenching with relatively low contact wear. Compare the family: a VCB quenches in vacuum, an SF6 breaker uses SF6 gas for insulation and quenching, and an ACB quenches in air, mostly on the LV side.</p>
+
+<h2>2. The cable compartment</h2>
+<p>An RMU — Ring Main Unit — is a compact panel where cable connection, switching and protection live together. In the photo above, three plug-in elbow terminations connect the HT cables directly to the panel bushings. These are 630A class terminations; the rating must match the cable size and load. On each cable you can see a ring CT, which measures current and sends the signal to the protection relay. Below them sits the larger CBCT, which watches all three phases together to detect earth faults. At the bottom, the earth bar collects the cable screen and panel body earthing.</p>
+
+<h2>3. The VT compartment and HRC fuses</h2>
+<img class="hero" src="vcb-vt-compartment-hrc-fuse.webp" alt="VT compartment of an RMU: red epoxy bushings, R Y B busbar connections, cast-resin VT and HV HRC fuses" />
+<p class="caption">Real site photo: VT compartment with red epoxy bushings, phase busbar connections and HV HRC fuses.</p>
+<p>VT means Voltage Transformer. It steps 11kV down to a small measurable voltage for meters and relays. Before the VT sit HV HRC fuses: if the VT develops a fault, the fuse blows and protects the busbar. Remember the difference candidates mix up in interviews — a fuse works once and must be replaced, while a VCB can trip and close again and again on relay command. Their protection roles are different, and a good panel uses both where each belongs.</p>
+
+<h2>4. The protection chain</h2>
+<p>Protection is a chain, not a device. A fault occurs; the CTs sense it; the relay decides based on its settings; the trip circuit energises the trip coil; the VCB opens. If any link fails — a loose trip wire, a weak trip supply, a wrong relay setting — the breaker stays closed on a fault. That is why commissioning tests the whole chain from relay to trip coil, not just the relay alone. It is also why SF6 pressure gauges need regular checks: low pressure weakens both insulation and interrupting capacity.</p>
+
+<h2>5. Interview points worth keeping</h2>
+<p>VCB rating means rated voltage, rated current and short-circuit breaking capacity together — never quote one alone. A vacuum integrity test confirms the bottle still holds its vacuum; without vacuum, the arc will not quench. And on SF6 panels, pressure checks are routine discipline, not optional reading.</p>
+
+<div class="video"><iframe src="https://www.youtube.com/embed/0NeUUCZDZ0U" title="VCB কী, কীভাবে কাজ করে? | SF6 RMU-র ভেতরে আসল ছবি" allowfullscreen loading="lazy"></iframe></div>
+<p class="caption">Watch the Bangla video on Power Pathshala: <a href="https://youtu.be/0NeUUCZDZ0U">VCB কী, কীভাবে কাজ করে? SF6 RMU-র ভেতরে আসল ছবি</a>.</p>
+
+<div class="note"><p><strong>Key lesson: protection is a chain — CT, relay, trip circuit and VCB must all be right, or none of it works. Test the whole chain, check SF6 pressure, and know what each compartment in your RMU actually does.</strong></p></div>
+
+<p>Does your plant use VCB or SF6 switchgear? Connect with me on LinkedIn and tell me what you see most. For the wider substation picture, see <a href="inside-11kv-substation-rmu-transformers-mcc-pfi-scada.html">Inside an 11kV Substation: RMU, Transformers, MCC, PFI and SCADA</a>.</p>
+
+<footer>
+<p><a href="../">← Back to portfolio</a> · <a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">Connect on LinkedIn</a> · <a href="../privacy.html">Privacy Policy</a></p>
+<p>Shipan Barua is a Resident Engineer (Electrical) with 11+ years of experience in 11kV substations, MCC/LVDB panels, PLC/SCADA integration, and testing &amp; commissioning, currently at the World Bank-funded Chattogram Steel Silo Project in Bangladesh.</p>
+</footer>
+</div>
+</body>
+</html>

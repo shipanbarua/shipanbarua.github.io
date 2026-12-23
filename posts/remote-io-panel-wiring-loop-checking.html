@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Remote I/O Panel Wiring and Loop Checking: Proving 700+ PLC Signals — Shipan Barua</title>
+<meta name="description" content="Remote I/O panel wiring and loop checking from the Chattogram Steel Silo Project: I/O list agreement, cable entry and ferrule discipline, device-to-screen loop proof and refusal tests across 700+ PLC/SCADA signals." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Remote I/O Panel Wiring and Loop Checking: Proving 700+ PLC Signals" />
+<meta property="og:description" content="A Remote I/O panel is where 700 signals become one system. Wiring discipline and honest loop checking decide how commissioning feels." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/remote-io-panel-wiring-loop-checking.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/remote-io-panel-wiring-loop-checking.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  .caption{color:#5a6b7a;font-size:.9rem;margin-top:-6px}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Remote I/O Panel Wiring and Loop Checking: Proving 700+ PLC Signals","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-23","image":"https://shipanbarua.github.io/posts/remote-io-panel-wiring-loop-checking.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div style="max-width:760px;margin:0 auto;padding:8px 20px 0;text-align:right"><span style="font-size:.8rem;color:#5a6b7a">Read in your language: </span><div id="google_translate_element" style="display:inline-block;vertical-align:middle"></div></div>
+<div class="wrap">
+<h1>Remote I/O Panel Wiring and Loop Checking: Proving 700+ PLC Signals</h1>
+<p class="meta">By Shipan Barua · Published: 23 December 2026 · PLC/SCADA & Commissioning</p>
+<img class="hero" src="remote-io-panel-wiring-loop-checking.webp" alt="Open Remote I/O panel on an elevated platform at the Chattogram Steel Silo Project, field cable bundle at the bottom and terminations in progress inside" />
+<p class="caption">Real project photo: a Remote I/O panel open during wiring on an elevated platform at the Chattogram Steel Silo Project, field cables arriving at the bottom. This stage decides how commissioning will feel.</p>
+
+<p>A Remote I/O panel looks quiet from outside. Inside, it is where a plant either becomes one system or stays a collection of motors, switches and instruments that happen to share a building. At the Chattogram Steel Silo Project, where I work as Resident Engineer (Electrical), the PLC/SCADA system carries more than 700 I/O signals through 9 Remote I/O panels, 5 MCC panels and 235 Local Control Boxes. Remote I/O panel wiring and loop checking is the work that makes those numbers real. If the wiring discipline is weak, commissioning becomes a search party. If it is strong, every signal can be proven one by one, calmly, with a record.</p>
+<h2>1. Start with the I/O list, not with the cable bundle</h2>
+<p>Before a single core is landed, the I/O list, the panel drawing and the field device list must agree. Tag number, signal type, terminal number and cable number should tell the same story in all three places. On a plant this size, one shifted terminal row can move a whole group of signals to the wrong equipment. My check is simple and strict: pick signals at random from the I/O list and find them on the drawing, then find the same tag on the field device. If any of the three disagrees, wiring stops until the documents are corrected. It is much cheaper to fix paper than to re-land hundreds of cores.</p>
+<h2>2. Cable entry and dressing decide how the panel ages</h2>
+<p>The photo above shows a stage every commissioning engineer recognises: the panel open on an elevated platform, field cables arriving in a bundle at the bottom, terminations in progress inside. This is where quality is decided. Cables need a planned entry, glands or sealing that keep dust and moisture out, and enough dressing space so cores reach their terminals without strain. Power, control and instrument cables should keep their separation inside the panel as well as in the tray. Spare cores must be identified and parked safely, not cut short and forgotten, because a spare core with a ferrule is a future repair that takes minutes instead of a shutdown.</p>
+<h2>3. Ferrules and terminal discipline are the real documentation</h2>
+<p>Drawings get revised. Ferrules stay with the wire. Every core should carry its ferrule at both ends, matching the drawing, readable without pulling the wire out of the duct. Terminal screws need proper tightness — a loose control terminal does not fail on the day of testing; it fails months later, at night, as an intermittent trip that nobody can reproduce. I also check that terminal bridges, fuses and isolators match the drawing, and that the panel's internal power supplies and network switches are labelled with their source. When a fault comes, the first question is always where the power comes from, and the panel should answer it without a phone call.</p>
+<h2>4. Loop checking: prove the whole path, device to screen</h2>
+<p>A loop check is not a continuity beep. For a digital input, operate the actual field device — press the pushbutton, move the limit switch, change the selector — and watch the input change at the panel and on the SCADA screen with the correct tag and text. For an output, command from the system and confirm the correct contactor, lamp or solenoid responds, and only that one. For analogue signals, compare the field value, the panel reading and the screen value; a level or weight that is wrong by a scaling factor will pass a continuity test and still mislead operators for years. Each loop gets recorded as tested, with the date and the names of who tested and who witnessed. With 700-plus signals, memory is not a record system.</p>
+<h2>5. Refusal and failure tests finish the job</h2>
+<p>The last step is to test what should not happen. Break a signal wire in a controlled way and confirm the system reports a fault instead of showing a frozen healthy state. Switch off a Remote I/O panel supply and confirm the control room sees the loss clearly. Try to start equipment against an interlock and confirm it refuses. These tests feel uncomfortable, but they are the difference between a system that displays information and a system that protects a process. A grain plant with conveyors, hoppers and a jetty unloader cannot afford a screen that stays green while the field has gone silent.</p>
+<div class="note"><strong>Key lesson:</strong> Remote I/O wiring quality is invisible on handover day and priceless on the first fault night. Ferrules, separation, tight terminals and a signed loop record turn 700 signals from a risk into an asset.</div>
+<p>Good loop checking is slow, methodical work, and it rarely gets photographed for progress reports. But every smooth start-up I have seen was built on exactly this patience at panels like the one in the photo.</p>
+<p>How do you record loop checks on your projects — paper sheets per panel, a spreadsheet per signal, or test software? Connect with me on LinkedIn and share what has worked for you.</p>
+
+<footer>
+<p><a href="../">← Back to portfolio</a> · <a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">Connect on LinkedIn</a> · <a href="../privacy.html">Privacy Policy</a></p>
+<p>Shipan Barua is a Resident Engineer (Electrical) with 11+ years of experience in 11kV substations, MCC/LVDB panels, PLC/SCADA integration, and testing &amp; commissioning, currently at the World Bank-funded Chattogram Steel Silo Project in Bangladesh.</p>
+</footer>
+</div>
+<section style="max-width:760px;margin:2rem auto 0;border-top:1px solid #d7e3ee;padding:1rem 20px 3rem"><h2>Related articles</h2><ul><li><a href="plc-scada-interlock-testing.html">PLC/SCADA Interlock Testing</a> — Test the whole chain, not one machine</li><li><a href="field-hmi-installation-checks-plc-scada.html">Field HMI Installation Checks</a> — Making field status trustworthy</li><li><a href="limit-switch-level-instrument-interlock-checks.html">Limit Switch and Level Instrument Checks</a> — Field devices that guard the sequence</li></ul></section><script>
+function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,bn,ar,de,fr,hi,ur,es,pt,zh-CN,ja,ko,ru,tr,id,ms,th,vi,fa,it,nl',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'google_translate_element');}
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>

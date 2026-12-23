@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Field HMI Installation Checks in a PLC/SCADA Plant: Mounting, Cabling and Status Proof — Shipan Barua</title>
+<meta name="description" content="Field HMI installation checks from the Chattogram Steel Silo Project: mounting height and glare, cable routing beside tray, power and network proof, and making field status agree with the control room in a PLC/SCADA plant." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Field HMI Installation Checks in a PLC/SCADA Plant: Mounting, Cabling and Status Proof" />
+<meta property="og:description" content="Mounting the screen is the easy part. Making a field HMI readable, reachable and trustworthy where the work happens is the real job." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/field-hmi-installation-checks-plc-scada.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/field-hmi-installation-checks-plc-scada.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  .caption{color:#5a6b7a;font-size:.9rem;margin-top:-6px}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Field HMI Installation Checks in a PLC/SCADA Plant: Mounting, Cabling and Status Proof","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-23","image":"https://shipanbarua.github.io/posts/field-hmi-installation-checks-plc-scada.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div style="max-width:760px;margin:0 auto;padding:8px 20px 0;text-align:right"><span style="font-size:.8rem;color:#5a6b7a">Read in your language: </span><div id="google_translate_element" style="display:inline-block;vertical-align:middle"></div></div>
+<div class="wrap">
+<h1>Field HMI Installation Checks in a PLC/SCADA Plant: Mounting, Cabling and Status Proof</h1>
+<p class="meta">By Shipan Barua · Published: 23 December 2026 · PLC/SCADA &amp; Commissioning</p>
+<img class="hero" src="field-hmi-installation-checks-plc-scada.webp" alt="Field HMI panel mounted between steel bracing members with wire-mesh cable tray and bundled cables to the left at the Chattogram Steel Silo Project" />
+<p class="caption">Real project photo: a field HMI mounted on the steelwork at the Chattogram Steel Silo Project, cable tray and bundled cables to the left, screen still dark during installation. This is the stage where the small decisions are made.</p>
+
+<p>A control room screen is comfortable. A field HMI has a harder job. It has to be read standing on steel grating, in dust, in bright light through a cladding gap, often by an operator who is also watching a conveyor, a hopper or a loading point. At the Chattogram Steel Silo Project, where I work as Resident Engineer (Electrical) on a plant with 5 MCC panels, 9 Remote I/O panels and more than 700 PLC/SCADA signals, field HMIs sit between the process and the people running it. Installing one well is not a mounting exercise. It is a small commissioning job of its own.</p>
+
+<h2>1. Position first: can the operator actually use it?</h2>
+<p>The first check is not electrical at all. Stand where the operator will stand. Is the screen at a height that can be read and touched without stretching or bending? Does light fall across it at the time of day the equipment runs hardest? In the photo above, the HMI sits inside the steel bracing, protected from passing traffic, but that kind of position has to be proven from the walkway, not from the drawing. A screen that is shaded at 9 in the morning can be unreadable at noon. I also check what the operator needs to see at the same moment — the equipment itself should be visible from the screen, or the HMI becomes a reason to turn your back on the process.</p>
+
+<h2>2. Mounting on steelwork without creating tomorrow's fault</h2>
+<p>Field panels on a steel structure live with vibration. Conveyors, fans and loading equipment all pass movement into the frame. Mounting rails and fixings need to be tight, square and supported so the enclosure does not work loose over months of running. I check that the door or front frame opens fully for maintenance, that nothing in the bracing blocks cable entry, and that the enclosure sealing is not defeated by the way cables enter it. A neat installation that cannot be opened safely later is not finished work.</p>
+
+<h2>3. Cabling beside the tray: power, network and segregation</h2>
+<p>In the photo, the tray and the cable bundle run down the left side, and the HMI cables are still being dressed below the panel. That stage decides a lot. Power and network cables should arrive by a planned route, with bend radius respected and enough slack to re-terminate once without replacing the run. Communication cable should not be lashed tight against power cables for a long parallel run just because the tray is convenient. Every core and cable gets its ferrule or label before the cover closes, because the person fault-finding at midnight will trust those labels. Loose tails hanging below a panel, as seen during installation, must end up dressed, supported and protected from being caught by passing work.</p>
+
+<h2>4. Power and network proof, not assumptions</h2>
+<p>Before the screen is trusted, prove its supplies. Measure the incoming voltage at the panel, not only at the source. Confirm the protective device feeding it is the one on the drawing and that it is labelled at both ends. For the network side, a link light is a start, not a proof: the HMI must load the correct project, show live values that change, and recover cleanly after a power interruption. I have seen screens that display a perfect graphic with frozen values. That is worse than a dark screen, because a dark screen at least tells the truth.</p>
+
+<h2>5. Status agreement: field, HMI and control room</h2>
+<p>The final proof is agreement. Start or stop the equipment from the field, and watch the local indication, the field HMI and the control room SCADA tell the same story at the same time. Change a selector from local to remote and confirm every screen reports the change. Raise a test alarm or simulate a trip condition where the procedure allows it, and check the alarm text is understandable to an operator, not only to the programmer who wrote it. With hundreds of signals on a plant like this, tag naming and alarm wording are part of electrical commissioning, whether we like it or not.</p>
+
+<div class="note"><strong>Key lesson:</strong> mounting the screen is the easy part. A field HMI earns its place when an operator can read it in real light, reach it safely, and trust that what it shows matches the equipment in front of them and the control room behind them.</div>
+
+<p>Field devices are where automation meets people. Get the position, the cabling and the status proof right during installation, and the HMI quietly helps every shift. Get them wrong, and operators learn to ignore the screen — and an ignored screen is money spent to create doubt.</p>
+<p>How do you prove a field HMI before handover — glare check at midday, frozen-value test, alarm wording review with operators, or all of them? I would value your practice; connect with me on LinkedIn and share it.</p>
+
+<footer>
+<p><a href="../">← Back to portfolio</a> · <a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">Connect on LinkedIn</a> · <a href="../privacy.html">Privacy Policy</a></p>
+<p>Shipan Barua is a Resident Engineer (Electrical) with 11+ years of experience in 11kV substations, MCC/LVDB panels, PLC/SCADA integration, and testing &amp; commissioning, currently at the World Bank-funded Chattogram Steel Silo Project in Bangladesh.</p>
+</footer>
+</div>
+<section style="max-width:760px;margin:2rem auto 0;border-top:1px solid #d7e3ee;padding:1rem 20px 3rem"><h2>Related articles</h2><ul><li><a href="local-vs-remote-control-stations-plc-scada.html">Local vs Remote Control Stations</a> — When operators trust each one</li><li><a href="plc-scada-interlock-testing.html">PLC/SCADA Interlock Testing</a> — Test the whole chain, not one machine</li><li><a href="limit-switch-level-instrument-interlock-checks.html">Limit Switch and Level Instrument Checks</a> — Field devices that guard the sequence</li><li><a href="mcc-motor-fault-finding-checks.html">MCC Motor Fault Finding</a> — The checks before you blame the PLC</li></ul></section><script>
+function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,bn,ar,de,fr,hi,ur,es,pt,zh-CN,ja,ko,ru,tr,id,ms,th,vi,fa,it,nl',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'google_translate_element');}
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<style>body{top:0!important}.goog-te-banner-frame{display:none!important}#google_translate_element{display:inline-block!important;line-height:0!important}.goog-te-gadget{font-family:inherit!important;font-size:0!important;line-height:0!important}.goog-te-gadget img{display:none!important}.goog-te-gadget .goog-te-combo{margin:0!important;padding:1px 6px!important;height:26px!important;width:168px!important;border-radius:6px!important;border:1px solid #c9d6e2!important;font-size:12.5px!important;background:#fff!important;color:#1c2733!important;vertical-align:middle!important}</style>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Motor Overload Relay Setting and Starter Checks: Protecting the Motor, Not the Schedule — Shipan Barua</title>
+<meta name="description" content="Motor overload relay setting and starter checks from the Chattogram Steel Silo Project: nameplate-based settings, contactor and MCB ratings, phase-failure proof and loaded current records." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Motor Overload Relay Setting and Starter Checks: Protecting the Motor, Not the Schedule" />
+<meta property="og:description" content="Set from the nameplate, proven under load, recorded against the tag — how starter protection should be commissioned." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/motor-overload-relay-setting-starter-checks.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/motor-overload-relay-setting-starter-checks.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  .caption{color:#5a6b7a;font-size:.9rem;margin-top:-6px}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Motor Overload Relay Setting and Starter Checks: Protecting the Motor, Not the Schedule","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-24","image":"https://shipanbarua.github.io/posts/motor-overload-relay-setting-starter-checks.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div style="max-width:760px;margin:0 auto;padding:8px 20px 0;text-align:right"><span style="font-size:.8rem;color:#5a6b7a">Read in your language: </span><div id="google_translate_element" style="display:inline-block;vertical-align:middle"></div></div>
+<div class="wrap">
+<h1>Motor Overload Relay Setting and Starter Checks: Protecting the Motor, Not the Schedule</h1>
+<p class="meta">By Shipan Barua · Published: 24 December 2026 · Motors &amp; Commissioning</p>
+<img class="hero" src="motor-overload-relay-setting-starter-checks.webp" alt="Motor starter panel interior with two contactors, MCBs, red control wiring and a motor protection relay at the Chattogram Steel Silo Project" />
+<p class="caption">Real project photo: a starter panel interior — contactors and MCBs on the top rail, motor protection relay at lower left, ferruled red wiring throughout. Every rating in this frame must agree with the motor it feeds.</p>
+
+<p>A motor rarely fails without warning. More often, the warning was sitting in the starter panel for months — an overload relay set from a catalogue instead of the motor nameplate, a contactor one size too small, a phase-failure relay nobody tested. At the Chattogram Steel Silo Project, where I work as Resident Engineer (Electrical), hundreds of motors drive conveyors, fans, pumps and bagging equipment through 5 MCC panels and 235 Local Control Boxes. Motor overload relay setting and starter checks are small work with large consequences: set them honestly and the motor is protected; guess them and you either get nuisance trips or a burnt winding.</p>
+<h2>1. The nameplate is the setting document</h2>
+<p>Every overload setting starts at the motor itself, not at the panel schedule. Full-load current, voltage, speed and service factor come from the nameplate of the installed motor, because motors get substituted during procurement and the schedule does not always follow. I compare three numbers before touching a dial: the nameplate current, the feeder schedule current, and the cable size actually installed. If they disagree, that disagreement is the first finding to close. Setting a relay to a schedule value for a different motor is protection on paper only.</p>
+<h2>2. Setting the overload relay without creating nuisance trips</h2>
+<p>The relay dial should sit at the motor full-load current, adjusted only where the manufacturer and the duty justify it — for example where a known starting condition or service factor applies. The common site mistake is turning the dial up after the first trip to make the problem go away. A trip is information. Before raising any setting, I want the running current measured with a clamp meter under real load, the three phase currents compared for balance, and the mechanical side checked: a conveyor running heavy because of a misaligned belt will keep tripping a correctly set relay, and raising the dial simply transfers the damage into the motor. The photo at the top shows a starter panel interior — contactors, MCBs and a motor protection relay in one enclosure. Every device in that frame has a setting or a rating that must agree with the motor it feeds.</p>
+<h2>3. Contactor and MCB checks that take five minutes</h2>
+<p>A starter is a chain, and each link has a rating. The contactor utilisation category and current rating must suit motor duty, not just resistive load. The MCB or fuse must protect the cable and clear a short circuit without tripping on normal starting current. I check that control fuses match the drawing, that auxiliary contacts used for PLC status and interlocking actually change state with the contactor, and that terminals are tight — a loose power terminal heats under load and can look exactly like an overload problem. Ferrules and labels matter here too: the next engineer opening this panel at night should be able to identify every core without guessing.</p>
+<img class="hero" src="local-control-panel-overload-relay.webp" alt="Local control panel interior with MCBs, a contactor with overload relay, phase-failure relay and labelled terminal blocks at the Chattogram Steel Silo Project" />
+<p class="caption">Real project photo: inside a local control panel — MCBs on the top rail, contactor with its overload relay at upper right, phase-failure relay at lower left, and numbered terminals below.</p>
+<h2>4. Phase failure and single-phasing protection</h2>
+<p>The second photo shows a local control panel with a phase-failure relay beside the starter devices. Losing one phase while a motor runs is one of the fastest ways to destroy it: current in the remaining phases rises sharply and heating follows. This relay must be proven, not assumed. During commissioning I verify its wiring against the drawing, confirm its indicating state is healthy with all phases present, and test the trip path so the contactor actually drops out when the relay operates. A protection device that has never been made to trip is a decoration.</p>
+<h2>5. Prove it under load, then write it down</h2>
+<p>Final proof is a loaded run. Measure each phase current, compare it with the relay setting and the nameplate, listen to the motor, and check starter temperature after sustained running. Then record the as-left setting against the motor tag in the commissioning file. Months later, when someone asks why a relay is set where it is, the answer should be a record, not a memory. On a plant with this many starters, that record is what separates maintenance from archaeology.</p>
+<div class="note"><strong>Key lesson:</strong> An overload relay set from the nameplate, proven by a loaded current measurement and recorded against the motor tag, protects the motor. A dial turned up to stop trips protects only the schedule.</div>
+<p>Starter panels are unglamorous, and that is exactly why their settings deserve respect. Most motor failures I have investigated were announced in advance by a device somebody had adjusted instead of understood.</p>
+<p>How do you record as-left overload settings on your projects — panel schedule markup, commissioning sheet, or asset register? Connect with me on LinkedIn and share your practice.</p>
+
+<footer>
+<p><a href="../">← Back to portfolio</a> · <a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">Connect on LinkedIn</a> · <a href="../privacy.html">Privacy Policy</a></p>
+<p>Shipan Barua is a Resident Engineer (Electrical) with 11+ years of experience in 11kV substations, MCC/LVDB panels, PLC/SCADA integration, and testing &amp; commissioning, currently at the World Bank-funded Chattogram Steel Silo Project in Bangladesh.</p>
+</footer>
+</div>
+<section style="max-width:760px;margin:2rem auto 0;border-top:1px solid #d7e3ee;padding:1rem 20px 3rem"><h2>Related articles</h2><ul><li><a href="mcc-motor-fault-finding-checks.html">MCC Motor Fault-Finding Checks</a> — Before blaming the PLC</li><li><a href="conveyor-drive-motor-commissioning-checks.html">Conveyor Drive Motor Commissioning Checks</a> — Rotation, load and interlocks</li><li><a href="motor-current-measurement-clamp-meter.html">Motor Current Measurement with a Clamp Meter</a> — Reading the load honestly</li></ul></section><script>
+function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,bn,ar,de,fr,hi,ur,es,pt,zh-CN,ja,ko,ru,tr,id,ms,th,vi,fa,it,nl',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'google_translate_element');}
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MCC Panel Metering Checks Before Load Transfer: Lit Lamps Are Not Proof — Shipan Barua</title>
+<meta name="description" content="MCC panel metering checks before load transfer from the Chattogram Steel Silo Project: voltage and rotation proof, CT ratio and polarity, derived-value sanity, feeder comparison and baseline records." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="MCC Panel Metering Checks Before Load Transfer: Lit Lamps Are Not Proof" />
+<meta property="og:description" content="Voltage, CT scaling and feeder readings proven against a clamp meter before operations inherits the panel." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/mcc-panel-metering-checks-load-transfer.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/mcc-panel-metering-checks-load-transfer.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  .caption{color:#5a6b7a;font-size:.9rem;margin-top:-6px}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"MCC Panel Metering Checks Before Load Transfer: Lit Lamps Are Not Proof","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-24","image":"https://shipanbarua.github.io/posts/mcc-panel-metering-checks-load-transfer.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div style="max-width:760px;margin:0 auto;padding:8px 20px 0;text-align:right"><span style="font-size:.8rem;color:#5a6b7a">Read in your language: </span><div id="google_translate_element" style="display:inline-block;vertical-align:middle"></div></div>
+<div class="wrap">
+<h1>MCC Panel Metering Checks Before Load Transfer: Lit Lamps Are Not Proof</h1>
+<p class="meta">By Shipan Barua · Published: 24 December 2026 · MCC &amp; Commissioning</p>
+<img class="hero" src="mcc-panel-metering-checks-load-transfer.webp" alt="Energised MCC panel lineup with digital meters reading live values and red, yellow and blue phase indicator lamps lit at the Chattogram Steel Silo Project" />
+<p class="caption">Real project photo: an energised MCC lineup with digital meters showing live values and phase indicator lamps lit. This is where display and reality must be made to agree.</p>
+
+<p>An MCC panel with its lamps lit looks finished. It is not. Before any load is transferred, the metering on that panel has to be proven: voltage, current, frequency and phase indication must tell the truth, because every later decision — loading, balancing, fault-finding, energy reporting — is built on those readings. At the Chattogram Steel Silo Project, where I work as Resident Engineer (Electrical), 5 MCC panels distribute power from 3 LVDBs to conveyors, fans, compressors and process equipment across a 114,300 MT grain facility. MCC panel metering checks before load transfer are the quiet gate between energisation and operation.</p>
+<h2>1. Voltage first: all three phases, at the panel</h2>
+<p>The first check is simple and non-negotiable. Measure line-to-line and line-to-neutral voltage at the MCC incomer with a trusted instrument, and compare each value with what the panel meter displays. The three phases should be present, balanced within a sensible tolerance, and in the correct rotation. Phase indicator lamps are a useful glance, but a lamp only proves that something is live; it does not prove the voltage is right. The photo at the top shows an energised MCC lineup with digital meters reading live values and R/Y/B indicator lamps lit — that is the moment where display and reality must be made to agree, not merely look convincing.</p>
+<h2>2. Current metering: CT ratio, polarity and scaling</h2>
+<p>Current readings fail in predictable ways. The CT ratio programmed into the meter does not match the CT actually installed. A CT is wired with reversed polarity, so power and power factor read nonsense while current magnitude looks fine. One phase CT is landed on the wrong input, so the meter shows a believable but rotated picture. My check is to run a known load, clamp each phase independently, and compare clamp reading, panel meter and — where the feeder reports to SCADA — the control room value. All three should agree within a small margin. If they do not, the scaling or wiring is corrected before load transfer, while the panel is still a commissioning item and not yet an operations argument.</p>
+<h2>3. Frequency, power factor and the sanity of derived values</h2>
+<p>Derived values expose wiring errors that raw voltage and current hide. Frequency should sit at grid value and remain steady. Power factor under a known motor load should be lagging and plausible; a leading or wildly swinging reading on a simple inductive load points back to CT polarity or phase assignment. Kilowatts should move in the right direction and roughly the right size when a known load starts. I treat these as a consistency test of the whole metering chain: CTs, wiring, meter programming and display. A meter is only as honest as its weakest connection.</p>
+<h2>4. Feeder by feeder: no-load, then loaded comparison</h2>
+<p>With the incomer proven, each outgoing feeder gets the same treatment at smaller scale. Confirm the feeder meter or indication reads zero when the feeder is genuinely off — a standing reading on a dead feeder means a wiring or scaling error that will confuse every future investigation. Then start the load, compare panel indication with a clamp measurement at the feeder, and confirm the correct feeder responds: starting one conveyor must not move the current on its neighbour's meter. On a plant where MCC feeders, Local Control Boxes and PLC status all describe the same motors, this cross-check also proves that panel, field and screen are talking about the same machine.</p>
+<h2>5. Record the baseline before operations inherits the panel</h2>
+<p>The last step is paperwork with a purpose. Record incomer voltage and frequency at energisation, the CT ratios as programmed, and a loaded current snapshot for major feeders. That baseline becomes the reference for every later question: is this current higher than commissioning, is this phase drifting, did this feeder ever read correctly? Without it, maintenance teams argue from memory. With it, a five-minute comparison settles the matter. Load transfer should hand over a measured panel, not just a live one.</p>
+<div class="note"><strong>Key lesson:</strong> Lit lamps prove a panel is alive; proven metering proves it can be trusted. Compare meter, clamp and screen under real load before transfer, and record the baseline.</div>
+<p>Energisation day gets the photographs, but metering proof is what makes the following years manageable. A panel that reads honestly is a panel that can be operated, balanced and maintained with confidence.</p>
+<p>Do you clamp-check every MCC feeder meter at commissioning, or only the incomer? Connect with me on LinkedIn and share how your team handles it.</p>
+
+<footer>
+<p><a href="../">← Back to portfolio</a> · <a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">Connect on LinkedIn</a> · <a href="../privacy.html">Privacy Policy</a></p>
+<p>Shipan Barua is a Resident Engineer (Electrical) with 11+ years of experience in 11kV substations, MCC/LVDB panels, PLC/SCADA integration, and testing &amp; commissioning, currently at the World Bank-funded Chattogram Steel Silo Project in Bangladesh.</p>
+</footer>
+</div>
+<section style="max-width:760px;margin:2rem auto 0;border-top:1px solid #d7e3ee;padding:1rem 20px 3rem"><h2>Related articles</h2><ul><li><a href="mcc-panel-testing-checklist.html">MCC Panel Testing Checklist</a> — The full pre-energisation routine</li><li><a href="ct-ratio-selection-lv-protection.html">CT Ratio Selection and LV Protection</a> — Metering and protection classes</li><li><a href="panel-energisation-safety-permit-to-work.html">Panel Energisation Safety</a> — Permit-to-work discipline</li></ul></section><script>
+function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,bn,ar,de,fr,hi,ur,es,pt,zh-CN,ja,ko,ru,tr,id,ms,th,vi,fa,it,nl',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'google_translate_element');}
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>

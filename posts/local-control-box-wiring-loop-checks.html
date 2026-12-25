@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Local Control Box Wiring Checks: Ferrules, Door Harness and Loop Proof Before Handover — Shipan Barua</title>
+<meta name="description" content="Local control box wiring checks from the Chattogram Steel Silo Project: ferrule discipline, door harness slack, terminal agreement with the drawing, gland and earth proof, and loop testing one signal at a time." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Local Control Box Wiring Checks: Ferrules, Door Harness and Loop Proof Before Handover" />
+<meta property="og:description" content="A small field box decides whether fault-finding takes minutes or hours. Ferrules, door slack and one-signal-at-a-time loop proof." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/local-control-box-wiring-loop-checks.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/local-control-box-wiring-loop-checks.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  .caption{color:#5a6b7a;font-size:.9rem;margin-top:-6px}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Local Control Box Wiring Checks: Ferrules, Door Harness and Loop Proof Before Handover","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-25","image":"https://shipanbarua.github.io/posts/local-control-box-wiring-loop-checks.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div style="max-width:760px;margin:0 auto;padding:8px 20px 0;text-align:right"><span style="font-size:.8rem;color:#5a6b7a">Read in your language: </span><div id="google_translate_element" style="display:inline-block;vertical-align:middle"></div></div>
+<div class="wrap">
+<h1>Local Control Box Wiring Checks: Ferrules, Door Harness and Loop Proof Before Handover</h1>
+<p class="meta">By Shipan Barua · Published: 25 December 2026 · PLC/SCADA &amp; Commissioning</p>
+<img class="hero" src="local-control-box-wiring-loop-checks.webp" alt="Open local control box at the Chattogram Steel Silo Project with red ferruled control wires landed on a terminal rail and wired pushbutton and indicator backs on the door" />
+<p class="caption">Real project photo: an open local control box at the Chattogram Steel Silo Project — red ferruled wires on the terminal rail, pushbutton and indicator backs wired on the door. This is where loop checking starts.</p>
+
+<p>A local control box looks like the smallest job on a plant. One enclosure, a few pushbuttons, some indicator lamps, a terminal rail. On a project with hundreds of field stations, it is not small at all. At the Chattogram Steel Silo Project, where I work as Resident Engineer (Electrical), local boxes tie motors and field devices back to MCC panels, Remote I/O and the PLC/SCADA system. If one box is wired carelessly, the fault does not stay in that box. It shows up later as a motor that will not start, a status that disagrees with the field, or a night-shift fault-finding session that should have taken minutes.</p>
+<p>The photo above is the stage I like to inspect: door open, wiring visible, nothing hidden yet. That is when the checks are cheap.</p>
+
+<h2>1. Ferrules first: every wire must say its name</h2>
+<p>The red control wires in the photo land on the terminal rail with printed ferrules. That is not decoration. A ferrule is the wire's identity, and it must match the drawing at both ends. During inspection I read ferrules against the terminal schedule, not against the wire next to it. Two wires swapped at the rail can still look neat. Neat is not the same as correct.</p>
+<p>I also check that ferrules sit tight, face the same way so they can be read without twisting the wire, and that no bare copper strands escape the terminal. A single stray strand is a short circuit waiting for vibration and dust to finish the job.</p>
+
+<h2>2. The door harness: slack is a design decision</h2>
+<p>Pushbuttons and indicators live on the door, so their wiring crosses the hinge every time the box opens. In the photo, the door wires are bundled and supported, with the harness dressed so the door can move. That slack has to be judged, not guessed. Too tight, and opening the door pulls on the terminals. Too loose, and the loop gets pinched in the door seal or caught on the latch.</p>
+<p>My check is simple: open and close the door slowly, watch the harness, and confirm nothing stretches, rubs a sharp edge, or pushes against the gasket. The spiral wrap at the hinge point in the photo is there for exactly this reason — the moving section needs protection.</p>
+
+<h2>3. Terminal agreement: drawing, box and MCC must tell one story</h2>
+<p>A local box is only one end of a loop. The other end is in an MCC starter, a Remote I/O panel, or both. Before energising, the terminal numbers in the box, the cable core identification, and the receiving panel terminals must agree with the same drawing revision. I have learned to ask which revision the wiring team worked from. An old print in the field explains many "mystery" faults.</p>
+<p>Spare cores deserve the same discipline. A spare that is labelled and landed safely is an asset. A spare left loose inside the box is a future fault with no name.</p>
+
+<h2>4. Glands, sealing and earth: the box must survive its location</h2>
+<p>Field boxes live in dust, wash-down areas, vibration and monsoon humidity. Cable entries need the correct gland, tightened on the cable sheath, not on the cores. Unused entries need blanking plugs, not tape. The door gasket must compress evenly, and the enclosure earth connection must be proven, not assumed from the mounting bolts.</p>
+<p>Mounting matters too. A box fixed to a column or steelwork should sit square, at a height an operator can reach without climbing, with the door able to open fully. If maintenance cannot open it safely, the installation is not finished, however good the wiring looks.</p>
+
+<h2>5. Loop proof: one signal at a time</h2>
+<p>Only after the physical checks do I want the loop test. One signal at a time: press start, prove the starter responds and the running indication agrees at the box, at the MCC and on SCADA. Press stop, prove it stops. Change the selector, prove every screen reports the change. Simulate the trip or fault condition where the procedure allows, and check the alarm wording makes sense to an operator.</p>
+<p>Testing everything at once proves nothing. When a fault appears, you need to know which single signal brought it.</p>
+
+<div class="note"><strong>Key lesson:</strong> a local control box is small, but it is where the plant meets the operator's hand. Ferrules that match the drawing, a door harness with honest slack, sealed entries and one-signal-at-a-time loop proof turn fault-finding into reading instead of guessing.</div>
+
+<p>On a plant with hundreds of these boxes, consistency is the real achievement. The hundredth box should be wired and proven exactly like the first. That discipline is invisible when everything works — and it is the only reason everything keeps working.</p>
+<p>What is your non-negotiable check inside a local control box before handover — ferrule reading against the drawing, door-harness movement, gland and earth proof, or the full loop test? I would value your practice; connect with me on LinkedIn and share it.</p>
+
+<footer>
+<p><a href="../">← Back to portfolio</a> · <a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">Connect on LinkedIn</a> · <a href="../privacy.html">Privacy Policy</a></p>
+<p>Shipan Barua is a Resident Engineer (Electrical) with 11+ years of experience in 11kV substations, MCC/LVDB panels, PLC/SCADA integration, and testing &amp; commissioning, currently at the World Bank-funded Chattogram Steel Silo Project in Bangladesh.</p>
+</footer>
+</div>
+<section style="max-width:760px;margin:2rem auto 0;border-top:1px solid #d7e3ee;padding:1rem 20px 3rem"><h2>Related articles</h2><ul><li><a href="local-vs-remote-control-stations-plc-scada.html">Local vs Remote Control Stations</a> — When operators trust each one</li><li><a href="remote-io-panel-wiring-loop-checking.html">Remote I/O Panel Wiring and Loop Checking</a> — Proving 700+ PLC signals</li><li><a href="field-hmi-installation-checks-plc-scada.html">Field HMI Installation Checks</a> — Readable, reachable, trustworthy</li><li><a href="mcc-motor-fault-finding-checks.html">MCC Motor Fault Finding</a> — The checks before you blame the PLC</li></ul></section><script>
+function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,bn,ar,de,fr,hi,ur,es,pt,zh-CN,ja,ko,ru,tr,id,ms,th,vi,fa,it,nl',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'google_translate_element');}
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<style>body{top:0!important}.goog-te-banner-frame{display:none!important}#google_translate_element{display:inline-block!important;line-height:0!important}.goog-te-gadget{font-family:inherit!important;font-size:0!important;line-height:0!important}.goog-te-gadget img{display:none!important}.goog-te-gadget .goog-te-combo{margin:0!important;padding:1px 6px!important;height:26px!important;width:168px!important;border-radius:6px!important;border:1px solid #c9d6e2!important;font-size:12.5px!important;background:#fff!important;color:#1c2733!important;vertical-align:middle!important}</style>
+</body>
+</html>

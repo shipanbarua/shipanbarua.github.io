@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LV Switchgear ACB Checks Before Energisation: Proving the Breaker Before the Load — Shipan Barua</title>
+<meta name="description" content="Air circuit breaker checks in LV switchgear before energisation: nameplate against the SLD, mechanical and racking operation, protection settings from the coordination study, indication agreement, torque and cleanliness." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="LV Switchgear ACB Checks Before Energisation: Proving the Breaker Before the Load" />
+<meta property="og:description" content="The breaker must carry full load daily and interrupt a fault on the worst day. Identity, mechanics, settings and indication — proven before energisation." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/lv-switchgear-acb-checks-energisation.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/lv-switchgear-acb-checks-energisation.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  .caption{color:#5a6b7a;font-size:.9rem;margin-top:-6px}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"LV Switchgear ACB Checks Before Energisation: Proving the Breaker Before the Load","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-25","image":"https://shipanbarua.github.io/posts/lv-switchgear-acb-checks-energisation.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div style="max-width:760px;margin:0 auto;padding:8px 20px 0;text-align:right"><span style="font-size:.8rem;color:#5a6b7a">Read in your language: </span><div id="google_translate_element" style="display:inline-block;vertical-align:middle"></div></div>
+<div class="wrap">
+<h1>LV Switchgear ACB Checks Before Energisation: Proving the Breaker Before the Load</h1>
+<p class="meta">By Shipan Barua · Published: 25 December 2026 · 11kV Substation &amp; LV Switchgear</p>
+<img class="hero" src="lv-switchgear-acb-checks-energisation.webp" alt="LV switchgear lineup at the Chattogram Steel Silo Project with air circuit breaker fronts, ON OFF and TRIP indicator lamps, and one compartment open during installation" />
+<p class="caption">Real project photo: an LV switchgear lineup during installation at the Chattogram Steel Silo Project — ACB fronts with ON, OFF and TRIP lamps, one compartment still open for wiring checks.</p>
+
+<p>An LV switchgear lineup looks calm before energisation: grey doors, neat indicator lamps, air circuit breakers sitting in their compartments. That calm is exactly why ACB checks get rushed. The breaker is the device that must carry the full load every day and interrupt a fault on the worst day. If it is wrong, nothing downstream can save the installation. At the Chattogram Steel Silo Project, where I work as Resident Engineer (Electrical), three LVDBs and five MCC panels distribute power from 2×2,500 kVA and 1×2,000 kVA dry-type transformers across a 4,500 kW plant. The ACB checks below are how I prove each incomer and feeder before it ever sees load.</p>
+<p>The photo above shows that stage: an LV lineup during installation, ACB fronts visible with ON, OFF and TRIP indication, one compartment still open for wiring checks.</p>
+
+<h2>1. Nameplate against the single-line diagram</h2>
+<p>First, identity. The breaker rating, frame size, trip unit type and feeder name on the door must match the single-line diagram and the panel schedule — the same revision the wiring team used. A breaker that is physically correct but labelled for another feeder will mislead every future isolation. I read the door label, the breaker nameplate and the SLD together, out loud with the technician, because silent reading misses transposed numbers.</p>
+<p>Short-circuit rating deserves the same respect. The breaker's breaking capacity must suit the fault level at that busbar, which on a plant fed by 7,000 kVA of transformer capacity is not a small number. A breaker chosen only by load current is half-chosen.</p>
+
+<h2>2. Mechanical operation before electrical trust</h2>
+<p>Before any protection setting matters, the breaker must move correctly. Charge the spring, close, open, trip manually, and watch the position indication agree every time. Draw-out breakers get racked in and out through their connected, test and isolated positions, checking shutters, interlocks and position switches at each step. A breaker that cannot be racked smoothly in a quiet room will not rack smoothly during a fault at midnight.</p>
+<p>Door interlocks and padlocking facilities are part of the same check. Isolation you cannot lock is isolation you cannot trust for maintenance.</p>
+
+<h2>3. Protection settings recorded, not remembered</h2>
+<p>Long-time, short-time, instantaneous and earth-fault settings must come from the protection coordination study, not from factory defaults or the last project. I record every dial or electronic trip setting in the test sheet, photograph the trip unit display where possible, and have a second person read it back. Settings that live only in someone's memory leave the project when that person does.</p>
+<p>Discrimination is the purpose: the feeder breaker should clear its fault before the incomer decides to darken the whole LVDB. On a plant with conveyors, aeration fans and jetty systems, one feeder fault must not become a plant-wide stop.</p>
+
+<h2>4. Indication, metering and control agreement</h2>
+<p>The ON, OFF and TRIP lamps in the photo are small promises. Each one gets proven: close the breaker and ON lights, open it and OFF lights, trip it and TRIP shows and stays until reset. Control from the panel, from SCADA where provided, and anti-pumping behaviour all get exercised. Metering CT ratio and polarity are checked against a known load or injection, because a meter that reads half the real current will hide an overload until protection speaks.</p>
+<p>Auxiliary contacts feeding the PLC must agree with the breaker position at the same moment. A SCADA screen showing closed while the breaker stands open is a fault we create ourselves.</p>
+
+<h2>5. Cleanliness, torque and the final close-up</h2>
+<p>Switchgear rooms collect construction dust, and dust inside a breaker compartment is an insulation and mechanism problem. Before closing up, compartments are cleaned, busbar and cable termination torque is verified against the manufacturer's values, phase identification is confirmed, and no tools, wire offcuts or drawings remain inside. The open compartment in the photo is the right moment for this — after energisation, nobody wants to open it again for housekeeping.</p>
+<p>Finally, the energisation sequence is agreed in writing: which incomer first, which feeders stay open, who operates, who watches metering, and what reading would make us stop and open again.</p>
+
+<div class="note"><strong>Key lesson:</strong> an ACB earns trust in four currencies — correct identity against the SLD, smooth mechanical operation through every racking position, protection settings recorded from the coordination study, and indication that agrees with reality. Prove all four before energisation, while proof is still cheap.</div>
+
+<p>Breakers are patient devices. They sit closed for years, then must perform perfectly in milliseconds. The checks above are how we make sure that one moment goes the way the design intended.</p>
+<p>What is your non-negotiable ACB check before energisation — settings read-back, racking and interlock proof, indication agreement, or termination torque? Connect with me on LinkedIn and share your practice.</p>
+
+<footer>
+<p><a href="../">← Back to portfolio</a> · <a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">Connect on LinkedIn</a> · <a href="../privacy.html">Privacy Policy</a></p>
+<p>Shipan Barua is a Resident Engineer (Electrical) with 11+ years of experience in 11kV substations, MCC/LVDB panels, PLC/SCADA integration, and testing &amp; commissioning, currently at the World Bank-funded Chattogram Steel Silo Project in Bangladesh.</p>
+</footer>
+</div>
+<section style="max-width:760px;margin:2rem auto 0;border-top:1px solid #d7e3ee;padding:1rem 20px 3rem"><h2>Related articles</h2><ul><li><a href="mcc-panel-testing-checklist.html">MCC Panel Testing Checklist</a> — Before the first motor turns</li><li><a href="panel-energisation-safety-permit-to-work.html">Panel Energisation Safety</a> — Permit-to-work discipline</li><li><a href="ct-ratio-selection-lv-protection.html">CT Ratio Selection and LV Protection</a> — Coordination you can touch</li><li><a href="11kv-substation-commissioning.html">11kV Substation Commissioning</a> — From RMU to LVDB</li></ul></section><script>
+function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,bn,ar,de,fr,hi,ur,es,pt,zh-CN,ja,ko,ru,tr,id,ms,th,vi,fa,it,nl',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'google_translate_element');}
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<style>body{top:0!important}.goog-te-banner-frame{display:none!important}#google_translate_element{display:inline-block!important;line-height:0!important}.goog-te-gadget{font-family:inherit!important;font-size:0!important;line-height:0!important}.goog-te-gadget img{display:none!important}.goog-te-gadget .goog-te-combo{margin:0!important;padding:1px 6px!important;height:26px!important;width:168px!important;border-radius:6px!important;border:1px solid #c9d6e2!important;font-size:12.5px!important;background:#fff!important;color:#1c2733!important;vertical-align:middle!important}</style>
+</body>
+</html>

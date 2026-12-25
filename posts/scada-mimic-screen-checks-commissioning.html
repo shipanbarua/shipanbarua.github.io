@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SCADA Mimic Screen Checks Before Commissioning: Does the Screen Tell the Truth? — Shipan Barua</title>
+<meta name="description" content="SCADA mimic screen checks from a 700+ I/O PLC/SCADA plant: tag agreement with the I/O list, colour discipline, analog values with units and quality flags, alarm wording, and field-to-screen proof." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="SCADA Mimic Screen Checks Before Commissioning: Does the Screen Tell the Truth?" />
+<meta property="og:description" content="A mimic can look finished long before it is trustworthy. Tag agreement, colour discipline, value sanity and field-to-screen proof on a 700+ signal plant." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/scada-mimic-screen-checks-commissioning.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/scada-mimic-screen-checks-commissioning.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  .caption{color:#5a6b7a;font-size:.9rem;margin-top:-6px}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"SCADA Mimic Screen Checks Before Commissioning: Does the Screen Tell the Truth?","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-25","image":"https://shipanbarua.github.io/posts/scada-mimic-screen-checks-commissioning.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div style="max-width:760px;margin:0 auto;padding:8px 20px 0;text-align:right"><span style="font-size:.8rem;color:#5a6b7a">Read in your language: </span><div id="google_translate_element" style="display:inline-block;vertical-align:middle"></div></div>
+<div class="wrap">
+<h1>SCADA Mimic Screen Checks Before Commissioning: Does the Screen Tell the Truth?</h1>
+<p class="meta">By Shipan Barua · Published: 25 December 2026 · PLC/SCADA &amp; Commissioning</p>
+<img class="hero" src="scada-mimic-screen-checks-commissioning.webp" alt="Hand pointing at a SCADA process mimic graphic on a monitor during a commissioning review at the Chattogram Steel Silo Project" />
+<p class="caption">Real project photo: a hand pointing at the SCADA process mimic on a monitor during review at the Chattogram Steel Silo Project — one symbol at a time, checked against the field.</p>
+
+<p>A SCADA mimic screen can look finished long before it is trustworthy. The colours are neat, the silos are drawn, every motor has a symbol. Then commissioning starts, and the real question appears: does the screen tell the same story as the field? At the Chattogram Steel Silo Project, where I work as Resident Engineer (Electrical), the PLC/SCADA system carries more than 700 I/O signals from MCC panels, nine Remote I/O panels, 235 local control boxes and field instruments. A mimic that disagrees with even a few of those signals is not a small graphics problem. It is an operating problem.</p>
+<p>The photo above is the review stage I value most: one person pointing at a specific item on the process graphic while the team checks it against the plant. That finger is doing commissioning work.</p>
+
+<h2>1. Walk the graphic against the P&amp;ID and the I/O list</h2>
+<p>My first check is boring and essential. Every equipment tag on the mimic must match the P&amp;ID, the I/O list and the field label — the same name in all three places. If the screen says one conveyor number and the local control box says another, an operator will one day start the wrong machine or isolate the wrong feeder. I walk the graphic in process order, from the jetty unloading side through conveyors and weighing to the silos, because that is the order an operator thinks in during a trip.</p>
+<p>Missing items matter as much as wrong ones. A limit switch, level instrument or disconnect switch that exists in the field but not on the screen becomes invisible during fault-finding. With 114 disconnect switches on this project, the screen has to help maintenance prove where power is isolated, not hide it.</p>
+
+<h2>2. Colour and status must mean one thing only</h2>
+<p>Running, stopped, tripped, local, remote, unavailable — each state needs one colour and one behaviour across every screen. If green means running on one page and available on another, operators stop trusting both. During review I ask for each state to be forced or simulated where the procedure allows, and I watch the symbol, the status text and the alarm banner change together. A motor that shows running while its current reads zero is a contradiction the screen should expose, not decorate.</p>
+<p>Selector position deserves the same discipline. Local and remote are not minor details; they decide who can start a machine. The mimic must show that choice clearly, because a start command that does nothing is usually a selector telling the truth that nobody read.</p>
+
+<h2>3. Values need units, ranges and a sanity check</h2>
+<p>An analog value without a unit is a guess with decimals. Level, weight, current and temperature displays need engineering units, sensible decimal places and alarm limits that match the instrument range. I compare the screen value with the field instrument or panel meter at the same moment. If the weighing terminal and the SCADA weight disagree, we find out why before grain moves, not after a quantity dispute.</p>
+<p>Frozen values are the quiet failure. A number that never changes can mean a steady process or a dead communication link. Good screens make bad quality visible — greyed, flagged or alarmed — so nobody operates on old data believing it is live.</p>
+
+<h2>4. Alarms must help the operator act</h2>
+<p>An alarm list that floods during every start teaches operators to ignore alarms. During mimic review I check alarm wording in plain language: which equipment, what happened, and what the operator should check first. Trip, overload, belt misalignment, high level — each message should point to a physical place. I also check that one root cause does not generate twenty child alarms that bury the first message, the one that actually explains the stop.</p>
+<p>Acknowledgement and history matter too. After a night trip, the event log is how we reconstruct the sequence honestly instead of arguing from memory.</p>
+
+<h2>5. Prove it with the field, not from the chair</h2>
+<p>The final proof is never done from the control room alone. One person in the field operates a local control box or simulates a field device; another watches the mimic, the MCC indication and the alarm list agree in real time. Start, stop, trip, selector change, instrument movement — each signal earns its place on the screen by changing when the field changes. On a 700-plus signal system, this one-by-one proof is slow, and it is exactly why it works.</p>
+
+<div class="note"><strong>Key lesson:</strong> a SCADA mimic is not a picture of the plant; it is a promise about the plant. Tags that match the field, one meaning per colour, values with units and quality flags, alarms an operator can act on, and field-to-screen proof turn that promise into something a night shift can trust.</div>
+
+<p>Graphics are cheap to change early and expensive to distrust later. The review in the photo — finger on the screen, team arguing about one symbol at a time — is where that trust is built.</p>
+<p>What is your non-negotiable SCADA mimic check before commissioning — tag agreement with the I/O list, colour discipline, frozen-value flags, or field-to-screen proof? Connect with me on LinkedIn and share your practice.</p>
+
+<footer>
+<p><a href="../">← Back to portfolio</a> · <a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">Connect on LinkedIn</a> · <a href="../privacy.html">Privacy Policy</a></p>
+<p>Shipan Barua is a Resident Engineer (Electrical) with 11+ years of experience in 11kV substations, MCC/LVDB panels, PLC/SCADA integration, and testing &amp; commissioning, currently at the World Bank-funded Chattogram Steel Silo Project in Bangladesh.</p>
+</footer>
+</div>
+<section style="max-width:760px;margin:2rem auto 0;border-top:1px solid #d7e3ee;padding:1rem 20px 3rem"><h2>Related articles</h2><ul><li><a href="plc-scada-interlock-testing.html">PLC/SCADA Interlock Testing</a> — Proving the chain refuses when it must</li><li><a href="remote-io-panel-wiring-loop-checking.html">Remote I/O Panel Wiring and Loop Checking</a> — Proving 700+ PLC signals</li><li><a href="field-hmi-installation-checks-plc-scada.html">Field HMI Installation Checks</a> — Readable, reachable, trustworthy</li><li><a href="local-vs-remote-control-stations-plc-scada.html">Local vs Remote Control Stations</a> — When operators trust each one</li></ul></section><script>
+function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,bn,ar,de,fr,hi,ur,es,pt,zh-CN,ja,ko,ru,tr,id,ms,th,vi,fa,it,nl',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'google_translate_element');}
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<style>body{top:0!important}.goog-te-banner-frame{display:none!important}#google_translate_element{display:inline-block!important;line-height:0!important}.goog-te-gadget{font-family:inherit!important;font-size:0!important;line-height:0!important}.goog-te-gadget img{display:none!important}.goog-te-gadget .goog-te-combo{margin:0!important;padding:1px 6px!important;height:26px!important;width:168px!important;border-radius:6px!important;border:1px solid #c9d6e2!important;font-size:12.5px!important;background:#fff!important;color:#1c2733!important;vertical-align:middle!important}</style>
+</body>
+</html>

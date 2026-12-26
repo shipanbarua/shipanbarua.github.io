@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>11kV RMU Protection Relay Testing: Settings, CT/VT and Trip Circuit Proof — Shipan Barua</title>
+<meta name="description" content="11kV RMU protection relay testing before energisation: relay identity against the SLD, setting groups from the coordination study, CT and VT ratio and polarity, secondary injection, trip circuit and interlock proof." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="11kV RMU Protection Relay Testing: Settings, CT/VT and Trip Circuit Proof" />
+<meta property="og:description" content="A relay that has never tripped its own breaker is a hope, not protection. Identity, settings, instrument transformers and the trip path — proven feeder by feeder." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/11kv-rmu-protection-relay-testing.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/11kv-rmu-protection-relay-testing.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  .caption{color:#5a6b7a;font-size:.9rem;margin-top:-6px}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"11kV RMU Protection Relay Testing: Settings, CT/VT and Trip Circuit Proof","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-26","image":"https://shipanbarua.github.io/posts/11kv-rmu-protection-relay-testing.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div style="max-width:760px;margin:0 auto;padding:8px 20px 0;text-align:right"><span style="font-size:.8rem;color:#5a6b7a">Read in your language: </span><div id="google_translate_element" style="display:inline-block;vertical-align:middle"></div></div>
+<div class="wrap">
+<h1>11kV RMU Protection Relay Testing: Settings, CT/VT and Trip Circuit Proof</h1>
+<p class="meta">By Shipan Barua · Published: 26 December 2026 · 11kV Substation &amp; Protection</p>
+<img class="hero" src="11kv-rmu-protection-relay-testing.webp" alt="Full 11kV RMU lineup at the Chattogram Steel Silo Project with blue protection relay units on the incoming and outgoing panels, metering panel in the centre and red mimic diagrams on each feeder" />
+<p class="caption">Real project photo: the full 11kV RMU lineup during installation at the Chattogram Steel Silo Project — blue protection relay units on the incoming and outgoing panels, the metering panel in the centre, and red mimic diagrams on every feeder.</p>
+
+<p>Protection relay testing is the moment an 11kV RMU stops being furniture and becomes protection. Until a relay has measured a test current, made its decision and tripped its own breaker, all we have is a blue box with a display. At the Chattogram Steel Silo Project, where I work as Resident Engineer (Electrical), the RMU in the photo feeds 2×2,500 kVA and 1×2,000 kVA dry-type transformers on a 4,500 kW sanctioned load. A fault on one outgoing feeder must be cleared by that feeder — not by the supply authority, and not by darkening the whole plant. These are the relay checks I insist on before energisation.</p>
+
+<h2>1. Relay identity against the single-line diagram</h2>
+<p>First, identity, feeder by feeder. The panel label, the mimic diagram, the relay model and its firmware, and the feeder name in the relay's own display must all agree with the single-line diagram and the protection setting schedule — the same revision. In the photo, two incomings, a metering panel and three outgoing feeders stand in one row; that neatness hides how easy it is to load feeder AH5's settings into AH4. I read the panel label and the relay display together, out loud with the testing engineer, before any test lead is connected.</p>
+<p>Control supply is part of identity too: relay, trip coil and indication must be alive on the supply they will use in service, and must return to the same setting group after an interruption.</p>
+
+<h2>2. Settings from the coordination study, recorded twice</h2>
+<p>Overcurrent and earth-fault pickup, time multiplier or curve, instantaneous element and any voltage or frequency functions must come from the approved coordination study — never from factory defaults, and never from the last project. CT ratio entered in the relay deserves special attention: a correct pickup in secondary amps becomes a wrong pickup in primary amps if the ratio is wrong, and the relay will protect a feeder that does not exist.</p>
+<p>I record every setting in the test sheet, export or photograph the relay setting file where the relay allows it, and have a second person read the values back from the relay itself. The active setting group is confirmed explicitly. Settings that live only in a laptop leave the project with the laptop.</p>
+
+<h2>3. CT and VT: ratio, polarity and burden</h2>
+<p>The relay can only judge what the instrument transformers tell it. CT ratio is proven by primary injection where practical, or by ratio test and wiring verification where it is not; polarity marks are checked against the drawing, because a reversed CT makes directional and earth-fault elements lie with complete confidence. Secondary wiring is checked for the classic dangers: open CT secondaries, shorted VT secondaries, missing earth on the secondary circuit, and test blocks left in the wrong position after testing.</p>
+<p>Metering values on the relay display are compared against the metering panel and, after energisation, against a known load. Voltage, current, power factor and frequency that agree across independent instruments are quiet evidence that ratios and polarity are right.</p>
+
+<h2>4. Secondary injection and the trip path</h2>
+<p>Secondary injection proves the relay's decision: pickup at the set value, operating time on the set curve, earth-fault element response, and correct event and fault records with time stamps. But injection into the relay alone is half a test. The output contact, trip wiring, trip coil, breaker mechanism, auxiliary contacts, indication lamps and SCADA status must all respond as one chain. I want to see the breaker open, the mimic and lamps agree, and the event record tell the same story.</p>
+<p>Interlocks get the same treatment: earthing switch and isolator interlocking, cable compartment access, and any electrical interlock between feeders. Protection that trips correctly but allows an unsafe switching sequence has only done half its job.</p>
+
+<h2>5. Restoration: the test is not finished until normal is restored</h2>
+<p>More protection failures are created at the end of testing than during it. Test blocks returned to normal, links replaced, setting group confirmed active, alarms cleared, event records noted, panel doors closed and the test sheet signed with as-left settings — this restoration checklist is read out loud, item by item. A feeder left with its trip link open is unprotected with a perfect test report in the file.</p>
+<p>First energisation is a test too: metering watched feeder by feeder, and event records checked after first load.</p>
+
+<div class="note"><strong>Key lesson:</strong> 11kV RMU protection relay testing proves four things in one chain — the right relay on the right feeder, settings from the coordination study recorded and read back, CT/VT ratio and polarity telling the truth, and a trip path that actually opens the breaker. Then it proves a fifth: everything restored to normal before you walk away.</div>
+
+<p>A relay earns its place on the panel the first time it trips correctly in a test, long before the first real fault asks the question at full current.</p>
+<p>What is your non-negotiable relay check before energisation — primary injection, setting read-back, trip-circuit proof, or restoration discipline? Connect with me on LinkedIn and share your practice.</p>
+
+<footer>
+<p><a href="../">← Back to portfolio</a> · <a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">Connect on LinkedIn</a> · <a href="../privacy.html">Privacy Policy</a></p>
+<p>Shipan Barua is a Resident Engineer (Electrical) with 11+ years of experience in 11kV substations, MCC/LVDB panels, PLC/SCADA integration, and testing &amp; commissioning, currently at the World Bank-funded Chattogram Steel Silo Project in Bangladesh.</p>
+</footer>
+</div>
+<section style="max-width:760px;margin:2rem auto 0;border-top:1px solid #d7e3ee;padding:1rem 20px 3rem"><h2>Related articles</h2><ul><li><a href="vcb-sf6-rmu-inside.html">VCB and SF6 RMU: Inside the Cable and VT Compartments</a> — The protection chain up close</li><li><a href="11kv-substation-commissioning.html">11kV Substation Commissioning</a> — From RMU to LVDB</li><li><a href="ct-ratio-selection-lv-protection.html">CT Ratio Selection and LV Protection</a> — Coordination you can touch</li><li><a href="how-to-read-single-line-diagram.html">How to Read a Single-Line Diagram</a> — The story before the settings</li></ul></section><script>
+function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,bn,ar,de,fr,hi,ur,es,pt,zh-CN,ja,ko,ru,tr,id,ms,th,vi,fa,it,nl',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'google_translate_element');}
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<style>body{top:0!important}.goog-te-banner-frame{display:none!important}#google_translate_element{display:inline-block!important;line-height:0!important}.goog-te-gadget{font-family:inherit!important;font-size:0!important;line-height:0!important}.goog-te-gadget img{display:none!important}.goog-te-gadget .goog-te-combo{margin:0!important;padding:1px 6px!important;height:26px!important;width:168px!important;border-radius:6px!important;border:1px solid #c9d6e2!important;font-size:12.5px!important;background:#fff!important;color:#1c2733!important;vertical-align:middle!important}</style>
+</body>
+</html>

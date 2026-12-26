@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Electrical Equipment Tagging Checks: 235 Local Control Boxes and As-Built Identity — Shipan Barua</title>
+<meta name="description" content="Electrical equipment tagging and as-built identity checks on a PLC/SCADA plant: local control box numbering, MCC feeder and cable tags, SCADA tag agreement, and why a wrong label is a safety defect." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Electrical Equipment Tagging Checks: 235 Local Control Boxes and As-Built Identity" />
+<meta property="og:description" content="On a plant with 235 local control boxes and 700+ PLC signals, the label is part of the protection. Tag, drawing, cable and screen must name the same equipment." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/electrical-equipment-tagging-as-built-checks.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/electrical-equipment-tagging-as-built-checks.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  .caption{color:#5a6b7a;font-size:.9rem;margin-top:-6px}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Electrical Equipment Tagging Checks: 235 Local Control Boxes and As-Built Identity","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-26","image":"https://shipanbarua.github.io/posts/electrical-equipment-tagging-as-built-checks.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div style="max-width:760px;margin:0 auto;padding:8px 20px 0;text-align:right"><span style="font-size:.8rem;color:#5a6b7a">Read in your language: </span><div id="google_translate_element" style="display:inline-block;vertical-align:middle"></div></div>
+<div class="wrap">
+<h1>Electrical Equipment Tagging Checks: 235 Local Control Boxes and As-Built Identity</h1>
+<p class="meta">By Shipan Barua · Published: 26 December 2026 · PLC/SCADA &amp; Commissioning</p>
+<img class="hero" src="electrical-equipment-tagging-as-built-checks.webp" alt="Local Control Box SS-709 mounted on a concrete column at the Chattogram Steel Silo Project, with a printed LOCAL CONTROL BOX label, handwritten SS-709 tag and conveyor equipment behind" />
+<p class="caption">Real project photo: Local Control Box SS-709 on its concrete column at the Chattogram Steel Silo Project — printed equipment label, handwritten tag number, conveyor equipment behind. One of 235 such boxes on the plant.</p>
+
+<p>Electrical equipment tagging looks like paperwork until the first night fault. Then the label on the box is the difference between isolating the right motor and isolating its neighbour. At the Chattogram Steel Silo Project, where I work as Resident Engineer (Electrical), the plant carries 235 local control boxes, 114 disconnect switches, 9 Remote I/O panels and more than 700 PLC/SCADA signals across conveyors, silos and the jetty. Nobody can hold that plant in memory. The tagging system is the memory — and like any protection, it has to be tested, not assumed. The box in the photo, SS-709, is one small entry in that system.</p>
+
+<h2>1. One equipment, one name, everywhere</h2>
+<p>The first check is uniqueness and agreement. The tag on the box, the equipment list, the cable schedule, the MCC feeder label, the I/O list and the SCADA screen must all use the same identity for the same motor. Two boxes carrying one number, or one box carrying a number that belongs to another conveyor, is not a clerical error — it is a defect that will be discovered during an isolation, at height, under time pressure.</p>
+<p>Handwritten tags, like the SS-709 marker writing in the photo, are acceptable as a construction stage and unacceptable as a final state. Marker fades in sun and dust; a printed or engraved plate survives. My punch list treats every temporary tag as an open item with a named owner until the permanent plate is fitted and photographed.</p>
+
+<h2>2. Tag against the field, not against the office</h2>
+<p>Tag verification must happen at the equipment, with the drawing in hand — not by comparing two spreadsheets in the office. Standing at SS-709, I want the column location, the driven equipment behind it, the cable tags entering the box and the ferrules inside to tell one consistent story. Cable tags at both ends are read, because a cable correctly tagged at the MCC and wrongly tagged at the field end will defeat every future fault-finding exercise.</p>
+<p>Location matters as much as number. A correctly numbered box mounted where the operator cannot safely reach it, or where the motor it controls is not visible, fails the purpose of local control. Tagging checks and access checks belong on the same walkdown.</p>
+
+<h2>3. Feeder, disconnect and starter agreement</h2>
+<p>The chain from MCC feeder to disconnect switch to local control box to motor is walked as one identity. Feeder label in the MCC, disconnect switch tag near the motor, starter overload setting record and motor nameplate must describe the same drive. On a plant with five MCC panels and hundreds of similar motors, swapped feeder labels are a realistic failure mode, and the only proof is operating one drive at a time and watching the correct equipment respond.</p>
+<p>That proof is already part of loop checking; the discipline is to record the tag identity observed in the field on the test sheet, rather than copying the expected identity from the schedule. A test sheet that repeats the schedule proves nothing.</p>
+
+<h2>4. SCADA tags and alarm text tell the same story</h2>
+<p>The operator meets the plant through tag names and alarm text. A SCADA tag that says one conveyor while the field box says another trains operators to distrust both. During commissioning I compare screen tag, alarm message and field plate for a sample of drives in every area — silo top, bagging house, jetty — and treat any mismatch as a commissioning punch point, not a software cosmetic.</p>
+<p>Alarm text should carry the equipment tag exactly as written on the plate, so the person sent to the field can find the box the screen is complaining about without translation. Small consistency, large saving at 2 a.m.</p>
+
+<h2>5. As-builts close the loop</h2>
+<p>Every tag correction found in the field must travel back into the as-built drawings, equipment list, cable schedule and I/O list before handover — one controlled revision, not four private corrections. I keep a simple register: tag, location, discrepancy found, corrected plate fitted, documents updated, verified by. The register is boring, and that is its value; handover arguments about identity become lookups instead of opinions.</p>
+<p>Finally, spare capacity is tagged too: spare MCC feeders, spare I/O channels and spare cores are labelled as spares at both ends. An unlabelled spare becomes a mystery conductor for the next engineer, and mystery conductors get cut.</p>
+
+<div class="note"><strong>Key lesson:</strong> on a plant with 235 local control boxes and 700+ signals, the label is part of the protection system. One equipment, one name — on the plate, the cable, the feeder, the drawing and the screen — verified standing at the equipment, with temporary tags punched until permanent plates are fitted.</div>
+
+<p>Good tagging is invisible when it works. It only becomes visible on the worst night, when it quietly sends the technician to the right box first time.</p>
+<p>How do you close out temporary equipment tags on your projects — punch list, photo register, or handover audit? Connect with me on LinkedIn and share your practice.</p>
+
+<footer>
+<p><a href="../">← Back to portfolio</a> · <a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">Connect on LinkedIn</a> · <a href="../privacy.html">Privacy Policy</a></p>
+<p>Shipan Barua is a Resident Engineer (Electrical) with 11+ years of experience in 11kV substations, MCC/LVDB panels, PLC/SCADA integration, and testing &amp; commissioning, currently at the World Bank-funded Chattogram Steel Silo Project in Bangladesh.</p>
+</footer>
+</div>
+<section style="max-width:760px;margin:2rem auto 0;border-top:1px solid #d7e3ee;padding:1rem 20px 3rem"><h2>Related articles</h2><ul><li><a href="local-control-box-wiring-loop-checks.html">Local Control Box Wiring Checks</a> — Ferrules, door harness and loop proof</li><li><a href="remote-io-panel-wiring-loop-checking.html">Remote I/O Panel Wiring and Loop Checking</a> — Proving 700+ PLC signals</li><li><a href="scada-mimic-screen-checks-commissioning.html">SCADA Mimic Screen Checks</a> — Does the screen tell the truth?</li><li><a href="local-vs-remote-control-stations-plc-scada.html">Local vs Remote Control Stations</a> — Selector discipline</li></ul></section><script>
+function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,bn,ar,de,fr,hi,ur,es,pt,zh-CN,ja,ko,ru,tr,id,ms,th,vi,fa,it,nl',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'google_translate_element');}
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<style>body{top:0!important}.goog-te-banner-frame{display:none!important}#google_translate_element{display:inline-block!important;line-height:0!important}.goog-te-gadget{font-family:inherit!important;font-size:0!important;line-height:0!important}.goog-te-gadget img{display:none!important}.goog-te-gadget .goog-te-combo{margin:0!important;padding:1px 6px!important;height:26px!important;width:168px!important;border-radius:6px!important;border:1px solid #c9d6e2!important;font-size:12.5px!important;background:#fff!important;color:#1c2733!important;vertical-align:middle!important}</style>
+</body>
+</html>

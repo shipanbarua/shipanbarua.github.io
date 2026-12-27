@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Fluid Coupling Conveyor Drive: Electrical Checks Before the First Loaded Run — Shipan Barua</title>
+<meta name="description" content="Fluid coupling conveyor drive electrical checks from a steel silo project: nameplate against MCC feeder, starting current behaviour, terminal box and glands, local/remote proof, loaded current and temperature baseline." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Fluid Coupling Conveyor Drive: Electrical Checks Before the First Loaded Run" />
+<meta property="og:description" content="The fluid coupling softens the start, but it does not set the overload or prove the rotation. Nameplate, starting behaviour and loaded baseline — checked in order." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/fluid-coupling-conveyor-drive-electrical-checks.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/fluid-coupling-conveyor-drive-electrical-checks.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  .caption{color:#5a6b7a;font-size:.9rem;margin-top:-6px}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Fluid Coupling Conveyor Drive: Electrical Checks Before the First Loaded Run","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-27","image":"https://shipanbarua.github.io/posts/fluid-coupling-conveyor-drive-electrical-checks.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div style="max-width:760px;margin:0 auto;padding:8px 20px 0;text-align:right"><span style="font-size:.8rem;color:#5a6b7a">Read in your language: </span><div id="google_translate_element" style="display:inline-block;vertical-align:middle"></div></div>
+<div class="wrap">
+<h1>Fluid Coupling Conveyor Drive: Electrical Checks Before the First Loaded Run</h1>
+<p class="meta">By Shipan Barua · Published: 27 December 2026 · Motors, Drives &amp; Commissioning</p>
+<img class="hero" src="fluid-coupling-conveyor-drive-electrical-checks.webp" alt="Conveyor drive motor with fluid coupling mounted on a steel frame, local control box on the concrete column beside it, at the Chattogram Steel Silo Project" />
+<p class="caption">Real project photo: a conveyor drive motor with its fluid coupling on the right, mounted on a steel frame, with the local control box on the concrete column — Chattogram Steel Silo Project, during installation.</p>
+
+<p>A fluid coupling conveyor drive is forgiving on starting and unforgiving of lazy commissioning. The coupling lets the motor run up almost unloaded, then brings the conveyor in smoothly as the oil circuit takes up the load. That smooth start hides problems: wrong rotation, a protection setting copied from another feeder, or a loaded current nobody recorded. At the Chattogram Steel Silo Project, where I worked as Resident Engineer (Electrical), conveyor drives like the one in the photo — motor, fluid coupling, local control box on the column — linked the jetty, the silos and the bagging houses, all fed from 5 MCC panels and supervised through PLC/SCADA with 700+ I/O signals. These are the electrical checks I wanted closed before the first loaded run.</p>
+
+<h2>1. Nameplate against the MCC feeder, before any setting</h2>
+<p>Everything starts at the motor nameplate: rated kW, voltage, full-load current, speed, duty and insulation class, read standing at the motor and compared with the MCC feeder schedule, the starter size and the cable size. Conveyor drives get swapped during construction more often than drawings admit, and a protection setting is only correct for the motor actually bolted to the frame. Overload setting comes from that nameplate current, with the starter type — direct-on-line or star-delta — confirmed against the terminal links in the motor terminal box, not against the purchase order.</p>
+
+<h2>2. Terminal box, glands and earth — the small print</h2>
+<p>In the photo, the terminal box sits on top of the motor with two cable entries. Each entry needs its correct gland, shroud and sealing, because a conveyor gallery is a dusty place and grain dust finds every opening. Inside the box: lugs tight and correctly stacked, phase identification matching the cable cores, clearance between live parts and the box, and the earth core landed on the earth terminal — not left coiled because the run was long. Insulation resistance and earth continuity were recorded per motor before energisation; those baseline values are what make a later fault-finding visit short instead of speculative.</p>
+
+<h2>3. Rotation and the empty run: what the coupling changes</h2>
+<p>Rotation is proven with the conveyor empty and, where the design allows, uncoupled or with the coupling drained or disengaged as the manufacturer directs — a fluid coupling will happily drive a conveyor backwards smoothly. Once rotation is right, the empty run tells its own story: starting current and run-up time, no-load current against the nameplate, abnormal noise from the coupling, and oil level and leaks checked after the first run, not before it. A coupling that is under-filled slips excessively and heats; over-filled, it starts harshly and defeats its own purpose. The electrical signature and the mechanical condition have to agree.</p>
+
+<h2>4. Local, remote and interlock proof at the drive</h2>
+<p>The local control box in the photo is where operators will stand for years, so its proof matters: local start/stop, selector changeover to remote, emergency stop function, and status indication agreeing with the MCC and the SCADA screen at every step. Then the refusal tests — the conveyor must not start when the downstream equipment is stopped, when a belt misalignment or pull-cord switch is actuated, or when the receiving silo level says no. A fluid coupling makes starting gentle; the interlocks decide whether starting is allowed at all. Both halves were tested, in that order, before grain ever reached the belt.</p>
+
+<h2>5. First loaded run: capture the baseline</h2>
+<p>The first loaded run is a measurement exercise disguised as a milestone. Loaded current against nameplate, current balance across phases, motor frame temperature after a sustained run, coupling temperature and any oil weep, and starting behaviour under load — voltage dip at the MCC, run-up time, and whether the overload sees a start it can ride through without nuisance tripping. I wanted those numbers written against the feeder number while the plant was new and healthy. Six months later, when someone asks whether a drive is drawing more than it used to, that baseline is the only honest answer.</p>
+
+<div class="note"><strong>Key lesson:</strong> A fluid coupling softens the mechanical start, but the electrical proof is unchanged — nameplate against feeder and starter, terminal box and earth done properly, rotation proven empty, local/remote and interlock refusal tested at the drive, and a loaded current and temperature baseline recorded on day one.</div>
+
+<p>Conveyors are the arteries of a silo plant. A drive commissioned carefully on an empty belt will still be telling the truth when it is carrying wheat at full rate.</p>
+<p>What is your first check on a fluid coupling drive — oil fill, rotation, starting current, or interlock refusal? Connect with me on LinkedIn and share your practice.</p>
+
+<footer>
+<p><a href="../">← Back to portfolio</a> · <a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">Connect on LinkedIn</a> · <a href="../privacy.html">Privacy Policy</a></p>
+<p>Shipan Barua is an Electrical Engineer with 11+ years of experience in 11kV substations, MCC/LVDB panels, PLC/SCADA integration, and testing &amp; commissioning, including the Resident Engineer (Electrical) role at the World Bank-funded Chattogram Steel Silo Project in Bangladesh.</p>
+</footer>
+</div>
+<section style="max-width:760px;margin:2rem auto 0;border-top:1px solid #d7e3ee;padding:1rem 20px 3rem"><h2>Related articles</h2><ul><li><a href="conveyor-drive-motor-commissioning-checks.html">Conveyor Drive Motor Commissioning Checks</a> — The full drive proof</li><li><a href="motor-overload-relay-setting-starter-checks.html">Motor Overload Relay Setting and Starter Checks</a> — Settings from the nameplate</li><li><a href="local-vs-remote-control-stations-plc-scada.html">Local vs Remote Control Stations</a> — Selector discipline</li><li><a href="limit-switch-level-instrument-interlock-checks.html">Limit Switch and Level Instrument Checks</a> — Devices that refuse a start</li></ul></section><script>
+function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,bn,ar,de,fr,hi,ur,es,pt,zh-CN,ja,ko,ru,tr,id,ms,th,vi,fa,it,nl',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'google_translate_element');}
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<style>body{top:0!important}.goog-te-banner-frame{display:none!important}#google_translate_element{display:inline-block!important;line-height:0!important}.goog-te-gadget{font-family:inherit!important;font-size:0!important;line-height:0!important}.goog-te-gadget img{display:none!important}.goog-te-gadget .goog-te-combo{margin:0!important;padding:1px 6px!important;height:26px!important;width:168px!important;border-radius:6px!important;border:1px solid #c9d6e2!important;font-size:12.5px!important;background:#fff!important;color:#1c2733!important;vertical-align:middle!important}</style>
+</body>
+</html>

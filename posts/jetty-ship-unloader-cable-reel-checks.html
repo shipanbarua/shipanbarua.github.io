@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Jetty Ship Unloader Cable Reel Checks: Power and Control for a Travelling Machine — Shipan Barua</title>
+<meta name="description" content="Cable reel checks for a jetty ship unloader from the Chattogram Steel Silo Project: reel and cable condition, tension and travel limits, slip-ring and termination proof, interlocks and inspection routine." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Jetty Ship Unloader Cable Reel Checks: Power and Control for a Travelling Machine" />
+<meta property="og:description" content="Twin cable reels carry power and control to a travelling jetty unloader — what to check so the cable survives the travel." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/jetty-ship-unloader-cable-reel-checks.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/jetty-ship-unloader-cable-reel-checks.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  .caption{color:#5a6b7a;font-size:.9rem;margin-top:-6px}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"MCC Room Access and Working Clearance Checks: The Room Is Part of the Protection","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-28","image":"https://shipanbarua.github.io/posts/jetty-ship-unloader-cable-reel-checks.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div style="max-width:760px;margin:0 auto;padding:8px 20px 0;text-align:right"><span style="font-size:.8rem;color:#5a6b7a">Read in your language: </span><div id="google_translate_element" style="display:inline-block;vertical-align:middle"></div></div>
+<div class="wrap">
+<h1>Jetty Ship Unloader Cable Reel Checks: Power and Control for a Travelling Machine</h1>
+<p class="meta">By Shipan Barua · Published: 28 December 2026 · Jetty Systems &amp; PLC/SCADA</p>
+<img class="hero" src="jetty-ship-unloader-cable-reel-checks.webp" alt="Twin large cable reels wound with black cable on the yellow Vigan ship unloader at the Chattogram Steel Silo Project jetty, operator cabin and conveyor gallery above" />
+<p class="caption">Real project photo: the twin cable reels of the Vigan ship unloader at the Chattogram Steel Silo Project jetty, wound with black cable, with the operator cabin and conveyor gallery above. The reels are where a fixed power supply learns to travel.</p>
+
+<p>A jetty ship unloader is a machine that must move to do its work. At the Chattogram Steel Silo Project, the Vigan unloader travels along the jetty to reach each hold of the ship, while its power and control come from fixed points on shore. The bridge between fixed and travelling is the cable reel — in the photo above, the twin reels wound with black cable under the operator cabin. If the reel system is wrong, the machine does not just stop; it can damage the very cable that feeds it.</p>
+<p>During my time as Resident Engineer (Electrical) on the consultant side of that project, cable reels were one of those items that looked mechanical and behaved electrical. These are the checks I would not sign off without.</p>
+
+<h2>1. Reel, cable and winding condition</h2>
+<p>Start with what you can see. The cable should wind onto the drum in even layers, without crossing over itself, climbing the flange or lying slack enough to jump a groove. Cross-winding crushes the cable underneath, and the damage appears later as an insulation fault that nobody can explain. I check the drum surface, flange edges and guide rollers for anything that can cut or pinch the jacket, and I look at the cable jacket itself for abrasion, flattening and sun damage along the length that actually travels.</p>
+<p>The cable type matters as much as its condition. A reeling cable is built to flex repeatedly; a fixed-installation cable in the same duty will work-harden and fail core by core. Nameplate and cable schedule should agree that what is on the drum is reeling grade, with the right number of power, control and earth cores for the machine.</p>
+
+<h2>2. Tension, travel limits and the end of the jetty</h2>
+<p>A reel must keep the cable under controlled tension through the whole travel: never so slack that loops drag on the jetty or catch on structure, never so tight that it pulls against terminations or lifts the machine's travel drive load. I want the travel proven slowly over the full range, watching the cable lay on the drum in both directions, because a reel that winds neatly one way can misbehave coming back.</p>
+<p>The ends of travel deserve special respect. Limit switches and stops must act before the cable reaches its last safe wrap on the drum or its maximum payout. If the machine can travel one metre further than the cable allows, one day an operator, a sensor fault or a moment of inattention will spend that metre. The electrical limit, the mechanical stop and the cable length must be proven as one system, in that order.</p>
+
+<h2>3. Slip rings, terminations and earth continuity</h2>
+<p>Power crosses from the rotating drum to the fixed machine through slip rings, and that interface is an electrical connection that moves. I check brush condition and pressure, ring surface, dust and moisture inside the slip-ring enclosure, and that each circuit — phases, neutral where applicable, control cores and protective earth — is identified and proven end to end. Earth continuity through a rotating interface must be measured, not assumed; the steel structure of a jetty machine is not a substitute for a proven earth core.</p>
+<p>Terminations at both ends get the same discipline as any motor feeder: correct lugs, torque, phase identification, gland sealing and strain relief so cable weight and reel tension never hang on the terminals. Insulation resistance testing of the full reeled length, with the cable in its working position, closes this part of the proof.</p>
+
+<h2>4. Interlocks with travel, slewing and the conveyor chain</h2>
+<p>The unloader does not work alone. Its travel, boom movements and discharge conveyor are interlocked with the jetty conveyor and the silo filling system, all supervised through PLC/SCADA — on this project, more than 700 I/O signals. Reel-related signals such as travel limits, cable tension or slack detection and emergency stops must be proven in the control system, not only at the device: force the condition, watch the machine refuse or stop, and confirm the alarm tells the operator the true reason.</p>
+
+<h2>5. Inspection routine after handover</h2>
+<p>Reeling systems wear in proportion to travel, so the inspection routine should follow travel and operating hours, not only the calendar. My handover list would include jacket and winding inspection, guide roller and brush checks, limit-switch proof, earth continuity and insulation tests at planned intervals, and a log of any cable damage with its position along the length — damage at the same payout point every time is the reel telling you where it hurts.</p>
+
+<div class="note"><strong>Key lesson:</strong> on a travelling jetty machine, the cable reel is a protection device as much as a power supply. Even winding, controlled tension, proven travel limits and a measured earth through the slip rings are what keep a moving machine safely connected to a fixed shore.</div>
+
+<p>Ships do not wait for electrical repairs. The reel checks done calmly during commissioning are what let the unloader travel hold to hold, season after season, without the cable becoming the story.</p>
+<p>Have you commissioned cable reels on a crane or unloader? What failed first — winding, brushes, limits or the cable itself? Connect with me on LinkedIn and share your experience.</p>
+
+<footer>
+<p><a href="../">← Back to portfolio</a> · <a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">Connect on LinkedIn</a> · <a href="../privacy.html">Privacy Policy</a></p>
+<p>Shipan Barua is an Electrical Engineer with 11+ years of experience in 11kV substations, MCC/LVDB panels, PLC/SCADA integration, and testing &amp; commissioning, including work as Resident Engineer (Electrical) at the World Bank-funded Chattogram Steel Silo Project in Bangladesh.</p>
+</footer>
+</div>
+<section style="max-width:760px;margin:2rem auto 0;border-top:1px solid #d7e3ee;padding:1rem 20px 3rem"><h2>Related articles</h2><ul><li><a href="jetty-wheat-unloading-system.html">Jetty Wheat Unloading System</a> — Ship to silo, one chain</li><li><a href="grain-unloading-ship-to-silo.html">Grain Unloading Ship to Silo</a> — The full material chain</li><li><a href="plc-scada-interlock-testing.html">PLC SCADA Interlock Testing</a> — Proving refusals, not only starts</li><li><a href="limit-switch-level-instrument-interlock-checks.html">Limit Switch and Level Instrument Checks</a> — Small devices, hard interlocks</li></ul></section><script>
+function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,bn,ar,de,fr,hi,ur,es,pt,zh-CN,ja,ko,ru,tr,id,ms,th,vi,fa,it,nl',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'google_translate_element');}
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<style>body{top:0!important}.goog-te-banner-frame{display:none!important}#google_translate_element{display:inline-block!important;line-height:0!important}.goog-te-gadget{font-family:inherit!important;font-size:0!important;line-height:0!important}.goog-te-gadget img{display:none!important}.goog-te-gadget .goog-te-combo{margin:0!important;padding:1px 6px!important;height:26px!important;width:168px!important;border-radius:6px!important;border:1px solid #c9d6e2!important;font-size:12.5px!important;background:#fff!important;color:#1c2733!important;vertical-align:middle!important}</style>
+</body>
+</html>

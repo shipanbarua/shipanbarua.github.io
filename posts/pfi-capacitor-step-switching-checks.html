@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>PFI Capacitor Step Switching Checks: Contactors, Fuses and Controller Settings — Shipan Barua</title>
+<meta name="description" content="PFI capacitor step switching checks from a 4,500 kW plant: step identity, capacitor-duty contactors, NH fuses, discharge delay, controller target and rotation, heat and ventilation." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="PFI Capacitor Step Switching Checks: Contactors, Fuses and Controller Settings" />
+<meta property="og:description" content="Four capacitor steps in one cubicle — how to prove each PFI step switches, settles and rests correctly against real load." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/pfi-capacitor-step-switching-checks.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/pfi-capacitor-step-switching-checks.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  .caption{color:#5a6b7a;font-size:.9rem;margin-top:-6px}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"PFI Capacitor Step Switching Checks: Contactors, Fuses and Controller Settings","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-29","image":"https://shipanbarua.github.io/posts/pfi-capacitor-step-switching-checks.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div style="max-width:760px;margin:0 auto;padding:8px 20px 0;text-align:right"><span style="font-size:.8rem;color:#5a6b7a">Read in your language: </span><div id="google_translate_element" style="display:inline-block;vertical-align:middle"></div></div>
+<div class="wrap">
+<h1>PFI Capacitor Step Switching Checks: Contactors, Fuses and Controller Settings</h1>
+<p class="meta">By Shipan Barua · Published: 29 December 2026 · Power Factor Correction &amp; MCC</p>
+<img class="hero" src="pfi-capacitor-step-switching-checks.webp" alt="Inside of a PFI panel at the Chattogram Steel Silo Project showing four stacked capacitor step trays, each with a contactor and three NH fuse links, main switch below and cooling fan on the door" />
+<p class="caption">Real project photo: inside a PFI panel at the Chattogram Steel Silo Project — four capacitor step trays, each with its contactor and three NH fuse links, the main switch below and the cooling fan on the door.</p>
+<p>A power factor correction panel earns its money by switching capacitor steps in and out, quietly, thousands of times. When it works, nobody notices. When a step sticks, a contactor welds or the controller hunts, the plant pays — in penalty, in voltage rise at light load, or in a capacitor failure that takes its neighbours with it. The photo above shows the inside of a PFI panel at the Chattogram Steel Silo Project: four capacitor step trays stacked in one cubicle, each with its own contactor and three NH fuse links, the main switch below and a cooling fan on the door.</p>
+<p>Our plant had a 4,500 kW sanctioned load with three 1,000 kVAr capacitor panels, so step switching was not a detail; it was daily operation. Sizing the total kVAr is the design question. Proving that each step switches correctly is the commissioning question, and it is the one I want to walk through here.</p>
+<h2>1. One step, one identity</h2>
+<p>Before any switching test, each step must have one identity everywhere: the tray label, the contactor, the fuse set, the controller output channel and the drawing must all say the same step number and the same kVAr. I check this physically, tray by tray, because a controller that believes step 2 is 100 kVAr while the wired step is 200 kVAr will regulate badly forever and nobody will find it from the screen. In the photo the four trays are identical at a glance, which is exactly why identity checks matter — identical hardware invites swapped control wiring.</p>
+<h2>2. Contactors built for capacitor duty</h2>
+<p>Capacitor switching is hard on contactors: closing onto a discharged capacitor draws a heavy inrush, so PFI contactors use pre-insertion resistors or an equivalent damping arrangement. I verify the contactor type is capacitor-duty rated for the step size, check the auxiliary contacts that feed status back to the controller, and listen during test switching — a healthy step closes with one clean sound, not chatter. Chatter, a contactor that drops and re-picks, or one that stays in after its output is removed are all stop-and-investigate findings, because a welded contactor means that step is in circuit permanently, including at light load when it can drive the power factor leading.</p>
+<h2>3. Fuses, discharge and safe re-closing</h2>
+<p>Each step in the photo is protected by three NH fuse links, one per phase. I check fuse rating against the step current with capacitor duty in mind, confirm all three links in a set are the same rating and type, and prove the fuse-failure or step-current monitoring where fitted — a single blown fuse leaves a step running unbalanced, quietly stressing the remaining capacitors. Just as important is discharge: after a step switches off, its capacitors must discharge through their resistors before the step can be re-energised. The controller's re-closing delay must respect that discharge time. Shortening the delay to make regulation look faster is how capacitors get re-closed onto trapped charge.</p>
+<h2>4. Controller settings: target, delay and rotation</h2>
+<p>With the hardware proven, the controller settings decide behaviour. I record the target power factor, the switching delay between steps, the step sequence or rotation mode, and the current transformer ratio the controller uses to measure load — a wrong CT ratio here makes every decision wrong in proportion. Rotation matters for life: a controller that always uses step 1 first wears that contactor and capacitor set years ahead of the others. Then I watch the panel work against real load change, ideally as large motors start and stop, and confirm steps come in one at a time, settle, and do not hunt — in, out, in, out — around the target.</p>
+<h2>5. Heat, ventilation and the first-week check</h2>
+<p>Capacitor panels run warm, and capacitor life falls fast with temperature. The door fan in the photo, its filter and its thermostat are part of the protection, so I prove the fan runs and the filter is clean at handover, with a cleaning interval in the maintenance plan. Finally, I like a return visit after the first week of operation: step operation counters compared, any fuse or alarm history read, contactor faces and capacitor cans inspected for heat or bulging, and the achieved power factor compared with the electricity meter's record. The panel that was correct at commissioning and still correct after a week of real load is the one I sign.</p>
+<div class="note"><strong>Key lesson:</strong> a PFI panel is only as good as its switching. Step identity, capacitor-duty contactors, matched fuses, discharge-respecting delays and a correctly set controller are what turn installed kVAr into corrected power factor, month after month.</div>
+<p>Power factor correction looks like a purchase. In service it is a behaviour — and behaviours are proven by watching each step switch, settle and rest, not by reading the nameplate total.</p>
+<p>How do you prove PFI step switching on your plants — forced step tests, load-watching, or meter data? Connect with me on LinkedIn and share your practice.</p>
+<footer>
+<p><a href="../">← Back to portfolio</a> · <a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">Connect on LinkedIn</a> · <a href="../privacy.html">Privacy Policy</a></p>
+<p>Shipan Barua is an Electrical Engineer with 11+ years of experience in 11kV substations, MCC/LVDB panels, PLC/SCADA integration, and testing &amp; commissioning, including work as Resident Engineer (Electrical) at the World Bank-funded Chattogram Steel Silo Project in Bangladesh.</p>
+</footer>
+</div>
+<section style="max-width:760px;margin:2rem auto 0;border-top:1px solid #d7e3ee;padding:1rem 20px 3rem"><h2>Related articles</h2><ul><li><a href="power-factor-correction-pfi-panel.html">Power Factor Correction PFI Panel Sizing</a> — Getting the total kVAr right</li><li><a href="pfi-off-higher-bill-power-factor-math.html">PFI Off = Higher Bill</a> — The current maths behind correction</li><li><a href="ct-ratio-selection-lv-protection.html">CT Ratio Selection and LV Protection</a> — The measurement behind the decision</li><li><a href="mcc-panel-metering-checks-load-transfer.html">MCC Panel Metering Checks</a> — Proving derived values before load</li></ul></section>
+<script>
+function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,bn,ar,de,fr,hi,ur,es,pt,zh-CN,ja,ko,ru,tr,id,ms,th,vi,fa,it,nl',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'google_translate_element');}
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<style>body{top:0!important}.goog-te-banner-frame{display:none!important}#google_translate_element{display:inline-block!important;line-height:0!important}.goog-te-gadget{font-family:inherit!important;font-size:0!important;line-height:0!important}.goog-te-gadget img{display:none!important}.goog-te-gadget .goog-te-combo{margin:0!important;padding:1px 6px!important;height:26px!important;width:168px!important;border-radius:6px!important;border:1px solid #c9d6e2!important;font-size:12.5px!important;background:#fff!important;color:#1c2733!important;vertical-align:middle!important}</style>
+</body>
+</html>

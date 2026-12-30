@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Lessons from a Steel Silo Project: 11kV, MCC and PLC/SCADA Work — Shipan Barua</title>
+<meta name="description" content="Electrical lessons from the Chattogram Steel Silo Project: testing in layers across an 11kV substation, MCC panels and PLC/SCADA, making every name agree, and proving the full process chain together." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Lessons from a Steel Silo Project: 11kV, MCC and PLC/SCADA Work" />
+<meta property="og:description" content="What supervising the electrical scope of a steel silo project taught me about testing, naming, records and proving the full chain." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/steel-silo-project-electrical-lessons.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/steel-silo-project-electrical-lessons.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  .caption{color:#5a6b7a;font-size:.9rem;margin-top:-6px}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Lessons from a Steel Silo Project: 11kV, MCC and PLC/SCADA Work","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-30","image":"https://shipanbarua.github.io/posts/steel-silo-project-electrical-lessons.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div style="max-width:760px;margin:0 auto;padding:8px 20px 0;text-align:right"><span style="font-size:.8rem;color:#5a6b7a">Read in your language: </span><div id="google_translate_element" style="display:inline-block;vertical-align:middle"></div></div>
+<div class="wrap">
+<h1>Lessons from a Steel Silo Project: 11kV, MCC and PLC/SCADA Work</h1>
+<p class="meta">By Shipan Barua · Published: 30 December 2026 · Projects &amp; Commissioning</p>
+<img class="hero" src="steel-silo-project-electrical-lessons.webp" alt="Corrugated steel silos at the Chattogram Steel Silo Project with an elevated conveyor gallery running across their roofs toward a blue process tower" />
+<p class="caption">Real project photo: corrugated steel silos at the Chattogram Steel Silo Project, with the elevated conveyor gallery crossing their roofs toward the blue process tower. This is the part everyone sees; most electrical work happens where nobody photographs.</p>
+
+<p>From the road, a steel silo project looks like storage. From the electrical side, it is a small power station tied to a process plant. At the Chattogram Steel Silo Project, where I worked as Resident Engineer (Electrical) on the consultant side, my scope ran from the 11kV substation — transformers with automatic voltage regulators, power factor correction and LV distribution boards — through five MCC panels and remote I/O stations, to the jetty wheat unloading system, mesh earthing, lightning protection and PLC/SCADA control. Looking back, the equipment was only half the job. The other half was discipline, and these are the lessons I carry to the next plant.</p>
+
+<h2>1. Test in layers, never only at the end</h2>
+<p>The most expensive test is the one you leave until energisation day. A swapped control pair, a relay setting copied from the wrong feeder, a terminal that was never fully tightened — each costs minutes on a test sheet and hours after a panel is live, when every fix needs isolation, a permit and people standing by.</p>
+<p>So the habit I trust is layered proof. Insulation resistance before termination. Continuity and ferrule checks before the loop test. Protection settings read back against the approved drawing, not against memory. Then local start, remote start, and the status on SCADA, in that order. No single layer catches everything; together they catch almost everything while it is still cheap.</p>
+
+<h2>2. Make every name agree</h2>
+<p>On a plant with hundreds of motors, field stations and PLC signals, identity is a safety system. The name on the MCC feeder, the cable ferrules, the local control box, the drawing and the SCADA screen must be one name, spelled one way. When they disagree, fault-finding slows down and isolation gets risky, because the person at the panel is guessing which starter belongs to the motor that tripped.</p>
+<p>I learned to treat a mismatched label as a defect, not a cosmetic issue. Correcting a tag during commissioning takes a marker and five minutes. Correcting it during a night-shift fault takes much longer, and the pressure is exactly when mistakes happen.</p>
+
+<h2>3. Prove the full chain, not each machine alone</h2>
+<p>A conveyor motor can start perfectly on its own and still fail the process. Grain handling is a chain: jetty unloader, conveyors, weighing, silo filling, aeration. If one link runs when the next cannot receive, you get spillage, trips and blocked equipment. Interlocks exist to refuse those combinations, and a refusal that has never been tested is only a hope.</p>
+<p>That is why I value sequence and refusal tests as much as start tests. Stop the downstream equipment and prove the upstream one will not run. Change the selector to local and prove the control room sees the truth. The plant does not care that each machine passed alone; it runs, or fails, as one chain.</p>
+
+<h2>4. Drawings meet steel, and steel wins arguments</h2>
+<p>A cable route that is clean on a drawing can meet a bracing member, a walkway or a duct in real life. Supervising installation on tall steel structures taught me to walk routes before cables are pulled, agree supports and bends with the people who will install them, and check clearances where doors, isolators and control boxes must actually be reached and read.</p>
+<p>The same applies inside panels. Neat wiring is not the same as correct wiring. Two swapped wires can look perfect. Reading each ferrule against the drawing, rather than against the wire beside it, is slow for an hour and fast for years.</p>
+
+<h2>5. Records are part of the plant</h2>
+<p>Test sheets, settings records, as-built mark-ups and punch-list closures feel like paperwork beside the real work. They are not. They are how the next engineer — often at 2 a.m., often without you — understands what was proven, what was changed and what a reading should look like. A baseline current, a protection setting with its source, an earth resistance value with its date: each one turns a future argument into a quick comparison.</p>
+<p>Equipment gets handed over once. The records and habits behind it get used every day the plant runs.</p>
+
+<div class="note"><strong>Key lesson:</strong> a big electrical scope is not managed by working harder at the end. It is managed by testing in layers, keeping one name for every equipment, proving the full process chain including its refusals, and writing records the night shift can trust.</div>
+
+<p>These lessons came from substations, MCC rooms, conveyor galleries and a jetty — but I believe they travel to any plant where power and process meet.</p>
+<p>What is the one lesson a big project taught you that no classroom did? I would value your experience; connect with me on LinkedIn and share it.</p>
+
+<footer>
+<p><a href="../">← Back to portfolio</a> · <a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">Connect on LinkedIn</a> · <a href="../privacy.html">Privacy Policy</a></p>
+<p>Shipan Barua is an Electrical Engineer with 11+ years of experience in 11kV substations, MCC/LVDB panels, PLC/SCADA integration, and testing &amp; commissioning, including work as Resident Engineer (Electrical) at the World Bank-funded Chattogram Steel Silo Project in Bangladesh.</p>
+</footer>
+</div>
+<section style="max-width:760px;margin:2rem auto 0;border-top:1px solid #d7e3ee;padding:1rem 20px 3rem"><h2>Related articles</h2><ul><li><a href="inside-11kv-substation-rmu-transformers-mcc-pfi-scada.html">Inside an 11kV Substation</a> — RMU, transformers, MCC, PFI and SCADA</li><li><a href="mcc-room-access-working-clearance-checks.html">MCC Room Access and Working Clearance Checks</a> — The room is part of the protection</li><li><a href="plc-scada-interlock-testing.html">PLC/SCADA Interlock Testing</a> — Proving refusals, not only starts</li><li><a href="electrical-equipment-tagging-as-built-checks.html">Electrical Equipment Tagging Checks</a> — One equipment, one name</li></ul></section><script>
+function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,bn,ar,de,fr,hi,ur,es,pt,zh-CN,ja,ko,ru,tr,id,ms,th,vi,fa,it,nl',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'google_translate_element');}
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<style>body{top:0!important}.goog-te-banner-frame{display:none!important}#google_translate_element{display:inline-block!important;line-height:0!important}.goog-te-gadget{font-family:inherit!important;font-size:0!important;line-height:0!important}.goog-te-gadget img{display:none!important}.goog-te-gadget .goog-te-combo{margin:0!important;padding:1px 6px!important;height:26px!important;width:168px!important;border-radius:6px!important;border:1px solid #c9d6e2!important;font-size:12.5px!important;background:#fff!important;color:#1c2733!important;vertical-align:middle!important}</style>
+</body>
+</html>

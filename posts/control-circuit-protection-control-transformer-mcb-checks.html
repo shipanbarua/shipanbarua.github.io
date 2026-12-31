@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Control Circuit Protection Checks: Control Transformer, MCBs and Coils — Shipan Barua</title>
+<meta name="description" content="Control circuit protection checks inside a panel: control transformer rating and voltage under load, MCB selectivity, contactor coil agreement, earthing and switch-off proof." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Control Circuit Protection Checks: Control Transformer, MCBs and Coils" />
+<meta property="og:description" content="The controller gets the blame — but the control transformer, MCBs and coils decide whether it had a chance." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/control-circuit-protection-control-transformer-mcb-checks.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/control-circuit-protection-control-transformer-mcb-checks.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  .caption{color:#5a6b7a;font-size:.9rem;margin-top:-6px}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Control Circuit Protection Checks: Control Transformer, MCBs and Coils","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-31","image":"https://shipanbarua.github.io/posts/control-circuit-protection-control-transformer-mcb-checks.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div style="max-width:760px;margin:0 auto;padding:8px 20px 0;text-align:right"><span style="font-size:.8rem;color:#5a6b7a">Read in your language: </span><div id="google_translate_element" style="display:inline-block;vertical-align:middle"></div></div>
+<div class="wrap">
+<h1>Control Circuit Protection Checks: Control Transformer, MCBs and Coils</h1>
+<p class="meta">By Shipan Barua · Published: 31 December 2026 · Control Panels &amp; Commissioning</p>
+<img class="hero" src="control-circuit-protection-control-transformer-mcb-checks.webp" alt="Inside a control panel at the Chattogram Steel Silo Project showing the control transformer labelled T1 at the top, rows of MCBs and contactors tagged K11, K25, K26, Q25 and Q26 below it, and the controller module on the right" />
+<p class="caption">Real project photo: inside a control panel at the Chattogram Steel Silo Project — control transformer T1 at the top, MCBs and contactors tagged K11, K25, K26, Q25 and Q26 below, controller module on the right.</p>
+<p>When a control panel misbehaves, engineers usually blame the controller. In my experience the controller is often innocent — the fault is in the small power system that feeds it: the control transformer, the miniature circuit breakers and the contactors around it. The photo above is the inside of a control panel from the Chattogram Steel Silo Project, where I worked as Resident Engineer (Electrical). At the top sits the control transformer, labelled T1. Below it are rows of MCBs and contactors with their tags — K11, K25, K26, Q25, Q26 — and the controller module on the right. Everything the process depends on first passes through this modest corner of the panel, so this is where my checks start.</p>
+<h2>1. The control transformer: rating and voltage first</h2>
+<p>I begin with the transformer nameplate and a meter. The primary must match the panel supply, the secondary must give the control voltage the coils and controller actually expect, and the VA rating must carry the real load: every contactor coil that can pick up together, indicator lamps, the controller and any relays. An undersized control transformer shows itself as chattering contactors and a controller that resets when several drives start at once — symptoms that look exactly like a software fault. I measure the secondary voltage at rest and again with the maximum normal load switched on. A healthy margin between those two readings tells me more than any catalogue.</p>
+<h2>2. MCBs: one fault should trip one circuit</h2>
+<p>Next, the MCBs. Each control circuit — controller supply, coil circuits, field devices, panel lighting or heating — should have its own protective device, sized for its cable and its load, so that a short in a field pushbutton does not black out the whole panel. In the photo each device carries its own tag, and I check that the tag, the drawing and the wire ferrules tell the same story. I also look at the trip characteristic: control circuits with transformer inrush or lamp loads can nuisance-trip a fast MCB at switch-on, and the usual site cure — fitting a bigger MCB — quietly removes the protection the cable needed. The correct fix is the right curve and rating, recorded on the drawing.</p>
+<h2>3. Contactors and coil voltage agreement</h2>
+<p>Then the contactors. Coil voltage is the classic trap: a panel built for one control voltage gets a replacement contactor with a different coil during maintenance, and from then on the starter is weak, hot or silent. I read the coil marking on every contactor against the control voltage I measured in step one. I also check that auxiliary contacts are used as the drawing intends — interlocking, status feedback to the PLC, seal-in — because a spare-looking auxiliary contact is sometimes the only thing telling the PLC that a motor truly started. With 235 local control boxes and nine Remote I/O panels on the silo project, feedback agreement was not a luxury; it was how the SCADA screen stayed honest.</p>
+<h2>4. Earth, screening and the quiet faults</h2>
+<p>Control circuits fail quietly through earthing mistakes. I check that the panel earth bar is bonded, that the transformer secondary earthing arrangement matches the design — one point, deliberate, not accidental through a stray wire — and that screens on analogue and communication cables land where the drawing says. A floating control supply can drift and produce random trips that no one can reproduce; a double-earthed screen can inject noise into the very signals the controller uses to decide. These faults never appear on a megger test. They appear at 2 a.m. as a trip nobody can explain, which is why I look for them at commissioning, in daylight.</p>
+<h2>5. Prove it by switching things off</h2>
+<p>I finish with a functional proof. With the panel live and the process in a safe state, I switch off one MCB at a time and confirm that exactly the expected circuit dies, the PLC or HMI reports it correctly, and nothing else drops out. Then I restore and repeat. This test takes minutes and catches swapped feeds, shared neutrals and mislabelled breakers that a visual inspection will never find. The results go into the commissioning record against each tag — K11, Q25 and the rest — so the next engineer inherits a proven panel, not a puzzle.</p>
+<div class="note"><strong>Key lesson:</strong> the controller gets the blame, but the control transformer, MCBs and contactor coils decide whether it ever had a chance. Measure the control voltage under load, protect each circuit separately, agree every coil with the supply, earth deliberately, and prove each breaker by switching it off. Small devices, plant-wide consequences.</div>
+<p>Across five MCC panels, three LVDBs and hundreds of field stations at the silo, this corner of the panel was checked the same way every time — because it failed the same way everywhere else.</p>
+<p>Do you size control transformers from a load list, or from what the panel builder fitted? Connect with me on LinkedIn and share your approach.</p>
+<footer>
+<p><a href="../">← Back to portfolio</a> · <a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">Connect on LinkedIn</a> · <a href="../privacy.html">Privacy Policy</a></p>
+<p>Shipan Barua is an Electrical Engineer with 11+ years of experience in 11kV substations, MCC/LVDB panels, PLC/SCADA integration, and testing &amp; commissioning, including work as Resident Engineer (Electrical) at the World Bank-funded Chattogram Steel Silo Project in Bangladesh.</p>
+</footer>
+</div>
+<section style="max-width:760px;margin:2rem auto 0;border-top:1px solid #d7e3ee;padding:1rem 20px 3rem"><h2>Related articles</h2><ul><li><a href="mcc-panel-testing-checklist.html">MCC Panel Testing Checklist</a> — The bigger panel, same discipline</li><li><a href="motor-overload-relay-setting-starter-checks.html">Motor Overload Relay Setting and Starter Checks</a> — Protecting the motor end</li><li><a href="local-control-box-wiring-loop-checks.html">Local Control Box Wiring Checks</a> — The field end of the circuit</li><li><a href="remote-io-panel-wiring-loop-checking.html">Remote I/O Panel Wiring and Loop Checking</a> — Signals landing cleanly</li></ul></section>
+<script>
+function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,bn,ar,de,fr,hi,ur,es,pt,zh-CN,ja,ko,ru,tr,id,ms,th,vi,fa,it,nl',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'google_translate_element');}
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<style>body{top:0!important}.goog-te-banner-frame{display:none!important}#google_translate_element{display:inline-block!important;line-height:0!important}.goog-te-gadget{font-family:inherit!important;font-size:0!important;line-height:0!important}.goog-te-gadget img{display:none!important}.goog-te-gadget .goog-te-combo{margin:0!important;padding:1px 6px!important;height:26px!important;width:168px!important;border-radius:6px!important;border:1px solid #c9d6e2!important;font-size:12.5px!important;background:#fff!important;color:#1c2733!important;vertical-align:middle!important}</style>
+</body>
+</html>

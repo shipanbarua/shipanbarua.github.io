@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FZZ598DE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2FZZ598DE2');
+</script>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Weighing Controller and HMI Checks for Silo Batching — Shipan Barua</title>
+<meta name="description" content="Weighing controller and HMI checks for silo batching: silo identity proof, zero/tare/test-mode discipline, controller-HMI agreement, cut-off tuning and emergency-stop behaviour." />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Weighing Controller and HMI Checks for Silo Batching" />
+<meta property="og:description" content="Three weighing controllers, one HMI, three silos — the checks that make batching numbers defensible." />
+<meta property="og:image" content="https://shipanbarua.github.io/posts/weighing-controller-hmi-silo-batching-checks.webp" />
+<link rel="canonical" href="https://shipanbarua.github.io/posts/weighing-controller-hmi-silo-batching-checks.html" />
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#1c2733;line-height:1.7;background:#fff}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+  header.site{border-bottom:1px solid #e3e9ef;padding:16px 20px}
+  header.site a{color:#0d3b66;font-weight:700;text-decoration:none}
+  h1{font-size:1.9rem;line-height:1.25;color:#0d3b66;margin:.4em 0 .2em}
+  .meta{color:#5a6b7a;font-size:.95rem;margin-bottom:1.2em}
+  img.hero{width:100%;border-radius:12px;margin:12px 0}
+  .caption{color:#5a6b7a;font-size:.9rem;margin-top:-6px}
+  h2{color:#0d3b66;margin-top:1.4em}
+  .note{background:#eef4fa;border-left:4px solid #0d3b66;padding:12px 16px;border-radius:6px}
+  footer{border-top:1px solid #e3e9ef;margin-top:40px;padding-top:16px;color:#5a6b7a;font-size:.95rem}
+  footer a{color:#0d3b66}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Weighing Controller and HMI Checks for Silo Batching","author":{"@type":"Person","name":"Shipan Barua","url":"https://shipanbarua.github.io/"},"datePublished":"2026-12-31","image":"https://shipanbarua.github.io/posts/weighing-controller-hmi-silo-batching-checks.webp"}
+</script>
+</head>
+<body>
+<header class="site"><a href="../">Shipan Barua — Electrical Engineer</a></header>
+<div style="max-width:760px;margin:0 auto;padding:8px 20px 0;text-align:right"><span style="font-size:.8rem;color:#5a6b7a">Read in your language: </span><div id="google_translate_element" style="display:inline-block;vertical-align:middle"></div></div>
+<div class="wrap">
+<h1>Weighing Controller and HMI Checks for Silo Batching</h1>
+<p class="meta">By Shipan Barua · Published: 31 December 2026 · Instrumentation &amp; PLC/SCADA</p>
+<img class="hero" src="weighing-controller-hmi-silo-batching-checks.webp" alt="Silo batching panel at the Chattogram Steel Silo Project with three weighing controllers across the top reading 49.855 kg, 0.000 kg and 49.945 kg, an HMI below showing silos A, B and C, and start, stop and emergency-stop pushbuttons underneath" />
+<p class="caption">Real project photo: the silo batching panel at the Chattogram Steel Silo Project — three weighing controllers on top, the HMI showing silos A, B and C below them, and the start, stop and emergency-stop devices underneath.</p>
+<p>A weighing system can have good load cells, neat cabling and a correct calibration — and still batch the wrong quantity. The reason usually sits on the panel door: the weighing controller and the HMI. That is where setpoints live, where zero and tare are taken, and where an operator decides whether a number is believable. The photo above is a silo batching panel from the Chattogram Steel Silo Project, where I worked as Resident Engineer (Electrical): three weighing controllers across the top, an HMI below them showing silos A, B and C, and the start, stop and emergency-stop devices underneath. Two controllers were reading just under 50 kg in test mode while the middle one sat at zero — exactly the kind of mixed picture you have to explain before you sign anything.</p>
+<h2>1. One controller, one silo, one name</h2>
+<p>My first check is identity. Each controller must belong to one named silo or weigh hopper, and that name must agree everywhere: on the panel label, on the HMI graphic, in the PLC tag list and in the batch record. With three near-identical controllers in a row, a swapped signal cable is easy to make and hard to notice, because every display still shows a sensible number. So I prove identity physically: put a known test weight or a deliberate disturbance on one hopper and watch which controller and which HMI silo respond. Only the matching one may move. This five-minute test has saved me from chasing phantom calibration errors that were really wiring swaps.</p>
+<h2>2. Zero, tare and test mode discipline</h2>
+<p>Next I look at the state of each controller, not just its number. In the photo the displays show test-mode indications with small residual readings. That is fine during commissioning, but I want to know who can enter test or calibration mode, whether it needs a password or a key switch, and whether the PLC knows the controller is in test. A batch started while one controller is still in test mode, or with a tare left over from maintenance, produces a clean-looking record of a wrong quantity. My rule: before a production batch, zero is proven with the hopper empty and settled, tare is zero unless the recipe calls for it, and any controller in test mode blocks the batch start in the interlock, not just in the procedure.</p>
+<h2>3. Controller-to-HMI agreement</h2>
+<p>Then I compare numbers. The HMI in the photo repeats the three controller values at the top of its graphic — and that repetition is a check, not a decoration. I read all three controllers and the HMI at the same moment, at rest and again while material is moving. The values must agree within the display resolution, and they must move together. If the HMI lags, freezes or shows a rounded value while the controller is drifting, the operator will trust the wrong screen. I also check the units and decimal places: a controller in kilograms feeding an HMI scaled in tonnes, or the reverse, is a classic commissioning error that only appears when someone compares the batch total with the truck scale.</p>
+<h2>4. Setpoints, cut-off and in-flight material</h2>
+<p>Batching accuracy is decided at cut-off. When the controller reaches the setpoint and closes the gate or stops the feeder, material already in flight still lands in the hopper. Good systems compensate with a pre-act or in-flight allowance, and my job is to verify that allowance is real, not copied from another plant. I run repeated batches at the normal recipe weight, record target against actual for each silo, and look at the spread, not just one lucky result. If A, B and C need different allowances because their feed paths differ, that is normal — forcing one common value onto all three is how a system passes its trial and fails in production.</p>
+<h2>5. Emergency stop and restart behaviour</h2>
+<p>Finally, the devices below the HMI: start and stop pushbuttons, selector switches and the red emergency stop. I press the emergency stop during a simulated batch and confirm the feed stops, the controller keeps its reading, and the system does not restart by itself when the button is twisted back. Restart must need a deliberate operator action, and the batch record must show that the batch was interrupted. An emergency stop that only stops the HMI animation, or a system that quietly resumes filling after a power dip, is not acceptable on a plant moving thousands of tonnes of grain.</p>
+<div class="note"><strong>Key lesson:</strong> load cells measure, but controllers and the HMI decide. Prove identity silo by silo, lock down zero/tare/test mode, make the HMI agree with the controllers, tune cut-off per silo from repeated batches, and test the emergency stop like you mean it. That is what turns a weighing panel into a batching system you can defend.</div>
+<p>On a 114,300 MT steel silo plant with PLC/SCADA watching more than 700 signals, the weighing panel is small — but every tonne that leaves is argued from its numbers.</p>
+<p>How do you handle test mode on weighing controllers — password, key switch, or an interlock that blocks batching? Connect with me on LinkedIn and share your practice.</p>
+<footer>
+<p><a href="../">← Back to portfolio</a> · <a href="https://www.linkedin.com/in/shipan-barua/" target="_blank" rel="noopener">Connect on LinkedIn</a> · <a href="../privacy.html">Privacy Policy</a></p>
+<p>Shipan Barua is an Electrical Engineer with 11+ years of experience in 11kV substations, MCC/LVDB panels, PLC/SCADA integration, and testing &amp; commissioning, including work as Resident Engineer (Electrical) at the World Bank-funded Chattogram Steel Silo Project in Bangladesh.</p>
+</footer>
+</div>
+<section style="max-width:760px;margin:2rem auto 0;border-top:1px solid #d7e3ee;padding:1rem 20px 3rem"><h2>Related articles</h2><ul><li><a href="load-cell-installation-checklist-silo-weighing.html">Load Cell Installation Checklist for Silo Weighing</a> — Where the measurement starts</li><li><a href="bsti-calibration-verification-silo.html">BSTI Calibration Verification</a> — Proving the reading officially</li><li><a href="scada-mimic-screen-checks-commissioning.html">SCADA Mimic Screen Checks</a> — Making screens agree with the field</li><li><a href="plc-scada-interlock-testing.html">PLC/SCADA Interlock Testing</a> — Refusal tests that protect the process</li></ul></section>
+<script>
+function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,bn,ar,de,fr,hi,ur,es,pt,zh-CN,ja,ko,ru,tr,id,ms,th,vi,fa,it,nl',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'google_translate_element');}
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<style>body{top:0!important}.goog-te-banner-frame{display:none!important}#google_translate_element{display:inline-block!important;line-height:0!important}.goog-te-gadget{font-family:inherit!important;font-size:0!important;line-height:0!important}.goog-te-gadget img{display:none!important}.goog-te-gadget .goog-te-combo{margin:0!important;padding:1px 6px!important;height:26px!important;width:168px!important;border-radius:6px!important;border:1px solid #c9d6e2!important;font-size:12.5px!important;background:#fff!important;color:#1c2733!important;vertical-align:middle!important}</style>
+</body>
+</html>
